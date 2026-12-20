@@ -669,6 +669,17 @@
                 </div>
               </div>
               <div class="of-field">
+                <span class="of-label" id="ofAllergyLabel">אלרגנים?</span>
+                <div class="of-chips" id="ofAllergyChips" role="group" aria-labelledby="ofAllergyLabel">
+                  <button type="button" class="of-chip" data-value="כן" aria-pressed="false">כן</button>
+                  <button type="button" class="of-chip" data-value="לא" aria-pressed="false">לא</button>
+                </div>
+                <div id="ofAllergyWrap" style="display:none; margin-top:12px;">
+                  <label for="ofAllergy" style="display:block; font-weight:600; font-size:0.98rem; margin-bottom:8px;">איזה אלרגנים?</label>
+                  <input type="text" id="ofAllergy" placeholder="למשל: אגוזים, בוטנים, גלוטן..." />
+                </div>
+              </div>
+              <div class="of-field">
                 <label for="ofDesign">עיצוב מסוים / רעיון לעיצוב <span class="opt">(לא חובה)</span></label>
                 <textarea id="ofDesign" rows="3" placeholder="למשל: וינטג׳ ורוד עם סרטים, שם וגיל על העוגה..."></textarea>
                 <p class="of-hint">יש תמונת רפרנס שאהבתן? אפשר לצרף אותה בשיחה בוואטסאפ 📷</p>
@@ -830,6 +841,7 @@
         var selectedType = "";
         var selectedDelivery = "";
         var selectedDairy = "";
+        var selectedAllergy = "";
         function setupChipGroup(containerId, attr, onChange) {
           var container = document.getElementById(containerId);
           if (!container) return function () { return ""; };
@@ -855,6 +867,11 @@
           if (cityWrap) cityWrap.style.display = v === "משלוח" ? "block" : "none";
         });
         var getDairy = setupChipGroup("ofDairyChips", "data-value", function (v) { selectedDairy = v; });
+        var allergyWrap = document.getElementById("ofAllergyWrap");
+        var getAllergy = setupChipGroup("ofAllergyChips", "data-value", function (v) {
+          selectedAllergy = v;
+          if (allergyWrap) allergyWrap.style.display = v === "כן" ? "block" : "none";
+        });
         function hideError() {
           errorEl.classList.remove("show");
           if (nameInput) nameInput.classList.remove("of-invalid");
@@ -878,6 +895,7 @@
           selectedType = getType();
           selectedDelivery = getDelivery();
           selectedDairy = getDairy();
+          selectedAllergy = getAllergy();
           var nameVal = nameInput.value.trim();
           var dateVal = dateInput.value;
           if (!nameVal || !dateVal) return null;
@@ -885,6 +903,8 @@
           var cityEl = document.getElementById("ofCity");
           var cityVal = cityEl ? cityEl.value.trim() : "";
           var designVal = document.getElementById("ofDesign").value.trim();
+          var allergyEl = document.getElementById("ofAllergy");
+          var allergyVal = allergyEl ? allergyEl.value.trim() : "";
           var lines = [];
           lines.push("היי נזי 🩷 אני " + nameVal + ", אשמח להזמין עוגה!");
           if (selectedType) lines.push("• סוג אירוע: " + selectedType);
@@ -897,6 +917,7 @@
           if (selectedDelivery) lines.push("• איסוף או משלוח: " + selectedDelivery);
           if (selectedDelivery === "משלוח" && cityVal) lines.push("• עיר למשלוח: " + cityVal);
           if (selectedDairy) lines.push("• חלבית או פרווה: " + selectedDairy);
+          if (selectedAllergy === "כן") lines.push("• אלרגנים: " + (allergyVal || "כן"));
           if (designVal) lines.push("• עיצוב: " + designVal);
           return encodeURIComponent(lines.join("\n"));
         }
