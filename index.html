@@ -349,6 +349,19 @@
       .btn-wa-alt:hover { background: var(--pink-soft); }
       .btn-wa-alt svg { width: 20px; height: 20px; }
 
+      .lightbox video { max-width: min(92vw, 480px); max-height: 72vh; border-radius: 14px; }
+      /* ---------- workshops ---------- */
+      .ws-in { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
+      .ws-video { flex: 0 1 300px; margin: 0 auto; }
+      .ws-video video { width: 100%; max-width: 300px; aspect-ratio: 9/16; object-fit: cover; border-radius: 18px; display: block; }
+      .ws-text { flex: 1 1 300px; }
+      .ws-text h2 { margin: 0 0 10px; font-size: 1.6rem; font-weight: 600; }
+      .ws-text p { color: var(--ink-soft); margin: 0 0 14px; }
+      .ws-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+      .ws-chips li { background: #fbe9f1; color: var(--pink-deep); border-radius: 999px; padding: 6px 14px; font-size: 0.95rem; }
+      .ws-price { font-size: 0.95rem; }
+      .grid .play-badge { position: absolute; inset-inline-start: 10px; top: 10px; background: rgba(0,0,0,.55); color: #fff; border-radius: 999px; padding: 2px 10px; font-size: 0.8rem; }
+      .grid figure { position: relative; }
       /* ---------- rental ---------- */
       .rental { padding-block: 0 64px; }
       .rental-in {
@@ -468,6 +481,7 @@
           <a href="#about">קצת עליי</a>
           <a href="#offers">מה אני מכינה</a>
           <a href="#gallery">גלריה</a>
+          <a href="#workshops">סדנאות</a>
           <a href="#order">איך מזמינים</a>
           <a href="#faq">שאלות נפוצות</a>
           <a class="nav-wa" href="#orderForm">להזמנה</a>
@@ -607,8 +621,36 @@
             <button type="button" class="gtab" data-filter="bento" aria-pressed="false">בנטו וקאפקייקס</button>
             <button type="button" class="gtab" data-filter="gan" aria-pressed="false">עוגות גן</button>
             <button type="button" class="gtab" data-filter="desserts" aria-pressed="false">קינוחים</button>
+            <button type="button" class="gtab" data-filter="workshops" aria-pressed="false">סדנאות</button>
           </div>
           <div class="grid" id="grid"></div>
+        </div>
+      </section>
+
+
+      <!-- ===== Workshops ===== -->
+      <section id="workshops" style="padding-top:0">
+        <div class="wrap">
+          <div class="ws-in">
+            <div class="ws-video">
+              <video src="assets/workshop-reel.mp4" poster="assets/workshop-poster.jpg" controls playsinline preload="metadata" aria-label="סרטון מסדנאות עיצוב העוגות של נזי"></video>
+            </div>
+            <div class="ws-text">
+              <span class="label">סדנאות</span>
+              <h2>סדנאות עיצוב עוגות</h2>
+              <p>טכניקת עבודה נכונה — הקצפה, אפייה, בניית עוגה, זילופים ועוד. אצלי תלמדי הכול, מהבסיס ועד הגימור המושלם 🩷</p>
+              <ul class="ws-chips">
+                <li>סדנת עוגות מעוצבות</li>
+                <li>סדנת גלידן</li>
+                <li>סדנת קרם חמאה</li>
+                <li>סדנת עוגות בנטו</li>
+                <li>סדנת עוגות גן</li>
+                <li>סדנאות ימי הולדת וימי גיבוש</li>
+              </ul>
+              <p class="ws-price">המחיר משתנה לפי סוג הסדנה ורמת הביצוע של התלמידה.</p>
+              <p><a class="btn" href="https://wa.me/972509718595?text=%D7%94%D7%99%D7%99%20%D7%A0%D7%96%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A1%D7%93%D7%A0%D7%94%20%F0%9F%A9%B7" target="_blank" rel="noopener">לתיאום סדנה בוואטסאפ</a></p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -816,6 +858,7 @@
       <button class="lb-btn lb-close" id="lbClose" aria-label="סגירה">✕</button>
       <button class="lb-btn lb-prev" id="lbPrev" aria-label="התמונה הקודמת">‹</button>
       <img id="lbImg" alt="" />
+      <video id="lbVideo" controls playsinline style="display:none"></video>
       <div class="cap" id="lbCap"></div>
       <div class="count" id="lbCount"></div>
       <button class="lb-btn lb-next" id="lbNext" aria-label="התמונה הבאה">›</button>
@@ -1326,6 +1369,7 @@
         { src: "assets/img-5ff066c1b8177800.jpg",  cat: "wedding", cap: "שתי קומות וזהב ✨", alt: "עוגת חתונה שמנת שתי קומות עם ראשי תיבות זהב B&G ופרחים" },
         { src: "assets/img-5e2368c02e72488.jpg",       cat: "wedding", cap: "S&S מקרוב ✨", alt: "מבט מקרוב על עוגת חתונה לבנה שתי קומות עם ראשי תיבות S&S בזהב" },
         { src: "assets/img-4332c65077109280.jpg",     cat: "wedding", cap: "שתי ענקיות זו לצד זו 🤍", alt: "שתי עוגות ענקיות זו לצד זו — טירמיסו עם בישקוטים וסרט לבן, ועוגת וינטג' לבנה" }
+        { src: "assets/workshop-poster.jpg", cat: "workshops", cap: "מהסדנאות שלי — ככה זה נראה מבפנים 🎂", alt: "סרטון מסדנת עיצוב עוגות של נזי", video: "assets/workshop-reel.mp4" },
       ];
       var grid = document.getElementById("grid");
       var visible = []; /* indices into CAKES currently shown (after filtering) */
@@ -1347,6 +1391,11 @@
           img.src = c.src;
           img.alt = c.alt; img.loading = "lazy";
           btn.appendChild(img);
+          if (c.video) {
+            var badge = document.createElement("span");
+            badge.className = "play-badge"; badge.textContent = "▶ סרטון";
+            fig.appendChild(badge);
+          }
           var cap = document.createElement("figcaption");
           cap.textContent = c.cap;
           fig.appendChild(btn); fig.appendChild(cap);
@@ -1386,13 +1435,22 @@
 
       var lb = document.getElementById("lightbox"),
           lbImg = document.getElementById("lbImg"),
+          lbVideo = document.getElementById("lbVideo"),
           lbCap = document.getElementById("lbCap"),
           lbCount = document.getElementById("lbCount"),
           cur = 0, lastFocus = null;
       function showLb() {
         var c = CAKES[visible[cur]];
-        lbImg.src = c.src;
-        lbImg.alt = c.alt;
+        if (c.video) {
+          lbImg.style.display = "none";
+          lbVideo.style.display = "block";
+          if (lbVideo.getAttribute("src") !== c.video) lbVideo.src = c.video;
+        } else {
+          lbVideo.pause(); lbVideo.style.display = "none";
+          lbImg.style.display = "block";
+          lbImg.src = c.src;
+          lbImg.alt = c.alt;
+        }
         lbCap.textContent = c.cap;
         lbCount.textContent = (cur + 1) + " / " + visible.length;
       }
@@ -1403,6 +1461,7 @@
         document.getElementById("lbClose").focus();
       }
       function closeLb() {
+        lbVideo.pause();
         lb.classList.remove("open");
         document.body.style.overflow = "";
         if (lastFocus) lastFocus.focus();
