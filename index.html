@@ -1,0 +1,1792 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>נזי גואידטי – עוגות מעוצבות בחדרה</title>
+    <meta name="description" content="עוגות מעוצבות בהזמנה אישית בחדרה — ימי הולדת, עוגות גן, בנטו וחתונות. הזמנה בוואטסאפ." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Fredoka:wght@400;500;600&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fbf4ec;
+        --bg-soft: #f7e9dc;
+        --card: #ffffff;
+        --ink: #43303b;
+        --ink-soft: #7a5f6c;
+        --pink: #c9648a;
+        --pink-deep: #a83e6b;
+        --fill: #a83e6b;
+        --fill-hover: #8f3460;
+        --on-fill: #ffffff;
+        --pink-soft: #f9e2ec;
+        --pink-pale: #fdeedf;
+        --gold: #7d5c2c;
+        --line: #ecd9cf;
+        --footer: #2c1a21;
+        --footer-ink: #f6e8de;
+        --wa: #177a3d;
+        --shadow: 0 18px 40px rgba(120, 62, 84, 0.14);
+        --stage-glow: radial-gradient(120% 90% at 50% 0%, #ffeef5 0%, #f9d9e6 42%, #f3c3d6 78%, #eeb3cb 100%);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #221218;
+          --bg-soft: #2b181f;
+          --card: #301c26;
+          --ink: #f7e9df;
+          --ink-soft: #cdb0bd;
+          --pink: #e08cae;
+          --pink-deep: #eaa6c0;
+          --fill: #eaa6c0;
+          --fill-hover: #f4c3d6;
+          --on-fill: #2a121e;
+          --pink-soft: #3d2230;
+          --pink-pale: #33202b;
+          --gold: #cfa878;
+          --line: #462b38;
+          --footer: #180a10;
+          --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+          --stage-glow: radial-gradient(120% 90% at 50% 0%, #4a2438 0%, #3c1d2f 45%, #2e1624 80%, #241019 100%);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+      :focus-visible { outline: 3px solid var(--pink-deep); outline-offset: 2px; }
+      main:focus { outline: none; }
+      .skip-link {
+        position: absolute; top: -70px; inset-inline-start: 16px; z-index: 200;
+        background: var(--fill); color: var(--on-fill); font-weight: 700; font-size: 1rem;
+        padding: 12px 22px; border-radius: 999px; text-decoration: none;
+        transition: top 0.15s ease;
+      }
+      .skip-link:focus-visible { top: 12px; }
+      body {
+        margin: 0;
+        background-color: var(--bg);
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' viewBox='0 0 360 360'%3E%3Cg fill='none' stroke='%238f7d88' stroke-opacity='0.24' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(30 24)'%3E%3Cpath d='M8 50 H46'/%3E%3Cpath d='M13 50 V28'/%3E%3Cpath d='M13 28 V20 Q13 12 22 12 H44 Q52 12 52 19 Q52 25 46 25 H34'/%3E%3Cpath d='M38 25 V33'/%3E%3Cpath d='M24 33 H52 Q50 46 38 46 Q26 46 24 33 Z'/%3E%3C/g%3E%3Cg transform='translate(200 36) rotate(14 30 30)'%3E%3Cpath d='M27 4 H33 V16 H27 Z'/%3E%3Cpath d='M30 16 C18 24 16 38 22 48 C25 53 28 56 30 56 C32 56 35 53 38 48 C44 38 42 24 30 16 Z'/%3E%3Cpath d='M30 16 C24 25 23 38 26 49'/%3E%3Cpath d='M30 16 C36 25 37 38 34 49'/%3E%3C/g%3E%3Cg transform='translate(284 116) rotate(18 30 30)'%3E%3Crect x='23' y='4' width='14' height='20' rx='4'/%3E%3Cpath d='M30 24 V32'/%3E%3Crect x='27' y='32' width='6' height='20' rx='3'/%3E%3Ccircle cx='30' cy='48' r='1.6'/%3E%3C/g%3E%3Cg transform='translate(104 150) rotate(-10 30 30)'%3E%3Cpath d='M30 54 L15 16 Q30 8 45 16 Z'/%3E%3Cpath d='M20 13 Q24 5 30 10 Q36 5 40 13'/%3E%3Cpath d='M26.5 54 H33.5 L32.3 59 H27.7 Z'/%3E%3C/g%3E%3Cg transform='translate(238 232) rotate(-14 30 30)'%3E%3Crect x='12' y='24' width='36' height='11' rx='5.5'/%3E%3Cpath d='M12 29.5 H5'/%3E%3Cpath d='M48 29.5 H55'/%3E%3Ccircle cx='3.5' cy='29.5' r='2.5'/%3E%3Ccircle cx='56.5' cy='29.5' r='2.5'/%3E%3C/g%3E%3Cg transform='translate(36 246)'%3E%3Cpath d='M30 5 Q33 1 37 2'/%3E%3Ccircle cx='30' cy='8' r='3.2'/%3E%3Cpath d='M16 35 C10 35 8 27 14 24 C13 17 19 13 24 15 C25 9 35 9 36 15 C41 13 47 17 46 24 C52 27 50 35 44 35 Z'/%3E%3Cpath d='M17 39 H43 L39.5 55 H20.5 Z'/%3E%3Cpath d='M24 40 L23.2 54'/%3E%3Cpath d='M30 40 V54'/%3E%3Cpath d='M36 40 L36.8 54'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        background-size: 360px 360px;
+        background-attachment: fixed;
+        color: var(--ink);
+        font-family: "Heebo", "Segoe UI", Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+        overflow-x: hidden;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: inherit; }
+      h1, h2, h3, .serif { font-family: "Frank Ruhl Libre", "Heebo", serif; }
+      .wrap { max-width: 1120px; margin-inline: auto; padding-inline: 20px; }
+      section { padding-block: 64px; }
+      .sec-head { text-align: center; max-width: 640px; margin: 0 auto 36px; }
+      .sec-head h2 { font-size: clamp(1.9rem, 5.4vw, 2.7rem); font-weight: 500; margin: 0 0 8px; line-height: 1.2; }
+      .sec-head p { color: var(--ink-soft); margin: 0; }
+      .label {
+        display: inline-block; color: var(--gold); font-size: 0.82rem; font-weight: 600;
+        letter-spacing: 0.14em; margin-bottom: 10px;
+      }
+
+      /* ---------- header ---------- */
+      header {
+        position: sticky; top: 0; z-index: 40;
+        background: color-mix(in srgb, var(--bg) 86%, transparent);
+        backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .header-in { display: flex; align-items: center; gap: 14px; min-height: 60px; }
+      .brand { text-decoration: none; line-height: 1.15; display: flex; align-items: center; gap: 11px; }
+      .brand-logo {
+        width: 46px; height: 46px; flex: none; border-radius: 50%; object-fit: cover;
+        background: #fff; border: 1.5px solid var(--line);
+      }
+      .brand .b-name { font-family: "Frank Ruhl Libre", serif; font-size: 1.3rem; font-weight: 700; }
+      .brand .b-sub { display: block; font-size: 0.72rem; color: var(--pink-deep); font-weight: 600; letter-spacing: 0.08em; }
+      nav.main { margin-inline-start: auto; display: flex; align-items: center; gap: 4px; }
+      nav.main a {
+        text-decoration: none; font-size: 0.95rem; font-weight: 500; color: var(--ink-soft);
+        padding: 10px 10px; border-radius: 999px; min-height: 40px; display: inline-flex; align-items: center;
+      }
+      nav.main a:hover { color: var(--pink-deep); background: var(--pink-soft); }
+      nav.main a.nav-wa {
+        background: var(--fill); color: var(--on-fill); font-weight: 600; padding-inline: 18px;
+      }
+      nav.main a.nav-wa:hover { background: var(--fill-hover); color: var(--on-fill); }
+      @media (max-width: 760px) {
+        nav.main a:not(.nav-wa) { display: none; }
+      }
+
+      /* ---------- buttons ---------- */
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+        min-height: 54px; padding: 12px 30px; border-radius: 999px; border: 0;
+        font-family: inherit; font-size: 1.05rem; font-weight: 600; text-decoration: none;
+        cursor: pointer; transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+      }
+      .btn:active { transform: scale(0.97); }
+      .btn-pink { background: var(--fill); color: var(--on-fill); box-shadow: 0 12px 26px rgba(168, 62, 107, 0.38); }
+      .btn-pink:hover { background: var(--fill-hover); }
+      .btn-wa { background: var(--wa); color: #fff; box-shadow: 0 12px 26px rgba(23, 122, 61, 0.35); }
+      .btn-wa:hover { background: #126231; }
+      .btn-ig { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: #fff; }
+      .btn svg { width: 22px; height: 22px; flex: none; }
+
+      /* ---------- hero ---------- */
+      .hero { padding: 46px 0 0; text-align: center; position: relative; }
+      .hero .label { margin-bottom: 14px; }
+      .hero h1 {
+        font-family: "Fredoka", "Heebo", sans-serif;
+        font-size: clamp(2.7rem, 10vw, 4.9rem); font-weight: 500; line-height: 1.15; margin: 0 0 16px;
+      }
+      .hero h1 .pink { color: var(--pink); }
+      .hero .sub { max-width: 520px; margin: 0 auto 10px; color: var(--ink-soft); font-size: 1.08rem; }
+      .hero .loc { color: var(--gold); font-weight: 600; margin: 0 0 24px; font-size: 1rem; }
+      .stage {
+        position: relative; margin: 40px auto 0; max-width: 980px;
+        height: clamp(400px, 58vh, 560px);
+        border-radius: 999px 999px 26px 26px;
+        overflow: hidden; isolation: isolate;
+        background: var(--stage-glow);
+        box-shadow: var(--shadow);
+      }
+      .stage .glow {
+        position: absolute; inset: 0; z-index: 0;
+        background: radial-gradient(70% 55% at 50% 30%, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 70%);
+      }
+      #cloth {
+        position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%;
+        touch-action: none; cursor: grab; display: block;
+      }
+      #cloth.grabbing { cursor: grabbing; }
+      .stage .grain {
+        position: absolute; inset: 0; z-index: 2; pointer-events: none; opacity: 0.44;
+        mix-blend-mode: soft-light;
+      }
+      .stage .vignette {
+        position: absolute; inset: 0; z-index: 3; pointer-events: none;
+        box-shadow: inset 0 0 90px rgba(122, 44, 76, 0.28), inset 0 -60px 80px rgba(122, 44, 76, 0.18);
+        border-radius: inherit;
+      }
+      .hero-photo {
+        position: absolute; z-index: 4; left: 50%; bottom: 22px; transform: translateX(-50%);
+        width: min(330px, 72%); aspect-ratio: 1 / 1.06; object-fit: cover; object-position: 50% 0%;
+        border: 7px solid #fff; border-radius: 999px 999px 20px 20px;
+        box-shadow: 0 24px 50px rgba(90, 30, 55, 0.35);
+        pointer-events: none;
+      }
+      .hero-sticker {
+        position: absolute; z-index: 5; inset-inline-start: 5%; bottom: 30px;
+        width: 108px; aspect-ratio: 190 / 226; object-fit: cover;
+        border-radius: 18px; transform: rotate(-6deg);
+        box-shadow: 0 14px 30px rgba(90, 30, 55, 0.28);
+        pointer-events: none;
+      }
+      @media (max-width: 560px) {
+        .stage { height: 430px; border-radius: 170px 170px 22px 22px; }
+        .hero-photo { width: 68%; bottom: 16px; }
+        .hero-sticker { width: 76px; bottom: 20px; inset-inline-start: 4%; }
+      }
+
+      /* ---------- about ---------- */
+      .about-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 44px; align-items: center; }
+      .about-grid img {
+        width: 100%; aspect-ratio: 4 / 4.4; object-fit: cover;
+        border-radius: 999px 999px 22px 22px; box-shadow: var(--shadow);
+      }
+      .about-grid h2 { font-size: clamp(1.9rem, 5vw, 2.6rem); font-weight: 500; margin: 0 0 14px; line-height: 1.25; }
+      .about-grid p { color: var(--ink-soft); margin: 0 0 14px; }
+      .about-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; padding: 0; list-style: none; }
+      .about-tags li {
+        background: var(--pink-soft); color: var(--pink-deep); font-weight: 600; font-size: 0.88rem;
+        padding: 7px 14px; border-radius: 999px;
+      }
+      .signature { font-family: "Frank Ruhl Libre", serif; font-style: italic; font-size: 2rem; color: var(--pink); margin-top: 10px; }
+      @media (max-width: 760px) {
+        .about-grid { grid-template-columns: 1fr; gap: 26px; }
+        .about-grid img { aspect-ratio: 4 / 3.4; }
+      }
+
+      /* ---------- offers ---------- */
+      .offers { background: var(--bg-soft); }
+      .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 18px; }
+      .card {
+        background: var(--card); border-radius: 22px; overflow: hidden; box-shadow: var(--shadow);
+        display: flex; flex-direction: column; cursor: pointer;
+        transition: transform 0.18s ease, box-shadow 0.18s ease;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .card:hover, .card:focus-visible {
+        transform: translateY(-4px);
+        box-shadow: 0 26px 48px rgba(120, 62, 84, 0.24);
+        outline: none;
+      }
+      .card:active { transform: translateY(-1px) scale(0.99); }
+      .card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.35s ease; }
+      .card:hover img, .card:focus-visible img { transform: scale(1.04); }
+      .card .c-body { padding: 16px 18px 20px; }
+      .card h3 { margin: 0 0 6px; font-size: 1.22rem; font-weight: 500; line-height: 1.3; }
+      .card p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; }
+      .card .c-go {
+        display: inline-block; margin-top: 10px;
+        color: var(--pink-deep); font-weight: 600; font-size: 0.92rem;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .card, .card img { transition: none; }
+        .card:hover, .card:focus-visible, .card:active,
+        .card:hover img, .card:focus-visible img { transform: none; }
+      }
+      .offers-note { text-align: center; color: var(--gold); font-weight: 600; margin: 26px 0 0; }
+
+      /* ---------- gallery ---------- */
+      #gallery { scroll-margin-top: 72px; }
+      #orderForm { scroll-margin-top: 76px; }
+      .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (min-width: 820px) { .grid { grid-template-columns: repeat(4, 1fr); gap: 18px; } }
+      .grid figure { margin: 0; }
+      .grid button {
+        display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer;
+        border-radius: 20px; overflow: hidden; box-shadow: var(--shadow); min-height: 44px;
+      }
+      .grid button img { width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; transition: transform 0.35s ease; }
+      .grid button:hover img, .grid button:focus-visible img { transform: scale(1.05); }
+      .grid figcaption { text-align: center; color: var(--ink-soft); font-size: 0.92rem; padding-top: 9px; }
+      .gtabs { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 0 0 28px; }
+      .gtab {
+        font-family: inherit; font-size: 1rem; font-weight: 600; cursor: pointer;
+        min-height: 44px; padding: 9px 24px; border-radius: 999px;
+        border: 1.5px solid var(--pink); color: var(--pink-deep); background: transparent;
+        transition: background 0.15s ease, color 0.15s ease;
+      }
+      .gtab:hover { background: var(--pink-soft); }
+      .gtab.active { background: var(--fill); color: var(--on-fill); }
+      .gtab.active:hover { background: var(--fill-hover); }
+
+      /* ---------- order ---------- */
+      .order-card {
+        background: linear-gradient(160deg, var(--pink-soft), var(--pink-pale));
+        border: 1px solid var(--line); border-radius: 30px; padding: 40px 26px; text-align: center;
+      }
+      .order-card h2 { font-size: clamp(1.9rem, 5.4vw, 2.6rem); font-weight: 500; margin: 0 0 26px; }
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 820px; margin: 0 auto 30px; }
+      .step { background: var(--card); border-radius: 20px; padding: 20px 16px; box-shadow: var(--shadow); }
+      .step .num {
+        width: 40px; height: 40px; margin: 0 auto 10px; border-radius: 50%;
+        background: var(--fill); color: var(--on-fill); font-family: "Frank Ruhl Libre", serif;
+        display: flex; align-items: center; justify-content: center; font-size: 1.15rem; font-weight: 700;
+      }
+      .step p { margin: 0; font-size: 0.98rem; }
+      @media (max-width: 640px) { .steps { grid-template-columns: 1fr; } }
+
+      /* ---------- order form ---------- */
+      .order-form {
+        background: var(--card); border-radius: 22px; box-shadow: var(--shadow);
+        max-width: 580px; margin: 0 auto 26px; padding: 26px 22px 24px; text-align: start;
+      }
+      .order-form h3 { font-size: 1.45rem; font-weight: 500; margin: 0 0 4px; text-align: center; }
+      .order-form .of-sub { color: var(--ink-soft); font-size: 0.95rem; margin: 0 0 20px; text-align: center; }
+      .of-field { margin-bottom: 16px; }
+      .of-field > label, .of-field > .of-label {
+        display: block; font-weight: 600; font-size: 0.98rem; margin-bottom: 8px;
+      }
+      .of-field .opt { color: var(--ink-soft); font-weight: 400; font-size: 0.88rem; }
+      .of-field input, .of-field textarea {
+        width: 100%; font-family: inherit; font-size: 1rem; color: var(--ink);
+        background: var(--bg); border: 1.5px solid var(--line); border-radius: 14px;
+        padding: 12px 14px; min-height: 52px; margin: 0;
+      }
+      .of-field textarea { min-height: 84px; resize: vertical; line-height: 1.5; }
+      .of-field input:focus, .of-field textarea:focus {
+        outline: none; border-color: var(--pink);
+        box-shadow: 0 0 0 3px var(--pink-soft);
+      }
+      .of-field input::placeholder, .of-field textarea::placeholder { color: var(--ink-soft); opacity: 0.75; }
+      .of-hint { color: var(--ink-soft); font-size: 0.88rem; margin: 7px 0 0; }
+      .of-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 560px) { .of-row { grid-template-columns: 1fr; } }
+      .of-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+      .of-chip {
+        font-family: inherit; font-size: 0.97rem; font-weight: 600; cursor: pointer;
+        min-height: 46px; padding: 9px 18px; border-radius: 999px;
+        border: 1.5px solid var(--pink); color: var(--pink-deep); background: transparent;
+        transition: background 0.15s ease, color 0.15s ease;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .of-chip:hover { background: var(--pink-soft); }
+      .of-chip.active { background: var(--fill); color: var(--on-fill); }
+      .of-chip.active:hover { background: var(--fill-hover); }
+      .of-submit { width: 100%; margin-top: 4px; }
+      .of-send-note {
+        margin: 14px 0 0; padding: 13px 16px; border-radius: 14px;
+        background: var(--pink-soft); border: 1.5px dashed var(--pink);
+        color: var(--pink-deep); font-weight: 700; font-size: 1rem; line-height: 1.55;
+        text-align: center;
+      }
+      .of-browser-hint {
+        margin: 10px 0 0; color: var(--ink-soft); font-size: 0.88rem; line-height: 1.55;
+        text-align: center;
+      }
+      .of-wa-alt-link {
+        display: block; text-align: center; margin: 6px 0 0; padding: 8px 10px;
+        color: var(--wa); font-weight: 700; font-size: 0.95rem; line-height: 1.5;
+        text-decoration: underline; text-underline-offset: 3px; border-radius: 10px;
+      }
+      .of-wa-alt-link:hover { color: #126231; }
+      .of-field input.of-invalid { border-color: var(--pink-deep); box-shadow: 0 0 0 3px var(--pink-soft); }
+      .of-error { display: none; color: var(--pink-deep); font-weight: 600; font-size: 0.93rem; text-align: center; margin: 12px 0 0; }
+      .of-error.show { display: block; }
+      .order-alt-label { color: var(--ink-soft); font-size: 0.95rem; margin: 0 0 10px; }
+      .btn-wa-alt {
+        background: transparent; color: var(--pink-deep); border: 1.5px solid var(--pink);
+        box-shadow: none; min-height: 48px; padding: 10px 24px; font-size: 0.98rem;
+      }
+      .btn-wa-alt:hover { background: var(--pink-soft); }
+      .btn-wa-alt svg { width: 20px; height: 20px; }
+
+      /* ---------- rental ---------- */
+      .rental { padding-block: 0 64px; }
+      .rental-in {
+        display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px;
+        background: var(--card); border: 1px dashed var(--pink); border-radius: 22px; padding: 22px 26px;
+      }
+      .rental-in h2 { margin: 0; font-size: 1.35rem; font-weight: 500; }
+      .rental-in p { margin: 0; color: var(--ink-soft); flex: 1 1 260px; }
+      .rental-in .price { color: var(--pink-deep); font-weight: 700; white-space: nowrap; }
+
+      /* ---------- faq ---------- */
+      .faq-list { max-width: 760px; margin: 0 auto; display: grid; gap: 12px; }
+      details.faq { background: var(--card); border-radius: 18px; box-shadow: var(--shadow); overflow: hidden; }
+      details.faq summary {
+        list-style: none; cursor: pointer; padding: 18px 22px; min-height: 56px;
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        font-weight: 600; font-size: 1.03rem;
+      }
+      details.faq summary::-webkit-details-marker { display: none; }
+      details.faq summary .chev { color: var(--pink-deep); font-size: 1.3rem; line-height: 1; transition: transform 0.25s ease; flex: none; }
+      details.faq[open ] summary .chev { transform: rotate(45deg); }
+      details.faq .a { padding: 0 22px 20px; color: var(--ink-soft); }
+      details.faq .a p { margin: 0; }
+
+      /* ---------- footer ---------- */
+      footer { background: var(--footer); color: var(--footer-ink); padding: 64px 0 44px; text-align: center; }
+      .f-logo {
+        width: 96px; height: 96px; border-radius: 50%; object-fit: cover;
+        background: #fff; margin: 0 auto 22px;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+      }
+      footer h2 { font-size: clamp(2rem, 6vw, 3rem); font-weight: 500; margin: 0 0 10px; line-height: 1.2; }
+      footer .f-sub { color: #d9bcc9; margin: 0 auto 30px; max-width: 480px; }
+      .f-btns { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-bottom: 34px; }
+      .f-btns .btn { min-width: min(320px, 84vw); }
+      footer .addr { color: #d9bcc9; font-size: 0.98rem; margin: 0 0 6px; }
+      footer .close-line { font-family: "Frank Ruhl Libre", serif; font-style: italic; font-size: 1.25rem; color: #e08cae; margin: 18px 0 4px; }
+      footer .f-a11y { margin: 16px 0 0; }
+      footer .f-a11y a { color: #d9bcc9; font-weight: 600; }
+
+      /* ---------- accessibility statement ---------- */
+      #accessibility { scroll-margin-top: 72px; }
+      .a11y-body { max-width: 760px; margin: 0 auto; }
+      .a11y-body h3 { font-size: 1.3rem; font-weight: 500; margin: 26px 0 10px; }
+      .a11y-body p { margin: 0 0 12px; }
+      .a11y-body ul { margin: 0 0 8px; padding-inline-start: 22px; }
+      .a11y-body li { margin-bottom: 8px; }
+      .a11y-body a { color: var(--pink-deep); font-weight: 600; }
+      .a11y-body .a11y-contact { list-style: none; padding: 0; }
+      .a11y-body .a11y-date { color: var(--ink-soft); font-size: 0.92rem; }
+      footer .copy { color: #a9889a; font-size: 0.85rem; margin: 0; }
+
+      /* ---------- floating buttons ---------- */
+      .float-stack {
+        position: fixed; z-index: 50; inset-inline-start: 16px;
+        bottom: calc(max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)) + 16px);
+        display: flex; flex-direction: column; gap: 12px;
+      }
+      .float-btn {
+        width: 58px; height: 58px; border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        text-decoration: none; box-shadow: 0 10px 26px rgba(60, 20, 40, 0.35);
+      }
+      .float-btn:active { transform: scale(0.94); }
+      .float-wa { background: var(--wa); }
+      .float-ig { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+      .float-btn svg { width: 30px; height: 30px; }
+      .float-btn.to-top {
+        appearance: none; border: 0; cursor: pointer; font-family: inherit;
+        background: var(--card); color: var(--pink-deep);
+        display: none;
+      }
+      .float-btn.to-top.show { display: flex; animation: to-top-in 0.25s ease; }
+      .float-btn.to-top svg { width: 26px; height: 26px; }
+      @keyframes to-top-in {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: none; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .float-btn.to-top.show { animation: none; }
+      }
+
+      /* ---------- lightbox ---------- */
+      .lightbox {
+        position: fixed; inset: 0; z-index: 90; display: none;
+        background: rgba(26, 10, 17, 0.94); color: #fff;
+        flex-direction: column; align-items: center; justify-content: center; padding: 18px;
+      }
+      .lightbox.open { display: flex; }
+      .lightbox img { max-width: min(92vw, 640px); max-height: 72vh; object-fit: contain; border-radius: 14px; }
+      .lightbox .cap { margin-top: 16px; font-size: 1.05rem; text-align: center; }
+      .lightbox .count { color: #d9bcc9; font-size: 0.85rem; margin-top: 4px; }
+      .lb-btn {
+        position: absolute; border: 0; cursor: pointer; color: #fff;
+        background: rgba(255, 255, 255, 0.14); border-radius: 50%;
+        width: 52px; height: 52px; min-height: 52px; font-size: 1.5rem; line-height: 1;
+        display: flex; align-items: center; justify-content: center;
+      }
+      .lb-btn:hover { background: rgba(255, 255, 255, 0.28); }
+      .lb-close { top: calc(max(env(safe-area-inset-top, 0px), 10px)); inset-inline-end: 14px; }
+      .lb-prev { inset-inline-start: 10px; top: 50%; transform: translateY(-50%); }
+      .lb-next { inset-inline-end: 10px; top: 50%; transform: translateY(-50%); }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#top">דלג לתוכן</a>
+    <header>
+      <div class="wrap header-in">
+        <a class="brand" href="#top">
+          <img class="brand-logo" src="assets/img-c4f527995915332.jpg" alt="הלוגו של בלונהיט — עוגות מעוצבות של נזי" />
+          <span>
+            <span class="b-name">נזי גואידטי</span>
+            <span class="b-sub">עוגות מעוצבות · חדרה</span>
+          </span>
+        </a>
+        <nav class="main" aria-label="ניווט ראשי">
+          <a href="#about">קצת עליי</a>
+          <a href="#offers">מה אני מכינה</a>
+          <a href="#gallery">גלריה</a>
+          <a href="#order">איך מזמינים</a>
+          <a href="#faq">שאלות נפוצות</a>
+          <a class="nav-wa" href="#orderForm">להזמנה</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" tabindex="-1">
+      <!-- ===== Hero ===== -->
+      <div class="hero wrap">
+        <span class="label">קונדיטוריה בוטיק · בהזמנה אישית</span>
+        <h1>עוגות מעוצבות<br />שנאפות<br /><span class="pink">באהבה</span></h1>
+        <p class="sub">כל עוגה מעוצבת באופן אישי, בדיוק כמו שחלמתן — ליום הולדת, לחתונה ולכל חגיגה מתוקה.</p>
+        <p class="loc">חדרה</p>
+        <a class="btn btn-pink" href="#orderForm">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
+          להזמנה בוואטסאפ
+        </a>
+
+        <div class="stage" id="stage">
+          <div class="glow"></div>
+          <canvas id="cloth" role="img" aria-label="בד משי ורוד אינטראקטיבי — אפשר לגעת, למשוך ולסובב"></canvas>
+          <svg class="grain" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <filter id="grainf"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" /></filter>
+            <rect width="100%" height="100%" filter="url(#grainf)" />
+          </svg>
+          <div class="vignette"></div>
+          <img class="hero-photo" src="assets/img-afeed3f1961169652.jpg" alt="נזי ליד עוגת הקומות הוורודה עם המספר 12 של בתה" />
+          <img class="hero-sticker" src="assets/img-2a70583bbe11972.jpg" alt="" aria-hidden="true" />
+        </div>
+      </div>
+
+      <!-- ===== About ===== -->
+      <section id="about">
+        <div class="wrap about-grid">
+          <img src="assets/img-db180c30d5131444.jpg" alt="עוגת בנטו ורודה בקופסה עם דובדבנים מזולפים אדומים" loading="lazy" />
+          <div>
+            <span class="label">קצת עליי</span>
+            <h2>היי, אני נזי 🩷</h2>
+            <p>נשואה ואמא ל־3 מושלמים, במקור מהוד השרון — ומ־2023 חדרתית גאה משכונת הפארק.</p>
+            <p>בעלת קונדיטוריה עם תעודת כשרות רבנות.</p>
+            <p>אני אוהבת את העבודה שלי ואת התוצרים שלי, נהנית מהעשייה ומהטעם — ופה כדי להגשים לכם כל חלום מתוק 🩷</p>
+            <ul class="about-tags">
+              <li>עיצוב אישי לכל עוגה</li>
+              <li>פרווה / חלבי</li>
+              <li>אפשרויות ללא גלוטן</li>
+              <li>איסוף בחדרה ומשלוחים באזור</li>
+            </ul>
+            <div class="signature">נזי</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Offers ===== -->
+      <section id="offers" class="offers">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="label">מה אני מכינה</span>
+            <h2>מתוק לכל חגיגה</h2>
+            <p>כל עוגה נאפית ומעוצבת לפי הזמנה — בוחרות סגנון, ואני כבר דואגת לשאר.</p>
+          </div>
+          <div class="cards">
+            <article class="card" data-goto="birthday" role="button" tabindex="0" aria-label="עוגות מעוצבות — לצפייה בגלריה">
+              <img src="assets/img-3463546f32136860.jpg" alt="עוגת יום הולדת מעוצבת עם גיבורי־על — באטמן, ספיידרמן, האלק וקפטן אמריקה" loading="lazy" />
+              <div class="c-body">
+                <h3>עוגות מעוצבות</h3>
+                <p>גיבורי־על, דמויות אהובות וכל נושא שתחלמו עליו 🦸</p>
+                <span class="c-go">לצפייה בגלריה ←</span>
+              </div>
+            </article>
+            <article class="card" data-goto="vintage" role="button" tabindex="0" aria-label="עוגות וינטג' קלאסי — לצפייה בגלריה">
+              <img src="assets/img-82b699983a90536.jpg" alt="עוגה לבנה עם הכיתוב Mom's Slice ופרחים מזולפים בפינה" loading="lazy" />
+              <div class="c-body">
+                <h3>עוגות וינטג' קלאסי</h3>
+                <p>למבת' קלאסי עם סרטים, פפיונים וורדונים — בדיוק כמו של פעם 🤍</p>
+                <span class="c-go">לצפייה בגלריה ←</span>
+              </div>
+            </article>
+          <article class="card" data-goto="gan" role="button" tabindex="0" aria-label="עוגות גן — לצפייה בגלריה">
+              <img src="assets/img-201a41b09a346236.jpg" alt="עוגת גן ורודה של מיני מאוס — ליאה חוגגת 3" loading="lazy" />
+              <div class="c-body">
+                <h3>עוגות גן</h3>
+                <p>גדולות, שמחות ומלאות בדמויות שהילדים אוהבים — לכל הכיתה.</p>
+                <span class="c-go">לצפייה בגלריה ←</span>
+              </div>
+            </article>
+            <article class="card" data-goto="bento" role="button" tabindex="0" aria-label="עוגות בנטו וקאפקייקס — לצפייה בגלריה">
+              <img src="assets/img-3e4a86703d123216.jpg" alt="עוגת בנטו ורודה בקופסה עם הכיתוב רנה חוגגת 5" loading="lazy" />
+              <div class="c-body">
+                <h3>עוגות בנטו וקאפקייקס</h3>
+                <p>קטנות, מתוקות ומושלמות להפתעה אישית או לפינוק קטן.</p>
+                <span class="c-go">לצפייה בגלריה ←</span>
+              </div>
+            </article>
+            <article class="card" data-goto="wedding" role="button" tabindex="0" aria-label="עוגות חתונה ואירועים — לצפייה בגלריה">
+              <img src="assets/img-4332c65077109280.jpg" alt="שתי עוגות ענקיות זו לצד זו — טירמיסו עם בישקוטים וסרט לבן, ועוגת וינטג' לבנה" loading="lazy" />
+              <div class="c-body">
+                <h3>עוגות חתונה ואירועים</h3>
+                <p>אלגנטיות ומרשימות, ליום הגדול ולכל אירוע משפחתי.</p>
+                <span class="c-go">לצפייה בגלריה ←</span>
+              </div>
+            </article>
+            <article class="card" data-goto="mitzvah" role="button" tabindex="0" aria-label="עוגות בר/בת מצווה — לצפייה בגלריה">
+              <img src="assets/img-df90b55730144880.jpg" alt="שולחן מתוקים של בת מצווה עם עוגת תמר, עוגיות מעוצבות וקאפקייקס תואמים" loading="lazy" />
+              <div class="c-body">
+                <h3>עוגות בר/בת מצווה</h3>
+                <p>כתרים, מגני דוד ותפילין — לחגיגת המצווה המושלמת ✨</p>
+                <span class="c-go">לצפייה בגלריה ←</span>
+              </div>
+            </article>
+            <article class="card" data-goto="desserts" role="button" tabindex="0" aria-label="קינוחים ומארזים — לצפייה בגלריה">
+              <img src="assets/img-bdb8c0b9d0163064.jpg" alt="שתי עוגות גבינה אינגליש עם קצפת ותותים טריים" loading="lazy" />
+              <div class="c-body">
+                <h3>קינוחים ומארזים</h3>
+                <p>טירמיסו, כוסות קינוח, סושי שוקולד ומארזים מתוקים לפינוק מושלם 🍰</p>
+                <span class="c-go">לצפייה בגלריה ←</span>
+              </div>
+            </article>
+          </div>
+          <p class="offers-note">המחיר נקבע בהצעה אישית, לפי העיצוב והגודל 🩷</p>
+        </div>
+      </section>
+
+      <!-- ===== Gallery ===== -->
+      <section id="gallery">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="label">גלריה</span>
+            <h2>מהעוגות האחרונות שלי</h2>
+            <p>בחרו קטגוריה כדי לפתוח את התמונות שלה, והקישו על תמונה כדי לראות אותה בגדול.</p>
+          </div>
+          <div class="gtabs" role="group" aria-label="סינון הגלריה לפי קטגוריה">
+            <button type="button" class="gtab" data-filter="birthday" aria-pressed="false">מעוצבות</button>
+            <button type="button" class="gtab" data-filter="vintage" aria-pressed="false">וינטג' קלאסי</button>
+            <button type="button" class="gtab" data-filter="wedding" aria-pressed="false">חתונות</button>
+            <button type="button" class="gtab" data-filter="mitzvah" aria-pressed="false">בר/בת מצווה</button>
+            <button type="button" class="gtab" data-filter="bento" aria-pressed="false">בנטו וקאפקייקס</button>
+            <button type="button" class="gtab" data-filter="gan" aria-pressed="false">עוגות גן</button>
+            <button type="button" class="gtab" data-filter="desserts" aria-pressed="false">קינוחים</button>
+          </div>
+          <div class="grid" id="grid"></div>
+        </div>
+      </section>
+
+      <!-- ===== Order ===== -->
+      <section id="order" style="padding-top:0">
+        <div class="wrap">
+          <div class="order-card">
+            <span class="label">איך מזמינים</span>
+            <h2>שלושה צעדים קטנים לעוגה גדולה</h2>
+            <div class="steps">
+              <div class="step"><div class="num">1</div><p>שולחות לי הודעה בוואטסאפ עם התאריך של האירוע</p></div>
+              <div class="step"><div class="num">2</div><p>יש רפרנס לעיצוב שאהבתן? שולחות גם אותו</p></div>
+              <div class="step"><div class="num">3</div><p>מקבלות הצעה אישית — ומשם העוגה יוצאת לדרך 🩷</p></div>
+            </div>
+            <form class="order-form" id="orderForm" novalidate>
+              <h3>ספרו לי על האירוע 🎂</h3>
+              <p class="of-sub">ממלאים כמה פרטים קצרים — וההודעה תגיע אליי מוכנה בוואטסאפ (שם ותאריך מסומנים ב־* הם חובה)</p>
+              <div class="of-field">
+                <label for="ofName">שם <span aria-hidden="true">*</span></label>
+                <input type="text" id="ofName" placeholder="איך קוראים לך?" autocomplete="name" required aria-required="true" />
+              </div>
+              <div class="of-field">
+                <span class="of-label" id="ofTypeLabel">סוג האירוע</span>
+                <div class="of-chips" id="ofTypeChips" role="group" aria-labelledby="ofTypeLabel">
+                  <button type="button" class="of-chip" data-type="יום הולדת" aria-pressed="false">יום הולדת</button>
+                  <button type="button" class="of-chip" data-type="בר מצווה" aria-pressed="false">בר מצווה</button>
+                  <button type="button" class="of-chip" data-type="בת מצווה" aria-pressed="false">בת מצווה</button>
+                  <button type="button" class="of-chip" data-type="חתונה" aria-pressed="false">חתונה</button>
+                  <button type="button" class="of-chip" data-type="אחר" aria-pressed="false">אחר</button>
+                </div>
+              </div>
+              <div class="of-row">
+                <div class="of-field">
+                  <label for="ofDate">תאריך האירוע <span aria-hidden="true">*</span></label>
+                  <input type="date" id="ofDate" required aria-required="true" />
+                </div>
+                <div class="of-field">
+                  <label for="ofPeople">לכמה אנשים העוגה צריכה להספיק?</label>
+                  <input type="number" id="ofPeople" min="1" max="1000" step="1" inputmode="numeric" placeholder="למשל: 30" />
+                </div>
+              </div>
+              <div class="of-field">
+                <span class="of-label" id="ofDeliveryLabel">איסוף או משלוח</span>
+                <div class="of-chips" id="ofDeliveryChips" role="group" aria-labelledby="ofDeliveryLabel">
+                  <button type="button" class="of-chip" data-value="איסוף" aria-pressed="false">איסוף</button>
+                  <button type="button" class="of-chip" data-value="משלוח" aria-pressed="false">משלוח</button>
+                </div>
+                <div id="ofCityWrap" style="display:none; margin-top:12px;">
+                  <label for="ofCity" style="display:block; font-weight:600; font-size:0.98rem; margin-bottom:8px;">לאיזו עיר?</label>
+                  <input type="text" id="ofCity" placeholder="למשל: חדרה" />
+                </div>
+              </div>
+              <div class="of-field">
+                <span class="of-label" id="ofDairyLabel">חלבית או פרווה</span>
+                <div class="of-chips" id="ofDairyChips" role="group" aria-labelledby="ofDairyLabel">
+                  <button type="button" class="of-chip" data-value="חלבית" aria-pressed="false">חלבית</button>
+                  <button type="button" class="of-chip" data-value="פרווה" aria-pressed="false">פרווה</button>
+                </div>
+              </div>
+              <div class="of-field">
+                <label for="ofDesign">עיצוב מסוים / רעיון לעיצוב <span class="opt">(לא חובה)</span></label>
+                <textarea id="ofDesign" rows="3" placeholder="למשל: וינטג׳ ורוד עם סרטים, שם וגיל על העוגה..."></textarea>
+                <p class="of-hint">יש תמונת רפרנס שאהבתן? אפשר לצרף אותה בשיחה בוואטסאפ 📷</p>
+              </div>
+              <a id="ofSubmit" class="btn btn-wa of-submit" href="#">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
+                שליחה בוואטסאפ
+              </a>
+              <p class="of-send-note">שימו לב 💬 הלחיצה על הכפתור רק מכינה את ההודעה — כדי שהיא באמת תגיע אליי, צריך ללחוץ גם על חץ השליחה בתוך וואטסאפ 🩷</p>
+              <p class="of-browser-hint">הכפתור לא נפתח? לחצו על ⋯ למעלה ובחרו ״פתיחה בדפדפן״ — ואז זה עובד 🩷</p>
+              <a id="ofSubmitAlt" class="of-wa-alt-link" href="#">או לחצו כאן למעבר ישיר לוואטסאפ 💬</a>
+              <p class="of-error" id="ofError" role="alert">כדי לשלוח, חובה למלא שם ותאריך 🩷</p>
+            </form>
+            <p class="order-alt-label">מעדיפות פשוט לדבר קודם?</p>
+            <a class="btn btn-wa-alt" href="https://wa.me/message/ZXF67Y2R5U3OC1">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
+              שלחו הודעה רגילה בוואטסאפ
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Rental ===== -->
+      <div class="wrap rental">
+        <div class="rental-in">
+          <h2>הקונדיטוריה להשכרה</h2>
+          <p>הקונדיטוריה שלי פתוחה גם להשכרה לפי שעה, בשכונת הפארק, חדרה — <span class="price">150 ₪ + מע"מ לשעה</span>. לפרטים ותיאום, דברו איתי בוואטסאפ.</p>
+          <a class="btn btn-pink" href="https://wa.me/message/ZXF67Y2R5U3OC1">לפרטים בוואטסאפ</a>
+        </div>
+      </div>
+
+      <!-- ===== FAQ ===== -->
+      <section id="faq" style="padding-top:0">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="label">שאלות נפוצות</span>
+            <h2>כל מה שרציתן לדעת</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq">
+              <summary>איך מזמינים עוגה?<span class="chev">+</span></summary>
+              <div class="a"><p>פשוט שולחים לי הודעה בוואטסאפ עם התאריך של האירוע, ואם יש רפרנס לעיצוב שאהבתן — שולחים גם אותו. משם נמשיך יחד להצעה אישית שמתאימה בדיוק לכן.</p></div>
+            </details>
+            <details class="faq">
+              <summary>מאיפה אוספים? יש משלוח?<span class="chev">+</span></summary>
+              <div class="a"><p>האיסוף משכונת הפארק, חדרה. יש גם אפשרות למשלוח לחדרה והסביבה — נציין את זה בהזמנה.</p></div>
+            </details>
+            <details class="faq">
+              <summary>יש אפשרויות פרווה או ללא גלוטן?<span class="chev">+</span></summary>
+              <div class="a"><p>כן! יש עוגות פרווה וחלביות, וגם אפשרויות ללא גלוטן. ספרו לי מה מתאים לכן ונמצא את העוגה הנכונה.</p></div>
+            </details>
+            <details class="faq">
+              <summary>כמה עולה עוגה מעוצבת?<span class="chev">+</span></summary>
+              <div class="a"><p>המחיר נקבע לפי העיצוב והגודל, בהצעה אישית. שלחו לי הודעה עם התאריך והרעיון שלכן — ותקבלו הצעה מדויקת.</p></div>
+            </details>
+            <details class="faq">
+              <summary>אפשר לשכור את הקונדיטוריה?<span class="chev">+</span></summary>
+              <div class="a"><p>כן, הקונדיטוריה בשכונת הפארק בחדרה מושכרת לפי שעה — 150 ₪ + מע"מ לשעה. לפרטים ותיאום מועד, שלחו הודעה בוואטסאפ.</p></div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Accessibility statement ===== -->
+      <section id="accessibility" style="padding-top:0">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="label">נגישות</span>
+            <h2>הצהרת נגישות</h2>
+          </div>
+          <div class="a11y-body">
+            <p>האתר של בלונהיט — עוגות מעוצבות של נזי גואידטי. חשוב לנו שכל אחת ואחד יוכלו לגלוש באתר בנוחות, לראות את העוגות ולהזמין בקלות, ולכן ביצענו בו התאמות נגישות — ואנחנו ממשיכות לשפר אותו כל הזמן.</p>
+            <h3>ההתאמות שבוצעו באתר</h3>
+            <ul>
+              <li>מבנה עמוד סמנטי וסדר כותרות תקין, עם קישור "דלג לתוכן" בראש העמוד.</li>
+              <li>ניווט מלא במקלדת בכל חלקי האתר — התפריט, לשוניות הגלריה, כרטיסי הקטגוריות, טופס ההזמנה והתמונה המוגדלת — עם סימון מוקד (פוקוס) ברור על כל כפתור וקישור.</li>
+              <li>טקסט חלופי משמעותי לכל תמונות העוגות באתר.</li>
+              <li>ניגודיות צבעים מספקת בין הטקסטים לרקע שמאחוריהם.</li>
+              <li>תוויות ברורות לכל שדות הטופס ולכפתורי הבחירה, כולל ציון קולי של מצב "נבחר".</li>
+              <li>התמונה המוגדלת (לייטבוקס) ניתנת לתפעול מלא במקלדת: חצים למעבר בין תמונות, מקש Esc לסגירה, והמוקד נשאר בתוכה כל עוד היא פתוחה.</li>
+              <li>האתר מכבד את הגדרת "הפחתת תנועה" במכשיר — האנימציות והתנועות נעצרות למי שהגדירו כך.</li>
+              <li>הטקסטים באתר בנויים ביחידות יחסיות וניתנים להגדלה דרך הגדרות הדפדפן, והאתר מותאם לצפייה בנייד ובמחשב.</li>
+            </ul>
+            <h3>נתקלתן בקושי? ספרו לנו</h3>
+            <p>אנחנו עושות מאמץ מתמשך לשפר את נגישות האתר, אך ייתכן שחלקים מסוימים עדיין אינם נגישים במלואם. אם נתקלתן בבעיית נגישות או בכל קושי אחר בגלישה באתר, נשמח שתפנו אלינו — ונטפל בפנייה בהקדם האפשרי:</p>
+            <ul class="a11y-contact">
+              <li>אחראית נגישות: נזי גואידטי</li>
+              <li>טלפון: <a href="tel:+972509718595">050-9718595</a></li>
+              <li>דוא"ל: <a href="mailto:Nezigu@gmail.com">Nezigu@gmail.com</a></li>
+            </ul>
+            <p class="a11y-date">הצהרה זו עודכנה לאחרונה בתאריך 20.12.2026.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer / contact ===== -->
+    <footer id="contact">
+      <div class="wrap">
+        <img class="f-logo" src="assets/img-c4f527995915332.jpg" alt="הלוגו של בלונהיט — עוגות מעוצבות של נזי" loading="lazy" />
+        <h2>בואו נדבר על העוגה שלכן</h2>
+        <p class="f-sub">יום הולדת, חתונה, או סתם סיבה מתוקה לחגוג — שלחו הודעה ונתחיל לעצב.</p>
+        <div class="f-btns">
+          <a class="btn btn-wa" href="#orderForm">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
+            הזמנה בוואטסאפ
+          </a>
+          <a class="btn btn-ig" href="https://www.instagram.com/ballonahit" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85C2.42 3.92 3.94 2.38 7.15 2.27 8.42 2.21 8.8 2.2 12 2.2zm0 3.7a6.1 6.1 0 1 0 0 12.2 6.1 6.1 0 0 0 0-12.2zm0 10.06a3.96 3.96 0 1 1 0-7.92 3.96 3.96 0 0 1 0 7.92zm6.34-11.85a1.43 1.43 0 1 0 0 2.86 1.43 1.43 0 0 0 0-2.86z"/></svg>
+            ballonahit@ באינסטגרם
+          </a>
+        </div>
+        <p class="addr">איסוף: שכונת הפארק, חדרה · משלוחים לחדרה והסביבה</p>
+        <p class="close-line">נאפה באהבה, בחדרה 🩷</p>
+        <p class="copy">© נזי גואידטי — עוגות מעוצבות בהזמנה אישית</p>
+        <p class="f-a11y"><a href="#accessibility">הצהרת נגישות</a></p>
+      </div>
+    </footer>
+
+    <div class="float-stack">
+      <button type="button" class="float-btn to-top" id="toTop" aria-label="חזרה לראש העמוד">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5" /><path d="M5 12l7-7 7 7" /></svg>
+      </button>
+      <a class="float-btn float-ig" href="https://www.instagram.com/ballonahit" target="_blank" rel="noopener" aria-label="האינסטגרם של נזי">
+        <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85C2.42 3.92 3.94 2.38 7.15 2.27 8.42 2.21 8.8 2.2 12 2.2zm0 3.7a6.1 6.1 0 1 0 0 12.2 6.1 6.1 0 0 0 0-12.2zm0 10.06a3.96 3.96 0 1 1 0-7.92 3.96 3.96 0 0 1 0 7.92zm6.34-11.85a1.43 1.43 0 1 0 0 2.86 1.43 1.43 0 0 0 0-2.86z"/></svg>
+      </a>
+      <a class="float-btn float-wa" href="#orderForm" aria-label="הזמנה בוואטסאפ">
+      <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
+      </a>
+    </div>
+
+    <!-- ===== Lightbox ===== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="תמונה מוגדלת">
+      <button class="lb-btn lb-close" id="lbClose" aria-label="סגירה">✕</button>
+      <button class="lb-btn lb-prev" id="lbPrev" aria-label="התמונה הקודמת">‹</button>
+      <img id="lbImg" alt="" />
+      <div class="cap" id="lbCap"></div>
+      <div class="count" id="lbCount"></div>
+      <button class="lb-btn lb-next" id="lbNext" aria-label="התמונה הבאה">›</button>
+    </div>
+
+    <script>
+      /* ===== Order form -> WhatsApp =====
+         The send control is a real <a> whose href is rebuilt live on every
+         form change, so a tap is a plain link navigation to wa.me — it does
+         not depend on a form submit handler (which in-app mobile browsers
+         can swallow). While name/date are missing the href stays "#" and
+         the click shows the validation error instead of navigating. */
+      (function () {
+        var form = document.getElementById("orderForm");
+        if (!form) return;
+        var WA_BASE = "https://wa.me/972509718595";
+        var WA_APP_BASE = "whatsapp://send?phone=972509718595";
+        var sendLink = document.getElementById("ofSubmit");
+        var sendLinkAlt = document.getElementById("ofSubmitAlt");
+        var errorEl = document.getElementById("ofError");
+        var nameInput = document.getElementById("ofName");
+        var dateInput = document.getElementById("ofDate");
+        var selectedType = "";
+        var selectedDelivery = "";
+        var selectedDairy = "";
+        function setupChipGroup(containerId, attr, onChange) {
+          var container = document.getElementById(containerId);
+          if (!container) return function () { return ""; };
+          var groupChips = container.querySelectorAll(".of-chip");
+          var value = "";
+          groupChips.forEach(function (chip) {
+            chip.addEventListener("click", function () {
+              var wasActive = chip.classList.contains("active");
+              groupChips.forEach(function (c) { c.classList.remove("active"); c.setAttribute("aria-pressed", "false"); });
+              value = wasActive ? "" : chip.getAttribute(attr);
+              if (!wasActive) { chip.classList.add("active"); chip.setAttribute("aria-pressed", "true"); }
+              if (onChange) onChange(value);
+              hideError();
+              updateHref();
+            });
+          });
+          return function () { return value; };
+        }
+        var getType = setupChipGroup("ofTypeChips", "data-type", function (v) { selectedType = v; });
+        var cityWrap = document.getElementById("ofCityWrap");
+        var getDelivery = setupChipGroup("ofDeliveryChips", "data-value", function (v) {
+          selectedDelivery = v;
+          if (cityWrap) cityWrap.style.display = v === "משלוח" ? "block" : "none";
+        });
+        var getDairy = setupChipGroup("ofDairyChips", "data-value", function (v) { selectedDairy = v; });
+        function hideError() {
+          errorEl.classList.remove("show");
+          if (nameInput) nameInput.classList.remove("of-invalid");
+          if (dateInput) dateInput.classList.remove("of-invalid");
+        }
+        function showError() {
+          var nameVal = nameInput.value.trim();
+          var dateVal = dateInput.value;
+          var missing = [];
+          nameInput.classList.toggle("of-invalid", !nameVal);
+          dateInput.classList.toggle("of-invalid", !dateVal);
+          if (!nameVal) missing.push("שם");
+          if (!dateVal) missing.push("תאריך");
+          errorEl.textContent = "כדי לשלוח, חובה למלא " + missing.join(" ו") + " 🩷";
+          errorEl.classList.add("show");
+          var firstMissing = !nameVal ? nameInput : dateInput;
+          firstMissing.scrollIntoView({ behavior: "smooth", block: "center" });
+          firstMissing.focus({ preventScroll: true });
+        }
+        function buildWaText() {
+          selectedType = getType();
+          selectedDelivery = getDelivery();
+          selectedDairy = getDairy();
+          var nameVal = nameInput.value.trim();
+          var dateVal = dateInput.value;
+          if (!nameVal || !dateVal) return null;
+          var peopleVal = document.getElementById("ofPeople").value.trim();
+          var cityEl = document.getElementById("ofCity");
+          var cityVal = cityEl ? cityEl.value.trim() : "";
+          var designVal = document.getElementById("ofDesign").value.trim();
+          var lines = [];
+          lines.push("היי נזי 🩷 אני " + nameVal + ", אשמח להזמין עוגה!");
+          if (selectedType) lines.push("• סוג אירוע: " + selectedType);
+          var d = new Date(dateVal + "T12:00:00");
+          var dateStr = isNaN(d.getTime())
+            ? dateVal
+            : d.toLocaleDateString("he-IL", { weekday: "long", day: "numeric", month: "numeric", year: "numeric" });
+          lines.push("• תאריך: " + dateStr);
+          if (peopleVal) lines.push("• לכמה אנשים: " + peopleVal);
+          if (selectedDelivery) lines.push("• איסוף או משלוח: " + selectedDelivery);
+          if (selectedDelivery === "משלוח" && cityVal) lines.push("• עיר למשלוח: " + cityVal);
+          if (selectedDairy) lines.push("• חלבית או פרווה: " + selectedDairy);
+          if (designVal) lines.push("• עיצוב: " + designVal);
+          return encodeURIComponent(lines.join("\n"));
+        }
+        function buildWaUrl() {
+          var text = buildWaText();
+          return text ? WA_BASE + "?text=" + text : null;
+        }
+        function buildWaAppUrl() {
+          var text = buildWaText();
+          return text ? WA_APP_BASE + "&text=" + text : null;
+        }
+        function updateHref() {
+          var url = buildWaUrl();
+          var appUrl = buildWaAppUrl();
+          if (url) {
+            sendLink.setAttribute("href", url);
+          } else {
+            sendLink.setAttribute("href", "#");
+          }
+          if (sendLinkAlt) {
+            if (appUrl) {
+              sendLinkAlt.setAttribute("href", appUrl);
+            } else {
+              sendLinkAlt.setAttribute("href", "#");
+            }
+          }
+        }
+        form.addEventListener("input", function () { hideError(); updateHref(); });
+        form.addEventListener("change", updateHref);
+        if (sendLink) {
+          sendLink.addEventListener("click", function (e) {
+            /* Read-only validation: never mutate the href during the click.
+               Rewriting href inside the click handler makes some in-app
+               mobile browsers treat the tap as a popup/new-tab attempt and
+               swallow it. The href is already kept live by the input/change
+               handlers above, so a valid tap is a plain same-tab navigation
+               to wa.me — the link has no target attribute and nothing in
+               this path opens a new window or tab. */
+            if (!buildWaUrl()) {
+              e.preventDefault();
+              showError();
+            }
+            /* valid: do nothing — the browser follows the live href to wa.me */
+          });
+        }
+        if (sendLinkAlt) {
+          sendLinkAlt.addEventListener("click", function (e) {
+            if (!buildWaAppUrl()) {
+              e.preventDefault();
+              showError();
+            }
+            /* valid: do nothing — the browser follows the live href to whatsapp:// */
+          });
+        }
+        /* Enter key inside a field submits the form: route it through the link. */
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          updateHref();
+          if (buildWaUrl()) {
+            window.location.href = sendLink.getAttribute("href");
+          } else {
+            showError();
+          }
+        });
+        updateHref();
+      })();
+    </script>
+
+    <script>
+      /* ===== Gallery + lightbox =====
+         To add a photo: drop the file in assets/ and add one line below
+         with cat: "birthday", "vintage", "wedding", "mitzvah", "bento", "gan" or "desserts"
+         (or cat: "bento" for a photo in two categories).
+         Each photo ships as a single web-optimized copy (max 1100px);
+         the grid and the lightbox both load that same file. */
+      var CAKES = [
+/* ===== וינטג' קלאסי ===== */
+    { src: "assets/img-8ae761c0ae112124.jpg", cat: "vintage", cap: "וינטג' לבן עם סרטים חומים, 17 🤎", alt: "עוגת וינטג' לבנה עם זילוף למבת' וסרטים חומים והמספר 17" },
+    { src: "assets/img-d908ebbcb9107156.jpg", cat: "vintage", cap: "לבן־ירוק לנועם 💚", alt: "עוגה לבנה עם זילוף ירוק והכיתוב מזל טוב לנועם" },
+    { src: "assets/img-2ca98ce289101480.jpg", cat: "vintage", cap: "לב לבן — מזל טוב לאמא 🤍", alt: "עוגת לב לבנה בסגנון וינטג' עם סרטים והכיתוב מזל טוב לאמא" },
+    { src: "assets/img-18b8f5fd0d99660.jpg", cat: "vintage", cap: "וינטג' לבן עם ורדונים ורודים 🌹", alt: "עוגה לבנה עם זילוף למבת' וורדונים ורודים קטנים" },
+    { src: "assets/img-7623158564100872.jpg", cat: "vintage", cap: "סרטים צבעוניים על לבן 🎀", alt: "עוגה לבנה עם זילוף וסרטים צבעוניים והכיתוב Happy Birthday" },
+    { src: "assets/img-37e46e37d8133896.jpg", cat: "vintage", cap: "וינטג' ורוד לאליה, חוגגת 8 🎀", alt: "עוגה ורודה עם זילוף וסרטים והכיתוב אליה חוגגת 8" },
+    { src: "assets/img-82b699983a90536.jpg", cat: "vintage", cap: "Mom's Slice עם פרחים 🌸", alt: "עוגה לבנה עם הכיתוב Mom's Slice ופרחים מזולפים בפינה" },
+    { src: "assets/img-14d8083cdc122964.jpg", cat: "vintage", cap: "כתר זהב לשירן, 40 👑", alt: "עוגה לבנה בסגנון וינטג' עם כתר זהב, סרטי זהב והכיתוב Shiran 40" },
+    { src: "assets/img-97c8d6277d97392.jpg", cat: "vintage", cap: "לב ורוד לקרין, 35 🩷", alt: "עוגת לב ורודה בסגנון וינטג' עם סרטים והכיתוב Happy Birthday Karin 35" },
+    { src: "assets/img-325e9fdb3870064.jpg", cat: "vintage", cap: "Sweet Sixteen עם לבבות כחולים 💙", alt: "עוגה לבנה עם לבבות כחולים קטנים והכיתוב Sweet Sixteen" },
+    { src: "assets/img-864f19e3ed125380.jpg", cat: "vintage", cap: "עוגת כלה עם ברכת כלה 🤍", alt: "עוגה לבנה עם דמות כלה, סרטי זהב וברכת כלה מעל" },
+    { src: "assets/img-475c65b1f6145868.jpg", cat: "vintage", cap: "סטיץ' ורוד למיי אסתר, גיל 3 🩷", alt: "עוגה עם זילוף ורוד, סרטים ותמונת סטיץ' ואנג'ל והכיתוב Mei Esther 3" },
+    { src: "assets/img-5f64211664116336.jpg", cat: "vintage", cap: "סרטים ורודים — Happy Birthday 24 🎀", alt: "עוגה לבנה עם זילוף וסרטים ורודים והכיתוב Happy Birthday 24" },
+    { src: "assets/img-e56f985367116108.jpg", cat: "vintage", cap: "ירוק־לבן לאיתמר, 36 💚", alt: "עוגה לבנה עם סרטים ירוקים, חולצת כדורגל והכיתוב Itamar 36" },
+    { src: "assets/img-45ce508d28115604.jpg", cat: "vintage", cap: "כתר זהב לריקי, 70 👑", alt: "עוגה לבנה עם כתר זהב, פרחים והכיתוב מזל טוב ריקי 70" },
+    { src: "assets/img-9de12e6a31100672.jpg", cat: "vintage", cap: "רוזטות וספרינקלס 🌸", alt: "עוגה ורודה בהירה עם רוזטות לבנות וספרינקלס צבעוניים" },
+    { src: "assets/img-a56a0cc032121804.jpg", cat: "vintage", cap: "פרחים וזהב לגיל 80 🌸", alt: "עוגה לבנה עם פרחים צבעוניים והמספר 80 בזהב" },
+    { src: "assets/img-34f4623b33106352.jpg", cat: "vintage", cap: "קלאסית לבנה עם מונוגרם ורוד 🤍", alt: "עוגה לבנה בסגנון וינטג' עם מונוגרם NB ורוד" },
+    { src: "assets/img-1f2969d551112344.jpg", cat: "vintage", cap: "סרטים ורודים ולבבות לגיל 20 🎀", alt: "עוגה לבנה עם זילוף, סרטים ורודים ולבבות והמספר 20" },
+    { src: "assets/img-fe671b17c6176508.jpg", cat: "vintage", cap: "לב לבן לאלה, חוגגת 12 🤍", alt: "עוגת לב לבנה בסגנון וינטג' עם סרטים והכיתוב אלה חוגגת 12" },
+    { src: "assets/img-b8c425ad2c225400.jpg", cat: "vintage", cap: "סרטי זהב לאביה, 12 ✨", alt: "עוגה לבנה עם זילוף, סרטי זהב והכיתוב אביה 12" },
+    { src: "assets/img-1c42247d66159672.jpg", cat: "vintage", cap: "סרטי זהב — Happy Birthday ✨", alt: "עוגה לבנה עם סרטי זהב וכיתוב Happy Birthday שחור" },
+    { src: "assets/img-fc1dddb311178424.jpg", cat: "vintage", cap: "פירות יער — יום הולדת שמח 70 🫐", alt: "עוגה לבנה עם פטל ואוכמניות והכיתוב יום הולדת שמח 70 בזהב" },
+    { src: "assets/img-56c6eb8038202440.jpg", cat: "vintage", cap: "לב ורוד לירין, 21 🖤", alt: "עוגת לב ורודה עם סרטים שחורים והכיתוב ירין מזל טוב 21" },
+    { src: "assets/img-2426ad5348185104.jpg", cat: "vintage", cap: "לב שחור — 356 Days For Us 🖤", alt: "עוגת לב שחורה עם תמונות והכיתוב Days For Us 356" },
+    { src: "assets/img-d7650c1348196408.jpg", cat: "vintage", cap: "בז' עם ורדונים — Sweet Sixteen 🌹", alt: "עוגה בצבע בז' עם זילוף למבת' וורדונים ורודים והכיתוב Sweet Sixteen" },
+    { src: "assets/img-1473e231ca210960.jpg", cat: "vintage", cap: "סרטים אדומים לרונית ❤️", alt: "עוגה לבנה עם זילוף וסרטים אדומים והכיתוב Happy Birthday Ronit" },
+    { src: "assets/img-550128d97e174516.jpg", cat: "vintage", cap: "וינטג' ורוד דו־קומתי לריף, גיל 2 🎀", alt: "עוגה ורודה דו־קומתית בסגנון וינטג' עם אבני חן והכיתוב Reef 2" },
+    { src: "assets/img-5a2907fc00181916.jpg", cat: "vintage", cap: "וינטג' עם ארנבת לנועה, גיל שנה 🐰", alt: "עוגה בצבע שמנת־ורוד בסגנון וינטג' עם ארנבת והכיתוב נועה 1" },
+    { src: "assets/img-9c069d664c127128.jpg", cat: "vintage", cap: "פרוסות תפוזים לאילה 🍊", alt: "עוגה לבנה עם פרוסות תפוז מיובשות ופרחים והכיתוב Ayala" },
+    { src: "assets/img-ab68283be4143160.jpg", cat: "vintage", cap: "מאמה מיה — Young and Sweet Only 17 💙", alt: "עוגה בסגנון מאמה מיה עם דלתות כחולות, ורדונים והכיתוב Young and Sweet Only 17" },
+    { src: "assets/img-a67cc6efe7227148.jpg", cat: "vintage", cap: "ברבי ורודה למאיה, חוגגת 2 💖", alt: "עוגת ברבי ורודה עם זילופים וסרטים והכיתוב מאיה חוגגת 2" },
+    { src: "assets/img-b409e3cf29167356.jpg", cat: "vintage", cap: "ורדונים ורודים לטליה, 12 🌹", alt: "עוגה לבנה בסגנון וינטג' עם ורדונים ורודים, סרטים ורודים והכיתוב טליה 12" },
+    { src: "assets/img-df47c76fa9214396.jpg", cat: "vintage", cap: "ורוד כהה לאדל 🌸", alt: "עוגה ורודה כהה עם זילוף, פרחים קטנים ופפיון והכיתוב Adel Oen" },
+    { src: "assets/img-31eaf45794195352.jpg", cat: "vintage", cap: "Boy or Girl עם סרטים 💙🩷", alt: "עוגה לבנה עם סרטים ורודים ותכולים וסימני שאלה והכיתוב Boy or Girl" },
+    { src: "assets/img-5ff7fbfe33193428.jpg", cat: "vintage", cap: "כתר זהב ופרחים לסבתא, 70 👑", alt: "עוגה לבנה עם כתר זהב גדול, פרחים והכיתוב מזל טוב סבתא 70" },
+    { src: "assets/img-69a26a4f7d164348.jpg", cat: "vintage", cap: "כתר זהב למלך שלמה, 50 👑", alt: "עוגה לבנה עם כתר זהב והכיתוב המלך שלמה 50" },
+    { src: "assets/img-06c11dfbe1171028.jpg", cat: "vintage", cap: "כתר קריסטל לשירן, חוגגת 29 👑", alt: "עוגה בצבע שמנת עם כתר קריסטל, סרטי זהב והכיתוב שירן חוגגת 29" },
+    { src: "assets/img-e32d77c451124468.jpg", cat: "vintage", cap: "לב לאמא המלכה שלנו 👑", alt: "עוגת לב לבנה עם ורדונים ורודים והכיתוב מזל טוב לאמא המלכה שלנו" },
+    { src: "assets/img-843fc72b28195832.jpg", cat: "vintage", cap: "תמונות פולארויד על לבן 📸", alt: "עוגה לבנה חלקה עם תמונות פולארויד של הזוג וכיתוב Happy Birthday בזהב" },
+    { src: "assets/img-187b870eda168756.jpg", cat: "vintage", cap: "Boy or Girl עם טופר 🎈", alt: "עוגה לבנה עם זילוף, סרטי שמנת וטופר Boy or Girl עם בלונים וכוכבים" },
+        { src: "assets/img-3463546f32136860.jpg", cat: "birthday", cap: "גיבורי־על לאימרי, גיל 4 🦸", alt: "עוגה עם גיבורי־על — באטמן, ספיידרמן, האלק וקפטן אמריקה — והכיתוב אימרי 4" },
+        { src: "assets/img-3e4a86703d123216.jpg",        cat: "bento", cap: "רנה חוגגת 5 בבנטו ורוד 🩷", alt: "עוגת בנטו ורודה בקופסה עם הכיתוב רנה חוגגת 5" },
+        { src: "assets/img-a79590bbde272040.jpg",          cat: "bento", cap: "סמיילים ופרחים לגיל 21 😊", alt: "עוגה לבנה עם סמיילים צהובים, פרחים צבעוניים והמספר 21" },
+        { src: "assets/img-b09458090d190060.jpg",     cat: "vintage", cap: "וינטג' עם ורדים קטנטנים 🌹", alt: "עוגת וינטג' בצבע שמנת עם ורדים ורודים קטנים מזולפים" },
+        { src: "assets/img-e0825acfed113404.jpg",    cat: "vintage", cap: "לב ורוד לנסיכה 👑", alt: "עוגת לב ורודה עם הכיתוב Happy Birthday Princess" },
+        { src: "assets/img-6dbe43e252121760.jpg",      cat: "vintage", cap: "כתר כסף למלכה 👑", alt: "עוגה לבנה בסגנון וינטג' עם כתר כסף מנצנץ" },
+        { src: "assets/img-ed5510595f121468.jpg",        cat: "bento", cap: "בנטו 23 עם פפיונים שחורים 🖤", alt: "עוגת בנטו לבנה עם המספר 23 ופפיונים שחורים, בקופסת בנטו" },
+        { src: "assets/img-b62088331d157428.jpg", cat: "bento", cap: "בנטו אדום ל־Birthday Girl, גיל 14 ❤️", alt: "עוגת בנטו אדומה בקופסה עם הכיתוב Birthday Girl 14" },
+        { src: "assets/img-a6a9e592bd102472.jpg",        cat: "bento", cap: "בנטו עם חוש הומור 😄", alt: "עוגת בנטו לבנה בקופסה עם אף מבצק סוכר וכיתוב הומוריסטי בעברית" },
+        { src: "assets/img-15feae810197404.jpg",        cat: "bento", cap: "ספיידרמן לגיל 3 🕷️", alt: "עוגה עם מסכת ספיידרמן, קורי עכביש והמספר 3 בזהב" },
+        { src: "assets/img-b225643405144540.jpg",        cat: "vintage", cap: "שנה של אהבה ❤️", alt: "עוגת לב אדומה עם סרטים והכיתוב 1 Year Love" },
+        { src: "assets/img-b6f348241c180164.jpg",       cat: "vintage", cap: "דובדבנים על ורוד 🍒", alt: "עוגה ורודה עם דובדבנים מזולפים וכיתוב בעברית" },
+        { src: "assets/img-d77c3f2a58207964.jpg",         cat: "vintage", cap: "שנה לרומי, עם פפיונים סגולים 🎀", alt: "עוגה לבנה עם הכיתוב Happy Birthday Romi 1 ופפיונים סגולים" },
+        { src: "assets/img-29caa4fca1199136.jpg",  cat: "bento", cap: "סטיץ' ורוד לאדל, גיל 9 🩷", alt: "עוגה ורודה עם דמות סטיץ' והכיתוב אדל 9" },
+        { src: "assets/img-bbfacb3173196740.jpg",      cat: "bento", cap: "אבא, אתה הזכייה שלנו 🏆", alt: "עוגת לוטו עם מפלצות צבעוניות, המספר 34 וכיתוב זהב בעברית" },
+        { src: "assets/img-e3af292cdc203744.jpg",      cat: "bento", cap: "חד־קרן קסום 🦄", alt: "עוגת חד־קרן לבנה עם קרן זהב ורעמה צבעונית" },
+        { src: "assets/img-9d153acc8b233224.jpg", cat: "bento", cap: "בנטו טיקטוק עם כנפי זהב לריוי, 10 ✨", alt: "עוגת בנטו ורודה בקופסה עם לוגו טיקטוק, כנפי זהב והכיתוב ריוי 10" },
+        { src: "assets/img-36cde3075b236064.jpg",   cat: "bento", cap: "בנטו פו הדב המתוק 🍯", alt: "עוגת בנטו לבנה בקופסה עם פו הדב והכיתוב Happy Birthday" },
+        { src: "assets/img-01c1eac980166848.jpg",   cat: "vintage", cap: "לב ורוד לאופק 🩷", alt: "עוגת לב ורודה עם פרפרים והכיתוב Happy Birthday Ofek" },
+        { src: "assets/img-e5d9de38d8263656.jpg", cat: "bento", cap: "סטיץ' פרוותי לגיל 7 💙", alt: "עוגה בצורת פני סטיץ' עם זילוף פרוותי כחול והמספר 7" },
+        { src: "assets/img-30fcd6fbab147036.jpg",    cat: "bento", cap: "Boy or Girl? 🩷💙", alt: "עוגה לבנה עם ציור דמות מקל והכיתוב Boy or Girl לחשיפת מין התינוק" },
+        { src: "assets/img-99b536aebf107812.jpg",    cat: "birthday", cap: "עוגה שהיא כולה לבבות 🩷🤍", alt: "עוגה מכוסה לבבות מרשמלו ורודים ולבנים" },
+        { src: "assets/img-02666d43ba107960.jpg",   cat: "wedding",  cap: "לבן, נקי, ומושלם ליום הגדול 🤍", alt: "עוגת חתונה לבנה דו־קומתית עם ראשי תיבות בזהב" },
+        { src: "assets/img-1e3bc8549e150768.jpg",    cat: "birthday", cap: "לטייל בעולם — אבל עם עוגה ✈️🩷", alt: "עוגת טיולים עם מטוס, גלובוס ודרכון" },
+        { src: "assets/img-59e74bd705109292.jpg",  cat: "vintage", cap: "76 שנים של יופי 🌸", alt: "עוגה לבנה עם פרחים לגיל 76" },
+        { src: "assets/img-1540b8bbb7130144.jpg",     cat: "birthday", cap: "Happy Birthday My Love 🖤", alt: "עוגה שחורה עם תמונות אישיות" },
+        { src: "assets/img-6dc87ab442120916.jpg",    cat: "birthday", cap: "ספארי מתוק לגיל שנה 🦁", alt: "עוגת ספארי עם חיות לגיל שנה" },
+        { src: "assets/img-eff9b0d42d100020.jpg",   cat: "vintage", cap: "עוגת תמונה שהיא כולה היא 🩷", alt: "עוגה עם תמונת ילדה ועוגה קטנה מעל" },
+        { src: "assets/img-0a26c0f48b82388.jpg",       cat: "vintage", cap: "פרוסה של אהבה לאמא 🩷", alt: "עוגת Mom's Slice עם חתך צבעוני" },
+        { src: "assets/img-3330105862137548.jpg",     cat: "birthday", cap: "חגיגה של ממש 🎉", alt: "עוגה צבעונית עם דמויות" },
+        { src: "assets/img-28cbe7d26392416.jpg", cat: "vintage", cap: "לב וינטג' עם פפיונים 🤍", alt: "עוגת לב לבנה בסגנון וינטג' עם סרטים" },
+/* ===== ימי הולדת — חדשות ===== */
+    { src: "assets/img-7488c697c099576.jpg", cat: "birthday", cap: "לגו צבעוני לגיא, גיל 2 🧱", alt: "עוגה דו־קומתית עם קוביות לגו והכיתוב גיא 2" },
+    { src: "assets/img-c8905a5961122948.jpg", cat: "birthday", cap: "ספארי מתוק לאלאן, גיל שנה 🦁", alt: "עוגת ספארי עם פיל, אריה, קוף ודובי והכיתוב אלאן 1" },
+    { src: "assets/img-a0e9b654f2124272.jpg", cat: "birthday", cap: "המבורגר מלכותי עם צ'יפס 🍔", alt: "עוגה בצורת המבורגר עם כתר זהב, צ'יפס ורטבים" },
+    { src: "assets/img-d2f0575657143132.jpg", cat: "birthday", cap: "רובלוקס לגיל 9 🎮", alt: "עוגת רובלוקס תכלת עם דמויות המשחק והמספר 9" },
+    { src: "assets/img-434933d363150220.jpg", cat: "birthday", cap: "ספיידרמן לגיל 3 🕷️", alt: "עוגה עם ספיידרמן והמספר 3" },
+    { src: "assets/img-b57b1f14b0139844.jpg", cat: "birthday", cap: "רובלוקס לתומר, גיל 9 🎮", alt: "עוגת רובלוקס עם דמויות המשחק והכיתוב תומר 9" },
+    { src: "assets/img-30a1258e57103328.jpg", cat: "birthday", cap: "מיני מאוס לגיל 2 🎀", alt: "עוגה לבנה עם מיני מאוס, פפיון ורוד והמספר 2" },
+    { src: "assets/img-e265835bc0135620.jpg", cat: "birthday", cap: "פוקימון לאריאל ומאור ⚡", alt: "עוגת פוקימון צהובה עם פיקאצ'ו והכיתוב אריאל מאור" },
+    { src: "assets/img-1d898fe88d141104.jpg", cat: "birthday", cap: "ספארי ורוד לאלה, גיל 4 🦒", alt: "עוגת ספארי ורודה עם חיות הג'ונגל והכיתוב אלה 4" },
+    { src: "assets/img-7999bfbf5b144856.jpg", cat: "birthday", cap: "מכבי תל אביב לאוהד הצעיר, גיל 5 ⚽", alt: "עוגת כדורגל צהובה של מכבי תל אביב עם תמונת הילד והמספר 5" },
+    { src: "assets/img-09c5f139e7137032.jpg", cat: "birthday", cap: "אוצר של מזל טוב 💰", alt: "עוגה עם מטבעות זהב, שטרות כסף ותיבת אוצר" },
+    { src: "assets/img-e7ed0639d9113484.jpg", cat: "birthday", cap: "סטיץ' ואנג'ל גולשים, גיל 5 🏄‍♀️", alt: "עוגה ורודה עם סטיץ' ואנג'ל וגלשנים" },
+    { src: "assets/img-4b6ba1c329110340.jpg", cat: "birthday", cap: "ספארי מתוק לגיל 2 🦁", alt: "עוגת ספארי עם אריה, ג'ירפה וסוס והמספר 2" },
+    { src: "assets/img-6b34aed1cc147500.jpg", cat: "birthday", cap: "מלך הקזינו 🎰", alt: "עוגה שחורה בעיצוב קזינו עם קלפים, צ'יפים וכסף והכיתוב King of Casino" },
+    { src: "assets/img-988acf1cf5135800.jpg", cat: "birthday", cap: "ספארי לעבד אלרחמן, גיל שנה 🦁", alt: "עוגת ספארי עם אריה ופיל והכיתוב Abd Alrahman 1" },
+    { src: "assets/img-a505a94c4b179220.jpg", cat: "birthday", cap: "גבי ואלזה לאמור, חוגגת 4 🎀", alt: "עוגה ורודה עם גבי מבית הבובות ואלזה והכיתוב אמור חוגגת 4" },
+    { src: "assets/img-83aa65c29e187508.jpg", cat: "birthday", cap: "קשת בענן לנלה וזוהי, גיל שנה 🌈", alt: "עוגה בצבעי קשת עם פרחים ופרפרים והכיתוב Nala Zohi 1" },
+    { src: "assets/img-159f2f67f9177460.jpg", cat: "birthday", cap: "מיני מאוס באפור ואדום 🎀", alt: "עוגה אפורה עם מיני מאוס, פפיון אדום ובלונים" },
+    { src: "assets/img-289a066ed2178624.jpg", cat: "birthday", cap: "רונאלדו לאוהד, גיל 6 ⚽", alt: "עוגת כדורגל עם רונאלדו, גביע והכיתוב Gool 6" },
+    { src: "assets/img-ede51e5639155452.jpg", cat: "birthday", cap: "דובי מתוק לגיל שנה 🧸", alt: "עוגה לבנה־תכלת עם דובי והמספר 1" },
+    { src: "assets/img-22dc22e17d219924.jpg", cat: "birthday", cap: "ציידות השדים לאליאן, גיל 7 🎤", alt: "עוגה סגולה עם ציידות השדים של הקיי־פופ והכיתוב Eliane 7" },
+    { src: "assets/img-c6cd3be278200556.jpg", cat: "birthday", cap: "פאו פטרול לדין, גיל 5 🐾", alt: "עוגה אפורה עם גורי מפרץ ההרפתקאות והכיתוב דין 5" },
+    { src: "assets/img-2692424a3c192172.jpg", cat: "birthday", cap: "צעצוע של סיפור למיטל, גיל 4 🤠", alt: "עוגה ורודה עם וודי, באז וחבריהם והכיתוב מיטל 4" },
+    { src: "assets/img-2352b2f1d5207468.jpg", cat: "birthday", cap: "בראול סטארס לאיתמר, גיל 10 ⭐", alt: "עוגת בראול סטארס עם פסים כחולים והכיתוב איתמר 10" },
+    { src: "assets/img-83f6ac363a161332.jpg", cat: "birthday", cap: "הארי פוטר להודיה 🪄", alt: "עוגת הארי פוטר עם הדוויג, דובי וצעיף גריפינדור והכיתוב Hodaya" },
+    { src: "assets/img-d9c37da479170352.jpg", cat: "birthday", cap: "מסי לאוהד הקטן, גיל 6 ⚽", alt: "עוגת כדורגל תכלת עם מסי, גביע ותמונת הילד והמספר 6" },
+    { src: "assets/img-e50d04c8d9194160.jpg", cat: "birthday", cap: "מיקי מאוס לגיל 4 🐭", alt: "עוגה לבנה עם מיקי מאוס והמספר 4" },
+    { src: "assets/img-2124166200207784.jpg", cat: "birthday", cap: "פאו פטרול דו־קומתי, גיל 4 🐾", alt: "עוגה דו־קומתית עם גורי מפרץ ההרפתקאות והמספר 4" },
+    { src: "assets/img-7dd7f18c78156736.jpg", cat: "birthday", cap: "הלו קיטי מתוקה 🎀", alt: "עוגה ורודה עם הלו קיטי ופפיון אדום" },
+    { src: "assets/img-b88cb35ccf178788.jpg", cat: "birthday", cap: "מיינקראפט למייקל, גיל 5 ⛏️", alt: "עוגת מיינקראפט עם סטיב, קריפר והכיתוב מייקל 5" },
+    { src: "assets/img-e7c7fad332176720.jpg", cat: "birthday", cap: "חלאקה חגיגית, גיל 3 ✂️", alt: "עוגת חלאקה לבנה־כסופה עם מספריים והמספר 3" },
+    { src: "assets/img-654dc1368a200644.jpg", cat: "birthday", cap: "אליס בארץ הפלאות למיאל, גיל שנה 🐰", alt: "עוגת אליס בארץ הפלאות עם שעון, קלפים ואוזני ארנב והכיתוב מיאל 1" },
+    { src: "assets/img-604d1869a4164944.jpg", cat: "birthday", cap: "מלך האריות לניתאי 🦁", alt: "עוגה עם סימבה ממלך האריות והכיתוב ניתאי" },
+    { src: "assets/img-65acc87573151344.jpg", cat: "birthday", cap: "ספורה לעלמה, גיל 8 💄", alt: "עוגה בעיצוב ספורה עם מוצרי איפור והכיתוב עלמה 8" },
+    { src: "assets/img-f44f3fc4b5155840.jpg", cat: "birthday", cap: "המפקד — מזל טוב 🎖️", alt: "עוגה בעיצוב המפקד עם כומתה, דגל ישראל וירקות והכיתוב המפקד מזל טוב" },
+    { src: "assets/img-97f3db5ecd135300.jpg", cat: "birthday", cap: "הביטלס ליוסי, 80 🎸", alt: "עוגה דו־קומתית בעיצוב הביטלס עם אקורדיון והכיתוב Yosi 80" },
+    { src: "assets/img-b987cc20f4164520.jpg", cat: "birthday", cap: "ויסקי ומזל טוב, 40 🥃", alt: "עוגה עם דריפ שוקולד, בקבוקי ויסקי וכסף והמספר 40" },
+    { src: "assets/img-9cd8e3da4a165932.jpg", cat: "birthday", cap: "LOL לליה, גיל 6 🎀", alt: "עוגה דו־קומתית עם בובות LOL והכיתוב ליה 6" },
+    { src: "assets/img-1068358b61147084.jpg", cat: "birthday", cap: "חוף ים מתוק לגיל 9 🏖️", alt: "עוגה בעיצוב חוף ים עם דקל, שמשייה וכוכבי ים והמספר 9" },
+    { src: "assets/img-c059a3a412137056.jpg", cat: "birthday", cap: "סקווידוויד — You Did It! 🎉", alt: "עוגה עם סקווידוויד מבובספוג וכיתוב You Did It" },
+    { src: "assets/img-16877bc584168260.jpg", cat: "birthday", cap: "אריחים כחולים לאלין 💙", alt: "עוגה בעיצוב אריחים פורטוגזיים כחולים עם מסגרת צהובה והכיתוב Alin" },
+    { src: "assets/img-065156ee09181568.jpg", cat: "birthday", cap: "מכוניות לגיל 5 🏎️", alt: "עוגה עם מכוניות — מקווין וחברים — והמספר 5" },
+    { src: "assets/img-aea4abc127154512.jpg", cat: "birthday", cap: "פאו פטרול לגיל 3 🐾", alt: "עוגה עם גורי מפרץ ההרפתקאות והמספר 3" },
+    { src: "assets/img-f7737e767d193932.jpg", cat: "birthday", cap: "ברבי חוגגת 18 🍾", alt: "עוגה ורודה עם ברבי ובקבוקי שמפניה מיניאטוריים לגיל 18" },
+    { src: "assets/img-9b79d9eaf2175248.jpg", cat: "birthday", cap: "המירוץ למיליון לאנה, חוגגת 8 🏁", alt: "עוגה בעיצוב המירוץ למיליון עם מטוס ודגלים והכיתוב אנה חוגגת 8" },
+    { src: "assets/img-b6b0ab7e9e150652.jpg", cat: "birthday", cap: "כדורסל לאורן, גיל 11 🏀", alt: "עוגה כתומה בעיצוב כדורסל והכיתוב Oran 11" },
+    { src: "assets/img-ea5fc81bcb151608.jpg", cat: "birthday", cap: "פול מון לאריאל 🌕", alt: "עוגה שחורה עם סרטי ניאון צבעוניים והכיתוב Ariel Full Moon" },
+    { src: "assets/img-eac7e4ee92176064.jpg", cat: "birthday", cap: "כספת הכסף של משה 💰", alt: "עוגה בצורת כספת שחורה מלאה שטרות כסף" },
+    { src: "assets/img-5aaa1512c5126156.jpg", cat: "birthday", cap: "קרמיט המתוק 🐸", alt: "עוגה ירוקה עם פני קרמיט הצפרדע" },
+    { src: "assets/img-7a7e3ebbf3161424.jpg", cat: "birthday", cap: "חצי נסיכות, חצי פאו פטרול 👸🐾", alt: "עוגה חצויה — צד נסיכות דיסני וצד מפרץ ההרפתקאות" },
+    { src: "assets/img-46fc2fb38f156456.jpg", cat: "birthday", cap: "ספארי לריי, גיל 2 🦁", alt: "עוגת ספארי עם אריה ופיל והכיתוב Ray 2" },
+    { src: "assets/img-3c4b7a1644185756.jpg", cat: "birthday", cap: "חוף ים לגיל 18 🏖️", alt: "עוגה בעיצוב חול ים וצדפות עם המספר 18" },
+    { src: "assets/img-3ef693ef27171352.jpg", cat: "birthday", cap: "קבלן מספר 1 🚜", alt: "עוגה אפורה עם טרקטורים וכתר והכיתוב קבלן מס 1" },
+    { src: "assets/img-d59cc88d57142268.jpg", cat: "birthday", cap: "מטוסים לאיתן, גיל 4 ✈️", alt: "עוגה תכלת עם מטוסים ועננים והכיתוב איתן 4" },
+    { src: "assets/img-87d826a834164696.jpg", cat: "birthday", cap: "סרט של חיים לחנן, 60 🎬", alt: "עוגה לבנה עם סרט צילום של תמונות והכיתוב Hanan 60" },
+    { src: "assets/img-0e3092f74e150668.jpg", cat: "birthday", cap: "בראול סטארס לגיל 7 ⭐", alt: "עוגה צהובה עם דמויות בראול סטארס והמספר 7" },
+    { src: "assets/img-97e6f206db142768.jpg", cat: "birthday", cap: "דובי מתוק ל־Baby Ephraim 🧸", alt: "עוגה בצבעי בז' עם דובי, עננים וכוכבי זהב והכיתוב Baby Ephraim" },
+    { src: "assets/img-498f73ee2c177688.jpg", cat: "birthday", cap: "סוניק וספיידרמן — חגיגה כפולה 💙❤️", alt: "עוגה אפורה עם סוניק וספיידרמן לשני אחים, גיל 4 ו־5" },
+    { src: "assets/img-2179e7426d166860.jpg", cat: "birthday", cap: "מוזיקה לנועה 🎧", alt: "עוגה סגולה עם אוזניות ותווי מוזיקה והכיתוב Noa" },
+    { src: "assets/img-1b8c78dfdb156472.jpg", cat: "birthday", cap: "גלידה לנאיה, גיל 2 🍦", alt: "עוגה לבנה עם גביע גלידה הפוך, ספרינקלס והכיתוב Naya 2" },
+    { src: "assets/img-f313b1dff9145912.jpg", cat: "birthday", cap: "פפיון ענק על אדום 🎀", alt: "עוגה אדומה עם פפיון לבן ענק מבצק סוכר" },
+    { src: "assets/img-8bc8d15954219424.jpg", cat: "birthday", cap: "צדפות וחוף ים 🐚", alt: "עוגה בצבעי טורקיז ולבן עם צדפות וכוכבי ים" },
+    { src: "assets/img-8b47e4aaf1147508.jpg", cat: "birthday", cap: "קשת בענן לאריה, גיל שנה 🌈", alt: "עוגה עם פסי פסטל וקשת בענן והכיתוב Aria 1" },
+        { src: "assets/img-bc41f27cc1104732.jpg",     cat: "bento", cap: "בנטו טיולים לניקול, 25 ✈️", alt: "עוגת בנטו בעיצוב טיולים עם הכיתוב Nikol 25 ופפיוני זהב" },
+        { src: "assets/img-8c64a2813194672.jpg",        cat: "bento", cap: "בנטו 18 עם פפיוני זהב ✨", alt: "עוגת בנטו לבנה עם הכיתוב Happy Birthday 18 ופפיוני זהב" },
+        { src: "assets/img-05a81b3dcc102408.jpg",      cat: "bento", cap: "בנטו עם פפיונים כחולים 💙", alt: "עוגת בנטו לבנה עם הכיתוב Happy Birthday ופפיונים כחולים" },
+        { src: "assets/img-2205b5f382123272.jpg", cat: "bento", cap: "ספיידרמן לריי, גיל 3 🕷️", alt: "עוגת ספיידרמן אדומה עם הכיתוב RAY והמספר 3" },
+        { src: "assets/img-0a3b35709c110940.jpg", cat: "bento", cap: "וינטג' ורוד לגיל 20 🎀", alt: "עוגת וינטג' ורודה עם הכיתוב Happy Birthday 20 ופנינים לבנות" },
+        { src: "assets/img-a24cbf11c8101548.jpg",     cat: "bento", cap: "פרחי וופל לבנים 🤍", alt: "עוגה לבנה מכוסה כולה בפרחי וופל" },
+        { src: "assets/img-e983b918e6124548.jpg",    cat: "bento", cap: "כדור טניס מתוק 🎾", alt: "עוגה ירוקה בעיצוב כדור טניס עם הכיתוב Happy Birthday" },
+        { src: "assets/img-b42f6b1652144272.jpg",    cat: "bento", cap: "בן או בת? 🩷💙", alt: "עוגת בנטו לבנה עם הכיתוב boy or girl? לחשיפת מין התינוק" },
+        { src: "assets/img-5e06ac7209170020.jpg",        cat: "bento", cap: "בנטו 33 עם ורדים קטנטנים 🌸", alt: "עוגת בנטו בצבע שמנת עם המספר 33 וורדים ורודים קטנים" },
+        { src: "assets/img-8785fb24b490576.jpg", cat: "bento", cap: "בנטו קטן, חגיגה גדולה 👑", alt: "עוגת בנטו לבנה עם כתר קטן" },
+        { src: "assets/img-742709e473166828.jpg", cat: "bento", cap: "בנטו חד־קרן לאלה, גיל 4 🦄", alt: "עוגת בנטו ורודה בקופסה עם חד־קרן והכיתוב אלה 4" },
+        { src: "assets/img-3910c6b0ad142448.jpg", cat: "bento", cap: "בנטו 18 עם פפיונים סגולים 💜", alt: "עוגת בנטו עם המספר 18 ופפיונים סגולים" },
+        { src: "assets/img-50ac6863ea90064.jpg", cat: "bento", cap: "פרפרים לשירה 🦋", alt: "עוגה ורודה עם פרפרים והכיתוב Happy Birthday Shira" },
+        { src: "assets/img-507a7f593885664.jpg", cat: "bento", cap: "פפיון ענק מבצק סוכר 🎀", alt: "עוגה לבנה עם פפיון ענק מבצק סוכר" },
+        { src: "assets/img-db180c30d5131444.jpg", cat: "bento", cap: "דובדבנים ורודים לגיל 25 🍒", alt: "עוגה ורודה עם דובדבנים והמספר 25" },
+        { src: "assets/img-536fa4cccf99492.jpg", cat: "bento", cap: "בנטו אדום — מזל טוב ❤️", alt: "עוגת בנטו אדומה בקופסה עם הכיתוב מזל טוב" },
+        { src: "assets/img-f35b779a5a120788.jpg", cat: "bento", cap: "בנטו ורוד למיטר 🩷", alt: "עוגת בנטו ורודה בקופסה עם הכיתוב Happy Birthday Meitar" },
+        { src: "assets/img-64c9be718b120556.jpg", cat: "bento", cap: "Our Queen is 39 👑", alt: "עוגת בנטו עם כתר והכיתוב Our Queen is 39" },
+        { src: "assets/img-e6b0ede26d158796.jpg", cat: "bento", cap: "בנטו שחור עם כיתוב זהב 🖤", alt: "עוגת בנטו שחורה בקופסה עם כיתוב זהב בעברית" },
+        { src: "assets/img-fa3ee77cc4157596.jpg", cat: "bento", cap: "Diva Since 2007 ✨", alt: "עוגה ורודה עם הכיתוב Diva Since 2007" },
+        /* ===== עוגות גן ===== */
+        { src: "assets/img-201a41b09a346236.jpg", cat: "gan", cap: "מיני מאוס לליאה, גיל 3 🎀", alt: "עוגת גן ורודה של מיני מאוס עם הכיתוב ליאה חוגגת 3" },
+        { src: "assets/img-fa10b2b6a4217984.jpg", cat: "gan", cap: "פוקימון לכל הכיתה ⚡", alt: "עוגת גן עם פוקימון ופיקאצ'ו" },
+        { src: "assets/img-d2f41f94f2209148.jpg", cat: "gan", cap: "עוד פוקימון, כי אי אפשר רק אחד ⚡", alt: "עוגת גן עם דמויות פוקימון וכדורי פוקיבול" },
+        { src: "assets/img-a28ed39f47228084.jpg", cat: "gan", cap: "קיי־פופ ורוד 🎤", alt: "עוגת גן ורודה עם כוכבות קיי־פופ" },
+        { src: "assets/img-172df40f43205056.jpg", cat: "gan", cap: "מכבי חיפה לאוהד הצעיר 💚", alt: "עוגת גן ירוקה בעיצוב מכבי חיפה וכדורגל" },
+        { src: "assets/img-b84712b929238424.jpg", cat: "gan", cap: "ספארי מתוק עם האריה 🦁", alt: "עוגת גן בעיצוב ספארי עם אריה וחיות הג'ונגל" },
+        { src: "assets/img-9981618912229204.jpg", cat: "gan", cap: "חלאקה חגיגית ✂️", alt: "עוגת גן ירוקה לחלאקה עם תמונת הילד" },
+        { src: "assets/img-201ae57532183372.jpg", cat: "gan", cap: "חלאקה לרפאל, גיל 3 ✂️", alt: "עוגת גן תכלת לחלאקה עם הכיתוב רפאל 3, כיפה ומספריים" },
+        { src: "assets/img-ab8b3bb8d4244224.jpg", cat: "gan", cap: "פורטנייט עם קורומי 🎮", alt: "עוגת גן בעיצוב פורטנייט וקורומי" },
+        { src: "assets/img-a4769fe6f4239844.jpg", cat: "gan", cap: "ציידות השדים של הקיי־פופ 🎤", alt: "עוגת גן ורודה עם ציידות השדים מהקיי־פופ" },
+        { src: "assets/img-01f33f0968210988.jpg", cat: "gan", cap: "לגו וגיבורי־על 🧱", alt: "עוגת גן צבעונית עם לגו וגיבורי־על" },
+        { src: "assets/img-b246fd0f1a206508.jpg", cat: "gan", cap: "סטיץ' ורוד לגן 🩷", alt: "עוגת גן ורודה עם סטיץ'" },
+        { src: "assets/img-c5a389ffec241824.jpg", cat: "gan", cap: "רובלוקס ורוד 🩷", alt: "עוגת גן ורודה עם דמויות רובלוקס" },
+        { src: "assets/img-5a04e17fc1198632.jpg", cat: "gan", cap: "פאו פטרול עם סקאי 🐾", alt: "עוגת גן ורודה עם סקאי ממפרץ ההרפתקאות" },
+        { src: "assets/img-dfb110852f245012.jpg", cat: "gan", cap: "קיי־פופ: ציידות השדים 💜", alt: "עוגת גן סגולה־ורודה עם ציידות השדים מהקיי־פופ" },
+        { src: "assets/img-3742c7126f223988.jpg", cat: "gan", cap: "חצי ברבי, חצי פלייסטיישן 🎀🎮", alt: "עוגת גן חצויה — צד ברבי ורוד וצד פלייסטיישן כחול" },
+        { src: "assets/img-70572c8029263420.jpg", cat: "gan", cap: "טוקה לייף צבעוני 🌈", alt: "עוגת גן צבעונית עם דמויות טוקה לייף" },
+        { src: "assets/img-872ffa2ffa247792.jpg", cat: "gan", cap: "ציידות השדים חוזרות 🎤", alt: "עוגת גן ורודה עם בנות ציידות השדים" },
+        { src: "assets/img-91915bfa37250776.jpg", cat: "gan", cap: "פאו פטרול לכל הכיתה 🐾", alt: "עוגת גן עם כל גורי מפרץ ההרפתקאות" },
+        { src: "assets/img-e5fc7c3459211844.jpg", cat: "gan", cap: "תותים לאריה 🍓", alt: "עוגת גן ורודה עם תותים והכיתוב Aria" },
+        { src: "assets/img-e144327e66212880.jpg", cat: "gan", cap: "סטיץ' למיאל, גיל 5 💙", alt: "עוגת גן עם סטיץ' ואנג'ל והכיתוב מיאל חוגגת 5" },
+        { src: "assets/img-538fe4608a235828.jpg", cat: "gan", cap: "ספיידרמן לגן 🕷️", alt: "עוגת גן כחולה עם ספיידרמן" },
+        { src: "assets/img-a32cc9f502195940.jpg", cat: "gan", cap: "פוקימון בגרסת המים 💧", alt: "עוגת גן כחולה עם פוקימונים ופיקאצ'ו" },
+        { src: "assets/img-d220a9b1b9344152.jpg", cat: "gan", cap: "בראול סטארס ⭐", alt: "עוגת גן עם דמויות בראול סטארס" },
+        { src: "assets/img-5d0533ef0c321176.jpg", cat: "gan", cap: "הוט ווילס על המסלול 🏎️", alt: "עוגת גן כהה עם מכוניות הוט ווילס" },
+        { src: "assets/img-c21d211cf1329652.jpg", cat: "gan", cap: "מרוצים בהוט ווילס 🏁", alt: "עוגת גן עם מכוניות מרוץ הוט ווילס ודגלי שחמט" },
+        { src: "assets/img-17a9113aaf332364.jpg", cat: "gan", cap: "טוקה לייף לצורין 🎀", alt: "עוגת גן ורודה עם דמויות טוקה לייף וורלד והכיתוב צורין" },
+        { src: "assets/img-84b64084c3265536.jpg", cat: "gan", cap: "פורטנייט לגיל 10 🎮", alt: "עוגת גן כחולה בעיצוב פורטנייט עם המספר 10" },
+        { src: "assets/img-a3c1279b46311604.jpg", cat: "gan", cap: "כדורגל לאלוף, גיל 8 ⚽", alt: "עוגת גן ירוקה בעיצוב כדורגל עם המספר 8" },
+        { src: "assets/img-604dc771d1289508.jpg", cat: "gan", cap: "סוניק לגיל 5 💙", alt: "עוגת גן כחולה עם סוניק והמספר 5" },
+        { src: "assets/img-bb6b09d283315756.jpg", cat: "gan", cap: "בובספוג וחברים 🧽", alt: "עוגת גן עם בובספוג, פטריק וסקווידוויד" },
+        { src: "assets/img-a7d9f991e8304784.jpg", cat: "gan", cap: "קפיברה מתוקה 🩷", alt: "עוגת גן ורודה עם קפיברה" },
+        { src: "assets/img-4373fb7183331944.jpg", cat: "gan", cap: "ספיידרמן לגיל 4 🕸️", alt: "עוגת גן עם ספיידרמן והמספר 4" },
+        { src: "assets/img-41af193017308264.jpg", cat: "gan", cap: "גיימר אמיתי 🎧", alt: "עוגת גן שחורה־צהובה בעיצוב גיימר עם אוזניות" },
+        { src: "assets/img-3a3f99cbbb336080.jpg", cat: "gan", cap: "רועי חוגג 2 עם הכוכב האהוב ⭐", alt: "עוגת גן צהובה עם כוכב הילדים והכיתוב רועי חוגג 2" },
+        { src: "assets/img-aff83997da269924.jpg", cat: "gan", cap: "עוגה חצויה: צוהר 40 ועלמה 9 🐚", alt: "עוגת גן חצויה — צד שמנת עם פרפר זהב לצוהר 40 וצד צדפות ורוד לעלמה 9" },
+        { src: "assets/img-1501da9d56315744.jpg", cat: "gan", cap: "טיקטוק לגיל 7 🎵", alt: "עוגת גן ורודה בעיצוב טיקטוק עם המספר 7" },
+        { src: "assets/img-80008a458f285564.jpg", cat: "gan", cap: "מיני מאוס לגיל 7 🎀", alt: "עוגת גן ורודה עם מיני מאוס והמספר 7" },
+        { src: "assets/img-13a6e70626298920.jpg", cat: "gan", cap: "ספורה — עוגה למתאפרת 💄", alt: "עוגת גן בעיצוב ספורה עם מוצרי איפור בשחור־לבן־ורוד" },
+        { src: "assets/img-9d33e0508f270404.jpg", cat: "gan", cap: "גם למבוגרים מגיעה עוגת גן מצחיקה 😄", alt: "עוגת גן עם כיתוב הומוריסטי באנגלית על איך יודעים שהזדקנת וטופר Happy Birthday" },
+        { src: "assets/img-fee2f532e2287104.jpg", cat: "gan", cap: "סטיץ' כחול־ורוד 💙", alt: "עוגת גן עם סטיץ' בגווני כחול וורוד" },
+        { src: "assets/img-693cd2ae92313120.jpg", cat: "gan", cap: "חופשה נעימה, גן אשל ☀️", alt: "עוגת גן שוקולד בעיצוב חופשת קיץ עם שמש, אבטיח וגלשנים" },
+        { src: "assets/img-eda3f298cc276244.jpg", cat: "gan", cap: "מיקי מאוס לאביאור, שנה 🩵", alt: "עוגת גן תכלת עם מיקי מאוס תינוק והכיתוב אביאור חוגג שנה" },
+        { src: "assets/img-d5c42ff2d6305308.jpg", cat: "gan", cap: "מסע בחלל עם הגיבורים 🚀", alt: "עוגת גן בעיצוב חלל עם כוכבי לכת, טילים ודמויות הילדים כגיבורים" },
+        { src: "assets/img-612aac9109344892.jpg", cat: "gan", cap: "מלך האריות לרוי, גיל 2 🦁", alt: "עוגת גן בעיצוב מלך האריות עם סימבה והכיתוב רוי חוגג 2" },
+        { src: "assets/img-e52aed2292295856.jpg", cat: "gan", cap: "מריו לתום, גיל 5 🍄", alt: "עוגת גן עם מריו, לואיג'י ויושי והכיתוב תום חוגג 5" },
+        { src: "assets/img-a93fa0b3b3294268.jpg", cat: "gan", cap: "חצי ספיידרמן, חצי כבשה מתוקה 🕷️🐑", alt: "עוגת גן חצויה — ספיידרמן לאביב 4 וכבשים לתכלת 4" },
+        { src: "assets/img-8335703d36336700.jpg", cat: "gan", cap: "חצי סטיץ', חצי בראול סטארס 💙⭐", alt: "עוגת גן חצויה — סטיץ' לגפן 5 ובראול סטארס לאיתי 6" },
+        { src: "assets/img-f67325cea2320956.jpg", cat: "gan", cap: "סוניק לריף, גיל 4 💙", alt: "עוגת גן עם סוניק, נאקלס וטיילס והכיתוב ריף חוגג 4" },
+        { src: "assets/img-23ace4645d326528.jpg", cat: "gan", cap: "מיני מאוס למישל, גיל 2 🎀", alt: "עוגת גן ורודה של מיני מאוס עם הכיתוב מישל חוגגת 2" },
+        { src: "assets/img-e2672eb659102364.jpg", cat: "gan", cap: "עוגת גן כדורגל לכל הכיתה ⚽", alt: "עוגת גן מלבנית בעיצוב כדורגל" },
+        /* ===== בר/בת מצווה ===== */
+        { src: "assets/img-df90b55730144880.jpg", cat: "mitzvah", cap: "שולחן המתוקים של תמר — עוגה, עוגיות וקאפקייקס 🧁", alt: "שולחן מתוקים של בת מצווה עם עוגת תמר, עוגיות מעוצבות וקאפקייקס תואמים" },
+        { src: "assets/img-a266b38ea3178276.jpg",       cat: "mitzvah", cap: "כתר זהב לאדל, 12 👑", alt: "עוגה לבנה עם כתר זהב גדול, פפיוני זהב והכיתוב אדל 12" },
+        { src: "assets/img-16599d34f3105784.jpg",     cat: "mitzvah", cap: "וינטג' לבן ומגן דוד בזהב ליהלי, 12 ✡️", alt: "עוגת וינטג' לבנה עם המספר 12 ומגן דוד בזהב והכיתוב יהלי" },
+        { src: "assets/img-bcbea4801b122040.jpg",      cat: "mitzvah", cap: "אפרסק ומגן דוד בזהב לתמר, 12 ✡️", alt: "עוגה בגווני אפרסק וורוד עם המספר 12 ומגן דוד בזהב והכיתוב תמר" },
+        { src: "assets/img-90594262e9121748.jpg",     cat: "mitzvah", cap: "ניסים איתי הגיע למצוות, 13 — עם תפילין וכדורי זהב ✨", alt: "עוגת בר מצווה לבנה עם תפילין, כדורי זהב והכיתוב ניסים איתי הגיע למצוות 13" },
+        { src: "assets/img-2096383cbb101208.jpg",        cat: "mitzvah", cap: "NOA חוגגת 12, בלבן וורוד 🩷", alt: "עוגה לבנה עם זילוף ורוד והכיתוב NOA 12" },
+        { src: "assets/img-5d2b2e1bf8181928.jpg",      cat: "mitzvah", cap: "כתר זהב קטן לשירה, 12 👑", alt: "עוגה לבנה עם כתר זהב קטן, פפיונים לבנים והכיתוב שירה 12" },
+        { src: "assets/img-1c0e8cd6e3153340.jpg",      cat: "mitzvah", cap: "ורדים ורודים לטליה, 12 🌹", alt: "עוגה לבנה עם ורדים ורודים קטנים, פפיונים ורודים והכיתוב טליה 12" },
+        { src: "assets/img-043fff69e9121436.jpg",     cat: "mitzvah", cap: "ורוד ולבן ל־12 🩷", alt: "עוגה לבנה עם זילוף ורוד והמספר 12 בוורוד" },
+        { src: "assets/img-5e0daa1e9f183580.jpg",       cat: "mitzvah", cap: "אור הגיע למצוות, 13 ✨", alt: "עוגת בר מצווה לבנה עם צללית קורא בתורה, תפילין והכיתוב אור הגיע למצוות 13" },
+        { src: "assets/img-cb0b687235164156.jpg",       cat: "mitzvah", cap: "כתר זהב לאור, 12 👑", alt: "עוגה לבנה בסגנון וינטג' עם כתר זהב והכיתוב אור 12" },
+        { src: "assets/img-3c3ea05038172324.jpg",    cat: "mitzvah", cap: "כתר יהלומים לאביגיל, חוגגת 12 💎", alt: "עוגה בצבע שמנת עם כתר זהב משובץ יהלומים והכיתוב אביגיל חוגגת 12" },
+        { src: "assets/img-9d4baa7b34186392.jpg",     cat: "mitzvah", cap: "שחר ♥ ירדן, 12 — עם כתר זהב קטן 👑", alt: "עוגה לבנה עם כתר זהב קטן, פפיוני זהב והכיתוב שחר ירדן 12" },
+        { src: "assets/img-bd1ed4b54a160288.jpg",       cat: "mitzvah", cap: "כתר ורוד־אדום לעדן, 12 ❤️", alt: "עוגה לבנה עם כתר ורוד־אדום, סרטים ורודים והכיתוב עדן 12" },
+        { src: "assets/img-adca911333159288.jpg",      cat: "mitzvah", cap: "איתן שלום חוגג בר מצווה, 13 ✨", alt: "עוגת בר מצווה לבנה עם צללית קורא בתורה, תפילין והכיתוב איתן שלום חוגג בר מצווה 13" },
+        { src: "assets/img-f515c3b819142492.jpg",     cat: "mitzvah", cap: "אלירן, 13 — כתר כסף וצללית ✨", alt: "עוגת בר מצווה לבנה עם כתר כסף, צללית נער עם מגן דוד, תפילין והכיתוב אלירן 13" },
+        { src: "assets/img-d4ba98ae3e162872.jpg",       cat: "mitzvah", cap: "כתר כסף ופפיונים שחורים לעלמה, 12 🖤", alt: "עוגה לבנה עם כתר כסף, פפיונים שחורים והכיתוב עלמה 12" },
+        { src: "assets/img-0849ff1406185564.jpg", cat: "mitzvah", cap: "לב ורוד ל־SHIRA, גיל 12 🩷", alt: "עוגת לב ורודה עם ורדים קטנים, פפיונים והכיתוב SHIRA 12" },
+        { src: "assets/img-77de67647b161236.jpg",   cat: "mitzvah", cap: "בר מצווה עם תפילין וצללית קורא בתורה, 13 ✨", alt: "עוגת בר מצווה לבנה עם צללית קורא בתורה ותפילין והכיתוב חוגג בר מצווה 13" },
+        { src: "assets/img-2f75ab7f8a155484.jpg",    cat: "mitzvah", cap: "ורוד עם כתר כסף לתהילה, 12 👑", alt: "עוגה ורודה עם כתר כסף, פרחים קטנים והכיתוב תהילה 12" },
+        { src: "assets/img-2fcf7f4e7c141476.jpg",      cat: "mitzvah", cap: "לבן־שחור ל־LIYA, גיל 12 🖤", alt: "עוגה לבנה עם פפיונים שחורים והכיתוב Happy Birthday Liya 12" },
+        { src: "assets/img-59c53959d8227500.jpg",   cat: "mitzvah", cap: "לב עם פרחים ורודים, 12 🌸", alt: "עוגת לב לבנה עם ורדים ורודים קטנים, פפיונים ורודים והמספר 12" },
+        { src: "assets/img-1ed25ea983253052.jpg",     cat: "mitzvah", cap: "FIFA וגיימר לציון, 13 🎮⚽", alt: "עוגה מלבנית בעיצוב FIFA וכדורגל עם שלט גיימר והכיתוב ציון 13" },
+        { src: "assets/img-dfdcf946ed263424.jpg",  cat: "mitzvah", cap: "פרחים לירדן, חוגגת 12 🌸", alt: "עוגה מלבנית לבנה עם פרחים צבעוניים והכיתוב ירדן חוגגת 12" },
+        { src: "assets/img-e218722294145780.jpg",       cat: "mitzvah", cap: "שוקולד דו־קומתית ל־BEN, גיל 13 🍫", alt: "עוגת שוקולד דו־קומתית עם ורד והכיתוב BEN 13" },
+        { src: "assets/img-eea41bfefb160240.jpg",      cat: "mitzvah", cap: "ים וגלשנים לעופרי, 12 🏄‍♀️", alt: "עוגה בעיצוב ים עם גלשנים, צדפות וכוכבי ים והכיתוב עופרי 12" },
+        { src: "assets/img-f500e62dc3155492.jpg",    cat: "mitzvah", cap: "פפיונים שחורים לסלין, חוגגת 12 🖤", alt: "עוגה לבנה עם פפיונים שחורים, לבבות קטנים והכיתוב סלין חוגגת 12" },
+        { src: "assets/img-7b7b8c2fff310976.jpg",      cat: "mitzvah", cap: "ים להילה, 12 🌊", alt: "עוגה בעיצוב ים עם גלשן, צדפות וכוכב ים והכיתוב הילה 12" },
+        { src: "assets/img-fb20e468e9275640.jpg",  cat: "mitzvah", cap: "YARDEN, גיל 13 — מגן דוד זהב ופרחים כחולים ✡️", alt: "עוגה לבנה עם פרחים כחולים, מגן דוד בזהב והכיתוב YARDEN 13" },
+        { src: "assets/img-42cba61ca8114132.jpg",       cat: "mitzvah", cap: "שוקולד דריפ לליאור, חוגג 13 🍫", alt: "עוגה מלבנית עם דריפ שוקולד, שוקולדים והכיתוב ליאור חוגג 13" },
+        { src: "assets/img-993c2ed2e2110540.jpg",     cat: "mitzvah", cap: "טלית ותפילין לישי, חוגג 13 💙", alt: "עוגה מלבנית לבנה־כחולה עם טלית ותפילין והכיתוב ישי חוגג 13" },
+        { src: "assets/img-cc33131660125324.jpg",       cat: "mitzvah", cap: "וינטג' לבן־ורוד לאופיר, 12 — עם כל הכוכבים האהובים עליה 🌟", alt: "עוגה לבנה־ורודה בסגנון וינטג' עם כוכבי זהב, הכיתוב אופיר 12 והרבה דמויות פנים של כוכבים מעל" },
+        /* ===== קינוחים ===== */
+        { src: "assets/img-bdb8c0b9d0163064.jpg",       cat: "desserts", cap: "עוגות גבינה פסים עם תותים", alt: "שתי עוגות גבינה אינגליש עם קצפת ותותים טריים" },
+        { src: "assets/img-51bd5f1959120368.jpg",                  cat: "desserts", cap: "עוגת גבינה עם כתר 👑", alt: "עוגת גבינה עם כתר כסף" },
+        { src: "assets/img-e4d55b9f2a116036.jpg",        cat: "desserts", cap: "טירמיסו קלאסי, כמו שצריך ☕", alt: "עוגת טירמיסו עגולה עם זילוף קרם וקקאו" },
+        { src: "assets/img-1bc3019db7167040.jpg",           cat: "desserts", cap: "סושי שוקולד, בקופסאות 🍫", alt: "קופסאות סושי שוקולד במילויים שונים" },
+        { src: "assets/img-d5394e7de6194124.jpg",  cat: "desserts", cap: "עוגת ביסקוויטים עם מיני מאוס למיכל, 4 🎀", alt: "עוגת ביסקוויטים עם דריפ שוקולד, מיני מאוס והכיתוב מיכל חוגגת 4" },
+        { src: "assets/img-c8cc53d424182460.jpg",   cat: "desserts", cap: "עוגת ביסקוויטים שוקולד — הראל, גרסה 2.0 🍫", alt: "עוגת ביסקוויטים עם גנאש שוקולד, שוקולדים והכיתוב הראלי אהוב גרסה 2.0" },
+        { src: "assets/img-cd27c060d8126252.jpg",            cat: "desserts", cap: "כוסות קינוח ופחזניות — אוראו, פררו ובייגלה 🧁", alt: "מארז כוסות קינוח עם אוראו, פררו רושה ובייגלה, ולצידן פחזניות" },
+        { src: "assets/img-f4a86bb2b7279744.jpg",           cat: "desserts", cap: "שולחן מארזים מלא — רולדות, בבקות, עוגיות וגבינה 🍰", alt: "שולחן מלא מארזים: רולדות, בבקות, עוגיות, עוגות גבינה וסושי שוקולד" },
+        { src: "assets/img-3b35e78831287644.jpg",      cat: "desserts", cap: "עוגות גבינה עם קצפת, ומארזים ליד 🍰", alt: "עוגות גבינה אינגליש עם קצפת, לצד מארזי בבקה, עוגיות, פחזניות וסושי שוקולד" },
+        { src: "assets/img-e825913485262796.jpg",   cat: "desserts", cap: "עוגיות שוקולד צ'יפס ובבקות שוקולד 🍪", alt: "קערות עוגיות שוקולד צ'יפס ומארזי בבקת שוקולד" },
+        { src: "assets/img-fdb77c421f385348.jpg",       cat: "desserts", cap: "רולדת תמרים פרוסה, עם אבקת סוכר 🤍", alt: "פרוסות רולדת תמרים ושוקולד עם אבקת סוכר" },
+        { src: "assets/img-28543af78d307252.jpg",             cat: "desserts", cap: "מארז מושלם — בבקה, עוגיות, פחזניות וסושי שוקולד 🎁", alt: "מארז עם בבקת שוקולד, עוגיות שוקולד צ'יפס, פחזניות וסושי שוקולד" },
+        { src: "assets/img-52d7b2d9b1203632.jpg",          cat: "desserts", cap: "עוגת גבינה עם תותים ואוכמניות לליהי 🍓", alt: "עוגת גבינה עם קצפת, תותים ואוכמניות והכיתוב ליהי היקרה מזל טוב" },
+        { src: "assets/img-35c8c142c4177728.jpg",        cat: "desserts", cap: "שוקולד דריפ — מזל טוב אהובי, 28 🍫", alt: "עוגת שוקולד עם דריפ, שוקולדים והכיתוב מזל טוב אהובי 28" },
+        { src: "assets/img-6d0b516465232632.jpg",          cat: "desserts", cap: "מארז פחזניות, סושי שוקולד ואינגליש 🎁", alt: "מארז עם פחזניות, קופסת סושי שוקולד ועוגת אינגליש" },
+        { src: "assets/img-cb4a572ac3187764.jpg",  cat: "desserts", cap: "עוגת ביסקוויטים למאיה, היוצרת הראשית והמושלמת 🌸", alt: "עוגת ביסקוויטים עם גנאש שוקולד, פרחים ושוקולדים והכיתוב מאיה היוצרת הראשית והמושלמת" },
+        { src: "assets/img-922f35874e185600.jpg",  cat: "desserts", cap: "עוגת גבינה עם פירות יער — אלופה שלנו 🫐", alt: "עוגת גבינה עם פטל ואוכמניות והכיתוב אלופה שלנו מזל טוב" },
+        { src: "assets/img-9fcc87d1c8205880.jpg",   cat: "desserts", cap: "פס פירות צבעוני — Happy Birthday 🍓", alt: "פס בצק פריך עם קרם, פירות טריים וטופר Happy Birthday" },
+        { src: "assets/img-56afc44615127412.jpg",        cat: "desserts", cap: "עוגת גבינה לשחר, 2.3 🍓", alt: "עוגת גבינה עם פירות יער והכיתוב שחר 2.3" },
+        { src: "assets/img-3c15a8fa12245292.jpg",         cat: "desserts", cap: "עוגת מספרים 40 — חצי שוקולד, חצי פירות 🎉", alt: "עוגת מספרים 40 מבצק פריך — צד אחד שוקולדים וצד שני פירות" },
+        { src: "assets/img-1884b1ddfe137060.jpg",   cat: "desserts", cap: "עוגת גבינה אינגליש עם קצפת, ישר מהיד 🤍", alt: "עוגת גבינה אינגליש עם קצפת מוחזקת ביד" },
+        { src: "assets/img-317dfaafc1144308.jpg",        cat: "desserts", cap: "מוס שוקולד דריפ — מזל טוב אהבת חיינו 🍫", alt: "עוגת מוס שוקולד עם דריפ, שוקולדים והכיתוב מזל טוב אהבת חיינו תמיד תאחרי" },
+        { src: "assets/img-ac5ebd707e236544.jpg",      cat: "desserts", cap: "מארז מתנה עם עוגת שוקולד — מזל טוב לאבא חי 🎁", alt: "מארז מתנה עם עוגת שוקולד והכיתוב מזל טוב לאבא חי, סושי שוקולד, אלפחורס ופרחים" },
+        { src: "assets/img-c897daf93f146796.jpg",    cat: "desserts", cap: "סושי שוקולד, ישר מהיד 🍫", alt: "קופסת סושי שוקולד במילויים שונים מוחזקת ביד" },
+        { src: "assets/img-aa154e7794178712.jpg",       cat: "desserts", cap: "פבלובות עם רוטב פירות יער 🫐", alt: "מגש פבלובות מרנג עם קצפת ורוטב פירות יער" },
+        { src: "assets/img-6431b31abe182628.jpg", cat: "desserts", cap: "שלוש עוגות גבינה אינגליש עם תותים 🍓", alt: "שלוש עוגות גבינה אינגליש עם קצפת ותותים טריים" },
+        { src: "assets/img-08e8a846b5236160.jpg",    cat: "desserts", cap: "מגשי כוסות קינוח — פירות ושוקולד 🍓🍫", alt: "מגשי כוסות קינוח עם תותים, מנגו, אוכמניות ושוקולד עם בייגלה" },
+        { src: "assets/img-4bd6dc57da244152.jpg",       cat: "desserts", cap: "שולחן קינוחים מלא, עם עוגת לב 40 🎉", alt: "שולחן קינוחים עם עוגת לב 40, כוסות קינוח, עוגת גבינה עם תותים, פחזניות וכדורי שלג" },
+        { src: "assets/img-cd95775ef2263628.jpg",  cat: "desserts", cap: "פחזניות וכדורי שלג, עם עוגת גבינה ותותים 🍓", alt: "קופסת פחזניות, כדורי שלג בקוקוס ועוגת גבינה אינגליש עם תותים" },
+        { src: "assets/img-2fa86459b5139188.jpg",     cat: "desserts", cap: "כוסות שוקולד מקרוב — בייגלה, לוטוס וקינדר 🍫", alt: "מגש כוסות קינוח שוקולד עם בייגלה, לוטוס וקינדר, מקרוב" },
+        { src: "assets/img-ac8c12d176146008.jpg",      cat: "desserts", cap: "חמש כוסות קינוח בשורה — פירות ושוקולד 🍓", alt: "חמש כוסות קינוח בשורה על קרש עץ עם תות, אוכמניות, מנגו ושוקולד" },
+        { src: "assets/img-184b35e9ec148240.jpg",  cat: "desserts", cap: "עוגת גבינה עם תותים וכדורי שלג, מקרוב 🍓", alt: "תקריב של עוגת גבינה אינגליש עם קצפת ותותים ולצידה כדורי שלג" },
+        { src: "assets/img-3fe5c95056163480.jpg",    cat: "desserts", cap: "כוסות קינוח על קרש, ומארזים מוכנים 🍓", alt: "כוסות קינוח בשורה על קרש עץ ולצידן מארזי כוסות קינוח" },
+        { src: "assets/img-55897bf2c3246400.jpg",         cat: "desserts", cap: "עוגת מספרים 19 — שוקולד ופרחים 🌸", alt: "עוגת מספרים 19 מבצק פריך עם שוקולדים ופרחים בקופסה" },
+        { src: "assets/img-5fde450452129648.jpg",       cat: "desserts", cap: "שתי עוגות גבינה אינגליש עם תותים 🍓", alt: "שתי עוגות גבינה אינגליש עם קצפת ותותים" },
+        { src: "assets/img-4ff87a9a84206616.jpg", cat: "desserts", cap: "מארז מתוקים — דונאטס, סושי וכדורי ספרינקלס 🍩", alt: "מארז עם דונאטס שוקולד, כדורי ספרינקלס, סושי שוקולד ועוגיות" },
+        { src: "assets/img-e234019bcd244800.jpg",        cat: "desserts", cap: "מארז עם עוגת לב — Happy Birthday שוהם, 12 🤎", alt: "מארז עם עוגת לב לבנה והכיתוב Happy Birthday Shoham 12, דונאטס וסושי שוקולד" },
+        { src: "assets/img-0ba679c294165064.jpg",           cat: "desserts", cap: "עוגת מוס עם תמונת לב — לאמא הכי טובה בעולם 💗", alt: "עוגת מוס שוקולד עם דריפ, תמונת לב, פרחים והכיתוב לאמא הכי טובה בעולם" },
+        { src: "assets/img-c231fdfbf5270060.jpg",       cat: "desserts", cap: "מארז Happy Birthday לרקפת 🌸", alt: "מארז עם עוגת לב שוקולד והכיתוב Happy Birthday Rakefet, סושי שוקולד וכדורי שלג" },
+        { src: "assets/img-91a3c8c47d101936.jpg",   cat: "desserts", cap: "צנצנת עוגיות שוקולד צ'יפס 🍪", alt: "צנצנת זכוכית מלאה בעוגיות שוקולד צ'יפס" },
+        { src: "assets/img-6baef7bc88172800.jpg", cat: "desserts", cap: "עוגת מוס שוקולד עם קינדר ופררו 🍫", alt: "עוגת מוס שוקולד עם קינדר, פררו רושה וכיתוב ברכה" },
+        { src: "assets/img-04d45d0455122768.jpg",      cat: "desserts", cap: "מוס שוקולד דריפ — מזל טוב לאהוב שלנו, 40 🍫", alt: "עוגת מוס שוקולד עם דריפ, שוקולדים והכיתוב מזל טוב לאהוב שלנו 40" },
+        { src: "assets/img-0f2644cdb8151900.jpg",          cat: "desserts", cap: "עוגת לב פירות — סבתא, מזל טוב 🍓", alt: "עוגת לב מבצק פריך עם קרם ופירות טריים והכיתוב סבתא מזל טוב" },
+        { src: "assets/img-807bb01b25180524.jpg",     cat: "desserts", cap: "עוגת גבינה אינגליש עם תותים — ופרוסה אחת כבר בצלחת 🍓", alt: "עוגת גבינה אינגליש עם קצפת ותותים ולצידה פרוסה בצלחת" },
+        { src: "assets/img-c55432a0e6136556.jpg", cat: "desserts", cap: "עוגת ביסקוויטים עם שבבי שוקולד 🍫", alt: "עוגת ביסקוויטים מלבנית עם דריפ ושבבי שוקולד" },
+        { src: "assets/img-a3b4a6b773146624.jpg",      cat: "desserts", cap: "עוגת גבינה עם מגן דוד כחול 💙", alt: "עוגת גבינה עגולה עם קצפת ומגן דוד כחול" },
+        { src: "assets/img-7efe4ba023377768.jpg",            cat: "desserts", cap: "משלוחי מנות לפורים, עם ליצן שמח 🎭", alt: "מארזי משלוח מנות לפורים עם עוגת שוקולד ועליה ליצן, עוגיות ומרנגים צבעוניים" },
+        { src: "assets/img-a190e7945f320600.jpg",    cat: "desserts", cap: "מארזי עוגיות מחולקים — אלפחורס, אזני המן וריבה 🍪", alt: "מארזי עוגיות מחולקים עם אלפחורס, אזני המן, עוגיות ריבה וסושי שוקולד" },
+        { src: "assets/img-5161cc56e8233564.jpg",      cat: "desserts", cap: "מיני דונאטס סגולים עם מגן דוד 💜", alt: "מגש מיני דונאטס בציפוי סגול עם מגני דוד" },
+        { src: "assets/img-e5cd116854168848.jpg",       cat: "desserts", cap: "כוסות קינוח צבעוניות — לבבות, רפאלו ופררו ❤️", alt: "מגש כוסות קינוח עם לבבות אדומים, רפאלו, פררו וקינדר" },
+        { src: "assets/img-5a1249f019174280.jpg",       cat: "desserts", cap: "עוגיות לב עם ריבה, ישר מהיד ❤️", alt: "עוגיית לב עם ריבת תות מוחזקת ביד ולצידה קופסאות עוגיות" },
+        { src: "assets/img-923ffd1fcd202304.jpg",    cat: "desserts", cap: "עוגת גבינה עגולה עם פרח תותים 🍓", alt: "עוגת גבינה עגולה עם קצפת ופרח מתותים טריים" },
+        { src: "assets/img-0260ffbaa0322644.jpg",       cat: "desserts", cap: "מארז מזל טוב לליאור — עוגת שוקולד ודונאטס 🎉", alt: "מארז עם עוגת שוקולד עגולה והכיתוב מזל טוב ליאור, דונאטס, סושי שוקולד ואלפחורס" },
+        { src: "assets/img-adca8b54c5283028.jpg",  cat: "desserts", cap: "מארז דונאטס לבנים עם דולרים וכיתובים מצחיקים 💵", alt: "מארז דונאטס לבנים עם שטרות דולר וכיתובים מצחיקים" },
+        { src: "assets/img-1adf2722e4201752.jpg",       cat: "desserts", cap: "עוגת גבינה עם תותים — מזל טוב לרחל, 40 🍓", alt: "עוגת גבינה עם קצפת, תותים והכיתוב מזל טוב לרחל 40" },
+        { src: "assets/img-b7b7a7b0cd319340.jpg",          cat: "desserts", cap: "מארז מזל טוב איימי, 40 — בסגול 💜", alt: "מארז עם עוגת שוקולד והכיתוב מזל טוב איימי 40 בסגול, דונאטס וסושי שוקולד" },
+        { src: "assets/img-98d45734a7286032.jpg",          cat: "desserts", cap: "מארז לב — מזל טוב חגית 🤎", alt: "מארז עם עוגת לב שוקולד והכיתוב מזל טוב חגית, סושי שוקולד ודונאטס" },
+        { src: "assets/img-468b25a8e5323296.jpg",      cat: "desserts", cap: "מארז סיגלית 40, עם נשיקות ורודות 🌸", alt: "מארז עם עוגת שוקולד והכיתוב סיגלית שלנו 40, נשיקות מרנג ורודות וסושי שוקולד" },
+        { src: "assets/img-d646330d34270956.jpg",    cat: "desserts", cap: "עוגת ביסקוויטים עם דולרים — אבא, אתה הכי טוב שיש 💵", alt: "עוגת ביסקוויטים עם גנאש שוקולד, שטרות דולר והכיתוב אבא אתה הכי טוב שיש" },
+        { src: "assets/img-9a76da17ac230684.jpg",        cat: "desserts", cap: "מארז צ'ורוס עם מטבלים 😋", alt: "מארז צ'ורוס בסוכר וקינמון עם מטבלי שוקולד וריבת חלב" },
+        { src: "assets/img-bcc8d1da73190408.jpg",        cat: "desserts", cap: "סט מושלם — עוגת גבינה, אינגליש ופחזניות 🤍", alt: "סט עם עוגת גבינה עם אלפחורס, עוגת אינגליש עם קצפת ומארז פחזניות" },
+        { src: "assets/img-c99972cb78295172.jpg",     cat: "desserts", cap: "סט ראש השנה עם דבורים — שנה טובה 🍯", alt: "סט ראש השנה עם עוגת גבינה מנגו והכיתוב שנה טובה, כדורי קוקוס, פחזניות ודבורים" },
+        { src: "assets/img-9751c80b6c244172.jpg",      cat: "desserts", cap: "דונאטס שוקולד לראש השנה — דבורים, רימונים ודבש 🐝", alt: "מארז דונאטס שוקולד לראש השנה עם דבורים, רימונים, דבש וסרט צהוב" },
+        { src: "assets/img-072130f23b126080.jpg",             cat: "desserts", cap: "עוגת גבינה עם תותים — אדווה המהממת שלנו 🍓", alt: "עוגת גבינה עם קצפת, תותים והכיתוב אדווה המהממת שלנו" },
+        { src: "assets/img-2c62fe2684176100.jpg",      cat: "desserts", cap: "קופסאות סושי שוקולד — אוראו וקינדר 🍫", alt: "שלוש קופסאות סושי שוקולד במילוי אוראו וקינדר" },
+        { src: "assets/img-4bb2ce8e66124460.jpg",   cat: "desserts", cap: "עוגות גבינה אינגליש עם תותים ואוכמניות 🍓", alt: "עוגות גבינה אינגליש עם קצפת, תותים ואוכמניות" },
+        { src: "assets/img-dacc5a378d211924.jpg",    cat: "desserts", cap: "כדורי קוקוס, מקרוב 🥥", alt: "תקריב של כדורי שוקולד מצופים קוקוס" },
+        { src: "assets/img-c7410cf625173552.jpg",      cat: "desserts", cap: "מארז כדורי קוקוס ופחזניות 🤍", alt: "מארז כדורי קוקוס ולצידו קופסת פחזניות" },
+        { src: "assets/img-d3ad30ede1144812.jpg",         cat: "desserts", cap: "פחזניות ובראוניז שוקולד 🍫", alt: "מארז פחזניות ולצידו תבניות בראוניז שוקולד" },
+        { src: "assets/img-d458295391107488.jpg", cat: "desserts", cap: "טירמיסו אינגליש קלאסי ☕", alt: "עוגת טירמיסו אינגליש עם אבקת קקאו בקופסה" },
+        { src: "assets/img-b6c994f0a2140896.jpg",          cat: "desserts", cap: "עוגת גבינה עם תמונה וכתר זהב — איתן, מזל טוב 40 👑", alt: "עוגת גבינה עם פירות יער, כתר זהב, תמונה והכיתוב איתן מזל טוב 40" },
+        { src: "assets/img-3d107eff9595316.jpg",       cat: "desserts", cap: "עוגת שוקולד חלקה עם הר של תותים טריים 🍓", alt: "עוגת שוקולד חלקה עם זילופי קצפת והר של תותים טריים" },
+        /* ===== חתונות ===== */
+        { src: "assets/img-66c86960f9121444.jpg", cat: "wedding", cap: "עוגת חתונה ענקית 🤍", alt: "עוגת טירמיסו חתונה ענקית עם בישקוטים וסרט לבן" },
+        { src: "assets/img-50f0e4a25d93496.jpg",  cat: "wedding", cap: "וינטג' לבן 🤍", alt: "עוגת חתונה עגולה לבנה בסגנון וינטג'" },
+        { src: "assets/img-0d1427dca7134608.jpg",        cat: "wedding", cap: "פירות יער 🍓", alt: "עוגת חתונה לבנה עם פטל ואוכמניות" },
+        { src: "assets/img-c97574125995456.jpg",         cat: "wedding", cap: "Mr & Mrs 🤍", alt: "עוגה מלבנית לבנה עם הכיתוב Mr & Mrs Shemesh ופרחים" },
+        { src: "assets/img-2912147fce113024.jpg",   cat: "wedding", cap: "וינטג' ארוך ומרשים 🤍", alt: "עוגת חתונה מלבנית ארוכה לבנה בסגנון וינטג'" },
+        { src: "assets/img-d0d58a35b7122484.jpg",         cat: "wedding", cap: "יום החתונה N&O 🤍", alt: "מארז עוגיית Wedding Day N&O עם נשיקות מרנג" },
+        { src: "assets/img-b6ca355a60184180.jpg",         cat: "wedding", cap: "קומות עם חבצלות 🌸", alt: "עוגת חתונה גבוהה מרובת קומות עם חבצלות ורודות" },
+        { src: "assets/img-48ce4c2a9d209756.jpg",   cat: "wedding", cap: "Just Married 🤎", alt: "עוגת טירמיסו ענקית עם הכיתוב Just Married" },
+        { src: "assets/img-2551b499f7247396.jpg",  cat: "wedding", cap: "המארז של דוד וענבר 🤍", alt: "מארז מתוקים לחתונה של דוד וענבר עם עוגיות לבבות וכדורי שוקולד" },
+        { src: "assets/img-00d4c4f9aa203988.jpg",  cat: "wedding", cap: "המארז של דוד וענבר 🤍", alt: "מארז מתוקים לחתונה של דוד וענבר עם מקרונים ומגנומים" },
+        { src: "assets/img-0fe8e1d7af176400.jpg",           cat: "wedding", cap: "באולם 💚", alt: "עוגת חתונה עגולה עם פפיונים ירוקים על שולחן באולם אירועים" },
+        { src: "assets/img-736f9ce351156948.jpg", cat: "wedding", cap: "Mr and Mrs 🤍", alt: "עוגה מלבנית לבנה עם הכיתוב Mr and Mrs Shainer, פרחים ופפיונים" },
+        { src: "assets/img-f17af64474115392.jpg",        cat: "wedding", cap: "נרות כסף 🕯️", alt: "עוגה מלבנית ארוכה לבנה עם נרות כסף" },
+        { src: "assets/img-5ff066c1b8177800.jpg",  cat: "wedding", cap: "שתי קומות וזהב ✨", alt: "עוגת חתונה שמנת שתי קומות עם ראשי תיבות זהב B&G ופרחים" },
+        { src: "assets/img-5e2368c02e72488.jpg",       cat: "wedding", cap: "S&S מקרוב ✨", alt: "מבט מקרוב על עוגת חתונה לבנה שתי קומות עם ראשי תיבות S&S בזהב" },
+        { src: "assets/img-4332c65077109280.jpg",     cat: "wedding", cap: "שתי ענקיות זו לצד זו 🤍", alt: "שתי עוגות ענקיות זו לצד זו — טירמיסו עם בישקוטים וסרט לבן, ועוגת וינטג' לבנה" }
+      ];
+      var grid = document.getElementById("grid");
+      var visible = []; /* indices into CAKES currently shown (after filtering) */
+      function renderGallery(filter) {
+        grid.innerHTML = "";
+        visible = [];
+        CAKES.forEach(function (c, i) {
+          if (filter !== "all") {
+            var cats = c.cats || [c.cat];
+            if (cats.indexOf(filter) === -1) return;
+          }
+          var pos = visible.length;
+          visible.push(i);
+          var fig = document.createElement("figure");
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.setAttribute("aria-label", "הגדלת תמונה: " + c.alt);
+          var img = document.createElement("img");
+          img.src = c.src;
+          img.alt = c.alt; img.loading = "lazy";
+          btn.appendChild(img);
+          var cap = document.createElement("figcaption");
+          cap.textContent = c.cap;
+          fig.appendChild(btn); fig.appendChild(cap);
+          btn.addEventListener("click", function () { openLb(pos); });
+          grid.appendChild(fig);
+        });
+      }
+      /* Gallery starts collapsed: no photos until a category tab is picked. */
+      var gtabs = document.querySelectorAll(".gtab");
+      function setFilter(filter) {
+        gtabs.forEach(function (o) {
+          var on = o.getAttribute("data-filter") === filter;
+          o.classList.toggle("active", on);
+          o.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        renderGallery(filter);
+      }
+      gtabs.forEach(function (t) {
+        t.addEventListener("click", function () { setFilter(t.getAttribute("data-filter")); });
+      });
+
+      /* Product cards: tap → smooth-scroll to the gallery with that category active */
+      var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      document.querySelectorAll(".card[data-goto]").forEach(function (card) {
+        function go() {
+          setFilter(card.getAttribute("data-goto"));
+          document.getElementById("gallery").scrollIntoView({
+            behavior: reduceMotion ? "auto" : "smooth",
+            block: "start"
+          });
+        }
+        card.addEventListener("click", go);
+        card.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); }
+        });
+      });
+
+      var lb = document.getElementById("lightbox"),
+          lbImg = document.getElementById("lbImg"),
+          lbCap = document.getElementById("lbCap"),
+          lbCount = document.getElementById("lbCount"),
+          cur = 0, lastFocus = null;
+      function showLb() {
+        var c = CAKES[visible[cur]];
+        lbImg.src = c.src;
+        lbImg.alt = c.alt;
+        lbCap.textContent = c.cap;
+        lbCount.textContent = (cur + 1) + " / " + visible.length;
+      }
+      function openLb(i) {
+        cur = i; lastFocus = document.activeElement;
+        showLb(); lb.classList.add("open");
+        document.body.style.overflow = "hidden";
+        document.getElementById("lbClose").focus();
+      }
+      function closeLb() {
+        lb.classList.remove("open");
+        document.body.style.overflow = "";
+        if (lastFocus) lastFocus.focus();
+      }
+      function stepLb(d) { cur = (cur + d + visible.length) % visible.length; showLb(); }
+      document.getElementById("lbClose").addEventListener("click", closeLb);
+      document.getElementById("lbPrev").addEventListener("click", function () { stepLb(-1); });
+      document.getElementById("lbNext").addEventListener("click", function () { stepLb(1); });
+      lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+      document.addEventListener("keydown", function (e) {
+        if (!lb.classList.contains("open")) return;
+        if (e.key === "Escape") closeLb();
+        else if (e.key === "ArrowLeft") stepLb(1);
+        else if (e.key === "ArrowRight") stepLb(-1);
+        else if (e.key === "Tab") {
+          /* Keep keyboard focus inside the open lightbox */
+          var lbBtns = [document.getElementById("lbClose"), document.getElementById("lbPrev"), document.getElementById("lbNext")];
+          var idx = lbBtns.indexOf(document.activeElement);
+          e.preventDefault();
+          if (idx === -1) { lbBtns[0].focus(); return; }
+          var next = e.shiftKey ? (idx + lbBtns.length - 1) % lbBtns.length : (idx + 1) % lbBtns.length;
+          lbBtns[next].focus();
+        }
+      });
+      var touchX = null;
+      lb.addEventListener("touchstart", function (e) { touchX = e.changedTouches[0].clientX; }, { passive: true });
+      lb.addEventListener("touchend", function (e) {
+        if (touchX === null) return;
+        var dx = e.changedTouches[0].clientX - touchX;
+        if (Math.abs(dx) > 42) stepLb(dx < 0 ? 1 : -1);
+        touchX = null;
+      }, { passive: true });
+
+      /* ===== FAQ: one open at a time ===== */
+      var faqs = document.querySelectorAll("details.faq");
+      faqs.forEach(function (d) {
+        d.addEventListener("toggle", function () {
+          if (d.open) faqs.forEach(function (o) { if (o !== d) o.open = false; });
+        });
+      });
+
+      /* ===== Back to top: appears after scrolling down ===== */
+      var toTopBtn = document.getElementById("toTop");
+      if (toTopBtn) {
+        var onScrollTop = function () {
+          toTopBtn.classList.toggle("show", window.scrollY > 600);
+        };
+        window.addEventListener("scroll", onScrollTop, { passive: true });
+        onScrollTop();
+        toTopBtn.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+        });
+      }
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+    <script>
+      /* ===== Holo-foil silk cloth — hero backdrop =====
+         Verlet cloth (42x42), draped from 11 summed waves, thin-film shader.
+         Grab the cloth to pull it; drag empty silk to orbit; double-tap resets. */
+      (function () {
+        var canvas = document.getElementById("cloth");
+        var stage = document.getElementById("stage");
+        var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        function webglOK() {
+          try {
+            var c = document.createElement("canvas");
+            return !!(window.WebGLRenderingContext && (c.getContext("webgl") || c.getContext("experimental-webgl")));
+          } catch (e) { return false; }
+        }
+        if (!window.THREE || !webglOK()) { canvas.style.display = "none"; return; }
+
+        var renderer;
+        try {
+          renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
+        } catch (e) { canvas.style.display = "none"; return; }
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        renderer.setClearColor(0x000000, 0);
+
+        var scene = new THREE.Scene();
+        var camera = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
+
+        /* ---- camera orbit state (32° fov, damping .084, speed .30, dist 2.8–8.8, no pan) ---- */
+        var cam = { az: 0.0, pol: 1.22, dist: 5.4 };
+        var camT = { az: 0.0, pol: 1.22, dist: 5.4 };
+        var CAM_HOME = { az: 0.0, pol: 1.22, dist: 5.4 };
+        function applyCamera(dt) {
+          var k = 1 - Math.pow(1 - 0.084, dt * 60);
+          cam.az += (camT.az - cam.az) * k;
+          cam.pol += (camT.pol - cam.pol) * k;
+          cam.dist += (camT.dist - cam.dist) * k;
+          camera.position.set(
+            cam.dist * Math.sin(cam.pol) * Math.sin(cam.az),
+            cam.dist * Math.cos(cam.pol) + 0.1,
+            cam.dist * Math.sin(cam.pol) * Math.cos(cam.az)
+          );
+          camera.lookAt(0, 0.05, 0);
+        }
+
+        /* ---- cloth ---- */
+        var SEG = 42, N = SEG + 1, W = 3.6, H = 2.7;
+        var COUNT = N * N;
+        var pos = new Float32Array(COUNT * 3);
+        var prev = new Float32Array(COUNT * 3);
+        var rest = new Float32Array(COUNT * 3);
+        var pinned = new Uint8Array(COUNT);
+
+        function drapeZ(x, y) {
+          var z = 0;
+          for (var k = 0; k < 11; k++) {
+            var a = 0.16 / (1 + k * 0.55);
+            z += a * Math.sin(x * (1.1 + k * 0.63) + k * 1.7) * Math.cos(y * (0.9 + k * 0.51) + k * 0.9);
+          }
+          return z;
+        }
+        function resetCloth() {
+          for (var j = 0; j < N; j++) {
+            for (var i = 0; i < N; i++) {
+              var idx = j * N + i, x = -W / 2 + (i / SEG) * W, y = H / 2 - (j / SEG) * H;
+              var z = drapeZ(x, y) - Math.pow(Math.abs(x) / (W / 2), 2) * 0.12;
+              rest[idx * 3] = x; rest[idx * 3 + 1] = y; rest[idx * 3 + 2] = z;
+              pos[idx * 3] = x; pos[idx * 3 + 1] = y; pos[idx * 3 + 2] = z;
+              prev[idx * 3] = x; prev[idx * 3 + 1] = y; prev[idx * 3 + 2] = z;
+              pinned[idx] = j === 0 ? 1 : 0;
+            }
+          }
+        }
+        resetCloth();
+
+        var geo = new THREE.BufferGeometry();
+        var posAttr = new THREE.BufferAttribute(pos, 3);
+        posAttr.setUsage(THREE.DynamicDrawUsage);
+        geo.setAttribute("position", posAttr);
+        var uvs = new Float32Array(COUNT * 2);
+        for (var j2 = 0; j2 < N; j2++) for (var i2 = 0; i2 < N; i2++) {
+          uvs[(j2 * N + i2) * 2] = i2 / SEG; uvs[(j2 * N + i2) * 2 + 1] = 1 - j2 / SEG;
+        }
+        geo.setAttribute("uv", new THREE.BufferAttribute(uvs, 2));
+        var indices = [];
+        for (var j3 = 0; j3 < SEG; j3++) for (var i3 = 0; i3 < SEG; i3++) {
+          var a = j3 * N + i3, b = a + 1, c2 = a + N, d = c2 + 1;
+          indices.push(a, c2, b, b, c2, d);
+        }
+        geo.setIndex(indices);
+        geo.computeVertexNormals();
+
+        var uniforms = { uTime: { value: 0 } };
+        var mat = new THREE.ShaderMaterial({
+          uniforms: uniforms,
+          transparent: true,
+          side: THREE.DoubleSide,
+          vertexShader: [
+            "varying vec3 vN; varying vec3 vWp; varying vec2 vUv;",
+            "void main(){",
+            "  vUv = uv;",
+            "  vN = normalize(normalMatrix * normal);",
+            "  vec4 wp = modelMatrix * vec4(position,1.0);",
+            "  vWp = wp.xyz;",
+            "  gl_Position = projectionMatrix * viewMatrix * wp;",
+            "}"
+          ].join("\n"),
+          fragmentShader: [
+            "precision highp float;",
+            "varying vec3 vN; varying vec3 vWp; varying vec2 vUv;",
+            "uniform float uTime;",
+            "vec3 wash(float t){",
+            "  vec3 c = 0.5 + 0.5 * cos(6.28318 * (t * vec3(1.0, 1.0, 1.0) + vec3(0.00, 0.33, 0.67)));",
+            "  c.g *= 0.30;", /* green skipped */
+            "  return c;",
+            "}",
+            "void main(){",
+            "  vec3 N = normalize(vN);",
+            "  vec3 V = normalize(cameraPosition - vWp);",
+            "  if (dot(N, V) < 0.0) N = -N;",
+            "  float ndv = abs(dot(N, V));",
+            "  float fres = pow(1.0 - ndv, 2.2);",
+            "  vec3 L = normalize(vec3(0.45, 0.75, 0.65));",
+            "  float dif = 0.55 + 0.45 * max(dot(N, L), 0.0);",
+            "  vec3 cream = vec3(0.992, 0.937, 0.886);",
+            "  vec3 pink  = vec3(0.937, 0.639, 0.729);",
+            "  vec3 deep  = vec3(0.780, 0.396, 0.541);",
+            "  vec3 base = mix(cream, pink, smoothstep(0.15, 0.95, vUv.y * 0.55 + (1.0 - vUv.x) * 0.30 + dif * 0.25));",
+            "  base = mix(base, deep, pow(1.0 - dif, 2.0) * 0.35);",
+            /* thin-film: 3 washes by view angle */
+            "  float film = (1.0 - ndv) * 2.6 + vUv.x * 1.4 + vUv.y * 1.1 + uTime * 0.03;",
+            "  vec3 holo = wash(film) * 0.55 + wash(film * 1.7 + 0.21) * 0.30 + wash(film * 0.6 + 0.53) * 0.35;",
+            "  vec3 col = base * (0.82 + 0.30 * dif);",
+            "  col += holo * fres * 0.85;", /* 6% holo bleed into the print */
+            "  col = mix(col, col + holo * 0.20, 0.06 + fres * 0.35);",
+            /* foil-stamped ink, 76–82% */
+            "  float stamp = smoothstep(0.86, 0.99, sin(vUv.x * 90.0) * sin(vUv.y * 74.0));",
+            "  col = mix(col, vec3(0.36, 0.13, 0.22), stamp * 0.10);",
+            "  col = mix(col, vec3(0.58, 0.11, 0.32), stamp * 0.05);",
+            /* glints facing the camera */
+            "  vec3 R = reflect(-L, N);",
+            "  float glint = pow(max(dot(R, V), 0.0), 70.0);",
+            "  col += vec3(1.0, 0.96, 0.92) * glint * 0.9;",
+            "  col += vec3(1.0, 0.85, 0.90) * fres * 0.35;", /* fresnel rim */
+            "  gl_FragColor = vec4(col, 0.97);",
+            "}"
+          ].join("\n")
+        });
+        var mesh = new THREE.Mesh(geo, mat);
+        scene.add(mesh);
+
+        /* ---- physics ---- */
+        var DAMP = 0.972, STIFF = 0.22;
+        var restX = W / SEG, restY = H / SEG;
+        function satisfy(iA, iB, restLen) {
+          var ax = iA * 3, bx = iB * 3;
+          var dx = pos[bx] - pos[ax], dy = pos[bx + 1] - pos[ax + 1], dz = pos[bx + 2] - pos[ax + 2];
+          var d = Math.sqrt(dx * dx + dy * dy + dz * dz) || 1e-6;
+          var diff = (d - restLen) / d * STIFF;
+          var pa = pinned[iA], pb = pinned[iB];
+          var wa = pa ? 0 : (pb ? 1 : 0.5), wb = pb ? 0 : (pa ? 1 : 0.5);
+          pos[ax] += dx * diff * wa; pos[ax + 1] += dy * diff * wa; pos[ax + 2] += dz * diff * wa;
+          pos[bx] -= dx * diff * wb; pos[bx + 1] -= dy * diff * wb; pos[bx + 2] -= dz * diff * wb;
+        }
+        var simTime = 0;
+        function step(dt) {
+          simTime += dt;
+          var drift = 0.00006; /* alive at rest */
+          var bob = Math.sin(simTime * (Math.PI * 2 / 70)) * 0.00035; /* 70 s bob */
+          var i, k;
+          for (i = 0; i < COUNT; i++) {
+            if (pinned[i]) continue;
+            var ix = i * 3;
+            var vx = (pos[ix] - prev[ix]) * DAMP;
+            var vy = (pos[ix + 1] - prev[ix + 1]) * DAMP;
+            var vz = (pos[ix + 2] - prev[ix + 2]) * DAMP;
+            prev[ix] = pos[ix]; prev[ix + 1] = pos[ix + 1]; prev[ix + 2] = pos[ix + 2];
+            pos[ix] += vx + drift * Math.sin(simTime * 0.7 + pos[ix + 1] * 2.0);
+            pos[ix + 1] += vy + bob * 0.12;
+            pos[ix + 2] += vz + drift * Math.cos(simTime * 0.5 + pos[ix] * 1.7);
+          }
+          if (grab.active) applyGrab();
+          for (k = 0; k < 6; k++) {
+            for (var j = 0; j < N; j++) for (var ii = 0; ii < N; ii++) {
+              var id = j * N + ii;
+              if (ii < SEG) satisfy(id, id + 1, restX);
+              if (j < SEG) satisfy(id, id + N, restY);
+            }
+          }
+        }
+
+        /* ---- grab (nearest point, 5x5 Gaussian falloff, lerp .31, flick on release) ---- */
+        var grab = { active: false, idx: -1, target: new THREE.Vector3(), last: new THREE.Vector3(), vel: new THREE.Vector3(), plane: new THREE.Plane(), offsets: [] };
+        var raycaster = new THREE.Raycaster();
+        var ndc = new THREE.Vector2();
+        function setRay(e) {
+          var r = canvas.getBoundingClientRect();
+          ndc.x = ((e.clientX - r.left) / r.width) * 2 - 1;
+          ndc.y = -((e.clientY - r.top) / r.height) * 2 + 1;
+          raycaster.setFromCamera(ndc, camera);
+        }
+        function startGrab(e) {
+          setRay(e);
+          var hits = raycaster.intersectObject(mesh);
+          if (!hits.length) return false;
+          var p = hits[0].point;
+          var best = -1, bd = 1e9;
+          for (var i = 0; i < COUNT; i++) {
+            var dx = pos[i * 3] - p.x, dy = pos[i * 3 + 1] - p.y, dz = pos[i * 3 + 2] - p.z;
+            var d = dx * dx + dy * dy + dz * dz;
+            if (d < bd) { bd = d; best = i; }
+          }
+          grab.idx = best; grab.active = true;
+          grab.target.copy(p); grab.last.copy(p); grab.vel.set(0, 0, 0);
+          var nrm = new THREE.Vector3();
+          camera.getWorldDirection(nrm);
+          grab.plane.setFromNormalAndCoplanarPoint(nrm, p);
+          grab.offsets = [];
+          var gi = best % N, gj = (best / N) | 0;
+          for (var oj = -2; oj <= 2; oj++) for (var oi = -2; oi <= 2; oi++) {
+            var ii = gi + oi, jj = gj + oj;
+            if (ii < 0 || jj < 0 || ii >= N || jj >= N) continue;
+            var id = jj * N + ii;
+            if (pinned[id]) continue;
+            var dist2 = oi * oi + oj * oj;
+            var w = Math.exp(-dist2 / 2.2);
+            grab.offsets.push({
+              id: id, w: w,
+              ox: pos[id * 3] - p.x, oy: pos[id * 3 + 1] - p.y, oz: pos[id * 3 + 2] - p.z
+            });
+          }
+          canvas.classList.add("grabbing");
+          return true;
+        }
+        function moveGrab(e) {
+          setRay(e);
+          var pt = new THREE.Vector3();
+          if (raycaster.ray.intersectPlane(grab.plane, pt)) {
+            grab.vel.copy(pt).sub(grab.target).multiplyScalar(0.5).add(grab.vel.clone().multiplyScalar(0.5));
+            grab.target.copy(pt);
+          }
+        }
+        function applyGrab() {
+          for (var n = 0; n < grab.offsets.length; n++) {
+            var o = grab.offsets[n], ix = o.id * 3, f = 0.31 * o.w;
+            pos[ix]     += (grab.target.x + o.ox - pos[ix]) * f;
+            pos[ix + 1] += (grab.target.y + o.oy - pos[ix + 1]) * f;
+            pos[ix + 2] += (grab.target.z + o.oz - pos[ix + 2]) * f;
+          }
+        }
+        function endGrab() {
+          if (!grab.active) return;
+          var v = grab.vel.clone().multiplyScalar(0.55); /* momentum / flick */
+          for (var n = 0; n < grab.offsets.length; n++) {
+            var o = grab.offsets[n], ix = o.id * 3;
+            prev[ix] -= v.x * o.w; prev[ix + 1] -= v.y * o.w; prev[ix + 2] -= v.z * o.w;
+          }
+          grab.active = false; grab.offsets = [];
+          canvas.classList.remove("grabbing");
+        }
+
+        /* ---- pointer: grab cloth, drag silk to orbit, wheel/pinch zoom, double-tap reset ---- */
+        var pointers = new Map();
+        var orbiting = false, lastX = 0, lastY = 0, pinchD = 0;
+        var lastTap = 0;
+        canvas.addEventListener("pointerdown", function (e) {
+          canvas.setPointerCapture(e.pointerId);
+          pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+          var now = performance.now();
+          if (now - lastTap < 300) { /* double-tap: one-gesture reset */
+            resetCloth(); camT.az = CAM_HOME.az; camT.pol = CAM_HOME.pol; camT.dist = CAM_HOME.dist;
+            lastTap = 0; return;
+          }
+          lastTap = now;
+          if (pointers.size === 2) {
+            var pts = Array.from(pointers.values());
+            pinchD = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+            endGrab(); orbiting = false;
+            return;
+          }
+          if (!startGrab(e)) { orbiting = true; lastX = e.clientX; lastY = e.clientY; }
+        });
+        canvas.addEventListener("pointermove", function (e) {
+          if (!pointers.has(e.pointerId)) return;
+          pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+          if (pointers.size === 2) {
+            var pts = Array.from(pointers.values());
+            var d = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+            if (pinchD > 0) camT.dist = Math.min(8.8, Math.max(2.8, camT.dist * (pinchD / d)));
+            pinchD = d;
+            return;
+          }
+          if (grab.active) moveGrab(e);
+          else if (orbiting) {
+            camT.az -= (e.clientX - lastX) * 0.30 * 0.012;
+            camT.pol = Math.min(2.05, Math.max(0.55, camT.pol - (e.clientY - lastY) * 0.30 * 0.012));
+            lastX = e.clientX; lastY = e.clientY;
+          }
+        });
+        function releasePointer(e) {
+          pointers.delete(e.pointerId);
+          if (pointers.size === 0) { endGrab(); orbiting = false; pinchD = 0; }
+        }
+        canvas.addEventListener("pointerup", releasePointer);
+        canvas.addEventListener("pointercancel", releasePointer);
+        canvas.addEventListener("wheel", function (e) {
+          e.preventDefault();
+          camT.dist = Math.min(8.8, Math.max(2.8, camT.dist * (1 + e.deltaY * 0.001)));
+        }, { passive: false });
+
+        /* ---- sizing / loop: fixed 60 Hz step, max 3 per frame, pause when hidden ---- */
+        function resize() {
+          var w = stage.clientWidth, h = stage.clientHeight;
+          if (!w || !h) return;
+          renderer.setSize(w, h, false);
+          camera.aspect = w / h;
+          camera.updateProjectionMatrix();
+        }
+        new ResizeObserver(resize).observe(stage);
+        resize();
+
+        var running = true, inView = true;
+        document.addEventListener("visibilitychange", function () { running = !document.hidden; });
+        new IntersectionObserver(function (en) { inView = en[0].isIntersecting; }, { threshold: 0.02 }).observe(stage);
+
+        var last = performance.now(), acc = 0, STEP = 1000 / 60;
+        function frame(now) {
+          requestAnimationFrame(frame);
+          var dt = Math.min(now - last, 100); last = now;
+          if (!running || !inView) return;
+          acc += dt;
+          var n = 0;
+          while (acc >= STEP && n < 3) { step(STEP / 1000); acc -= STEP; n++; }
+          if (n === 3) acc = 0;
+          uniforms.uTime.value = simTime;
+          posAttr.needsUpdate = true;
+          geo.computeVertexNormals();
+          applyCamera(dt / 1000);
+          renderer.render(scene, camera);
+        }
+        if (reduced) {
+          for (var s = 0; s < 40; s++) step(STEP / 1000);
+          posAttr.needsUpdate = true;
+          geo.computeVertexNormals();
+          applyCamera(1);
+          renderer.render(scene, camera);
+        } else {
+          requestAnimationFrame(frame);
+        }
+      })();
+    </script>
+  </body>
+</html>
