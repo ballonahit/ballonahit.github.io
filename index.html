@@ -450,6 +450,51 @@
         .float-btn.to-top.show { animation: none; }
       }
 
+      /* ---------- accessibility widget ---------- */
+      .float-a11y {
+        appearance: none; border: 0; cursor: pointer; font-family: inherit;
+        background: #0057b8; color: #fff;
+      }
+      .float-a11y svg { width: 32px; height: 32px; }
+      .a11y-panel {
+        position: fixed; z-index: 60; inset-inline-start: 16px;
+        bottom: calc(max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)) + 348px);
+        width: min(320px, calc(100vw - 32px));
+        background: var(--card); color: var(--ink);
+        border: 1px solid var(--line); border-radius: 18px;
+        box-shadow: 0 22px 50px rgba(60, 20, 40, 0.3);
+        padding: 16px; display: none;
+      }
+      .a11y-panel.open { display: block; }
+      .a11y-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+      .a11y-head strong { font-size: 1.05rem; display: flex; align-items: center; gap: 8px; }
+      .a11y-head strong svg { width: 20px; height: 20px; color: #0057b8; }
+      .a11y-close {
+        appearance: none; border: 0; background: transparent; cursor: pointer;
+        color: var(--ink-soft); font-size: 1.15rem; line-height: 1; padding: 6px;
+      }
+      .a11y-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+      .a11y-opt {
+        appearance: none; cursor: pointer; font-family: inherit;
+        background: var(--bg-soft); color: var(--ink);
+        border: 1.5px solid var(--line); border-radius: 12px;
+        padding: 10px 6px; font-size: 0.92rem; font-weight: 600; line-height: 1.35;
+        min-height: 52px;
+      }
+      .a11y-opt .big { display: block; font-size: 1.15rem; font-weight: 800; }
+      .a11y-opt[aria-pressed="true"] { border-color: #0057b8; background: #e3eefb; color: #0b3d75; }
+      .a11y-reset {
+        appearance: none; cursor: pointer; font-family: inherit; width: 100%;
+        margin-top: 10px; background: var(--pink-soft); color: var(--pink-deep);
+        border: 0; border-radius: 12px; padding: 11px; font-size: 0.95rem; font-weight: 700;
+      }
+      .a11y-panel .a11y-link { display: block; text-align: center; margin-top: 12px; color: var(--pink-deep); font-weight: 600; font-size: 0.92rem; }
+      html.a11y-contrast { --bg: #ffffff; --bg-soft: #f2f2f2; --card: #ffffff; --ink: #000000; --ink-soft: #1c1c1c; --pink: #8f1d4e; --pink-deep: #7c1443; --fill: #7c1443; --fill-hover: #5f0f33; --pink-soft: #fdeef5; --pink-pale: #fdf3e3; --gold: #4d3608; --line: #8a8a8a; --footer: #000000; --footer-ink: #ffffff; }
+      html.a11y-gray img, html.a11y-gray video { filter: grayscale(1); }
+      html.a11y-links a { text-decoration: underline !important; text-underline-offset: 3px; }
+      html.a11y-links a:focus-visible { outline: 3px solid #ffb400; outline-offset: 2px; }
+      html.a11y-motion *, html.a11y-motion *::before, html.a11y-motion *::after { animation: none !important; transition: none !important; }
+
       /* ---------- lightbox ---------- */
       .lightbox {
         position: fixed; inset: 0; z-index: 90; display: none;
@@ -855,12 +900,33 @@
         <span class="k1">כשר</span>
         <span class="k2">חלבי / פרווה</span>
       </div>
+      <button type="button" class="float-btn float-a11y" id="a11yBtn" aria-label="נגישות" aria-haspopup="dialog" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="4" r="1.6" fill="currentColor" stroke="none"/><path d="m18 19 1-7-6-1"/><path d="m5 8 3-3 5.5 3-2.36 3.5"/><path d="M4.24 14.5a5 5 0 0 0 6.88 6"/><path d="M13.76 17.5a5 5 0 0 0-6.88-6"/></svg>
+      </button>
       <a class="float-btn float-ig" href="https://www.instagram.com/ballonahit" target="_blank" rel="noopener" aria-label="האינסטגרם של נזי">
         <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85C2.42 3.92 3.94 2.38 7.15 2.27 8.42 2.21 8.8 2.2 12 2.2zm0 3.7a6.1 6.1 0 1 0 0 12.2 6.1 6.1 0 0 0 0-12.2zm0 10.06a3.96 3.96 0 1 1 0-7.92 3.96 3.96 0 0 1 0 7.92zm6.34-11.85a1.43 1.43 0 1 0 0 2.86 1.43 1.43 0 0 0 0-2.86z"/></svg>
       </a>
       <a class="float-btn float-wa" href="#orderForm" aria-label="הזמנה בוואטסאפ">
       <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
       </a>
+    </div>
+
+    <!-- ===== Accessibility panel ===== -->
+    <div class="a11y-panel" id="a11yPanel" role="dialog" aria-modal="false" aria-label="אפשרויות נגישות">
+      <div class="a11y-head">
+        <strong><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="4" r="1.6" fill="currentColor" stroke="none"/><path d="m18 19 1-7-6-1"/><path d="m5 8 3-3 5.5 3-2.36 3.5"/><path d="M4.24 14.5a5 5 0 0 0 6.88 6"/><path d="M13.76 17.5a5 5 0 0 0-6.88-6"/></svg> נגישות</strong>
+        <button type="button" class="a11y-close" id="a11yClose" aria-label="סגירת חלונית הנגישות">✕</button>
+      </div>
+      <div class="a11y-grid">
+        <button type="button" class="a11y-opt" id="a11yBigger"><span class="big">א+</span> הגדל טקסט</button>
+        <button type="button" class="a11y-opt" id="a11ySmaller"><span class="big">א−</span> הקטן טקסט</button>
+        <button type="button" class="a11y-opt" id="a11yContrast" aria-pressed="false">ניגודיות גבוהה</button>
+        <button type="button" class="a11y-opt" id="a11yGray" aria-pressed="false">גווני אפור</button>
+        <button type="button" class="a11y-opt" id="a11yLinks" aria-pressed="false">הדגשת קישורים</button>
+        <button type="button" class="a11y-opt" id="a11yMotion" aria-pressed="false">עצור אנימציות</button>
+      </div>
+      <button type="button" class="a11y-reset" id="a11yReset">איפוס הגדרות</button>
+      <a class="a11y-link" href="#accessibility" id="a11yStatement">הצהרת נגישות</a>
     </div>
 
     <!-- ===== Lightbox ===== -->
@@ -1918,6 +1984,38 @@
         } else {
           requestAnimationFrame(frame);
         }
+      })();
+    </script>
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('a11yBtn');
+        var panel = document.getElementById('a11yPanel');
+        var sizeStep = 0;
+        var sizes = ['', '112.5%', '125%'];
+        function setPressed(id, on) { var el = document.getElementById(id); if (el) el.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+        function toggleClass(id, cls) {
+          var on = root.classList.toggle(cls);
+          setPressed(id, on);
+        }
+        function openPanel() { panel.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+        function closePanel() { panel.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+        btn.addEventListener('click', function (e) { e.stopPropagation(); panel.classList.contains('open') ? closePanel() : openPanel(); });
+        document.getElementById('a11yClose').addEventListener('click', closePanel);
+        document.getElementById('a11yStatement').addEventListener('click', closePanel);
+        document.addEventListener('click', function (e) { if (panel.classList.contains('open') && !panel.contains(e.target)) closePanel(); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closePanel(); });
+        document.getElementById('a11yBigger').addEventListener('click', function () { if (sizeStep < 2) { sizeStep++; root.style.fontSize = sizes[sizeStep]; } });
+        document.getElementById('a11ySmaller').addEventListener('click', function () { if (sizeStep > 0) { sizeStep--; root.style.fontSize = sizes[sizeStep]; } });
+        document.getElementById('a11yContrast').addEventListener('click', function () { toggleClass('a11yContrast', 'a11y-contrast'); });
+        document.getElementById('a11yGray').addEventListener('click', function () { toggleClass('a11yGray', 'a11y-gray'); });
+        document.getElementById('a11yLinks').addEventListener('click', function () { toggleClass('a11yLinks', 'a11y-links'); });
+        document.getElementById('a11yMotion').addEventListener('click', function () { toggleClass('a11yMotion', 'a11y-motion'); });
+        document.getElementById('a11yReset').addEventListener('click', function () {
+          sizeStep = 0; root.style.fontSize = '';
+          ['a11y-contrast', 'a11y-gray', 'a11y-links', 'a11y-motion'].forEach(function (c) { root.classList.remove(c); });
+          ['a11yContrast', 'a11yGray', 'a11yLinks', 'a11yMotion'].forEach(function (id) { setPressed(id, false); });
+        });
       })();
     </script>
     <script data-goatcounter="https://ballonahit.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
