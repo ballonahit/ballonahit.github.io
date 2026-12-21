@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
     <title>נזי גואידטי – עוגות מעוצבות בחדרה</title>
-    <meta name="description" content="עוגות מעוצבות בהזמנה אישית בחדרה — ימי הולדת, עוגות גן, בנטו וחתונות. הזמנה בוואטסאפ." />
+    <meta name="description" content="עוגות מעוצבות בהזמנה אישית בחדרה — ימי הולדת, עוגות גן, בנטו וחתונות. הצעת מחיר בוואטסאפ." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Fredoka:wght@400;500;600&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -362,6 +362,25 @@
       .ws-price { font-size: 0.95rem; }
       .grid .play-badge { position: absolute; inset-inline-start: 10px; top: 10px; background: rgba(0,0,0,.55); color: #fff; border-radius: 999px; padding: 2px 10px; font-size: 0.8rem; }
       .grid figure { position: relative; }
+      /* ---------- gallery quote button + picked cake ---------- */
+      .g-quote { position: absolute; top: 10px; inset-inline-end: 10px; z-index: 2; border: none; cursor: pointer; font: inherit; font-size: 0.85rem; font-weight: 700; color: #fff; background: linear-gradient(135deg, #e75480, #c2185b); border-radius: 999px; padding: 6px 14px; box-shadow: 0 4px 14px rgba(194,24,91,.35); }
+      .g-quote:hover, .g-quote:focus-visible { filter: brightness(1.08); }
+      .of-cake-pick { display: flex; align-items: center; gap: 12px; background: #fdf1f5; border: 1px solid #f3c2d4; border-radius: 14px; padding: 8px 12px; }
+      .of-cake-pick img { width: 56px; height: 56px; object-fit: cover; border-radius: 10px; }
+      .of-cake-pick span { flex: 1; font-weight: 600; }
+      .of-cake-pick button { border: none; background: #fff; color: #c2185b; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; font-size: 0.9rem; box-shadow: 0 1px 5px rgba(0,0,0,.15); }
+
+      /* ---------- reviews ---------- */
+      .reviews-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin: 0 0 28px; }
+      .review-card { background: var(--card); border: 1px solid #f3d7e2; border-radius: 18px; padding: 18px 20px; }
+      .review-card .rv-stars-show { color: #f5a623; font-size: 1.15rem; letter-spacing: 2px; }
+      .review-card .rv-name { font-weight: 700; margin: 6px 0 4px; }
+      .review-card p { margin: 0; color: var(--ink-soft); }
+      .review-form { max-width: 640px; margin: 0 auto; }
+      .rv-stars { display: flex; gap: 4px; direction: ltr; justify-content: flex-end; }
+      .rv-stars button { border: none; background: none; cursor: pointer; font-size: 2rem; line-height: 1; color: #ddd; padding: 2px; }
+      .rv-stars button.on { color: #f5a623; }
+
       /* ---------- rental ---------- */
       .rental { padding-block: 0 64px; }
       .rental-in {
@@ -533,9 +552,10 @@
           <a href="#offers">מה אני מכינה</a>
           <a href="#gallery">גלריה</a>
           <a href="#workshops">סדנאות</a>
+          <a href="#reviews">חוות דעת</a>
           <a href="#order">איך מזמינים</a>
           <a href="#faq">שאלות נפוצות</a>
-          <a class="nav-wa" href="#orderForm">להזמנה</a>
+          <a class="nav-wa" href="#orderForm">להצעת מחיר</a>
         </nav>
       </div>
     </header>
@@ -549,7 +569,7 @@
         <p class="loc">חדרה</p>
         <a class="btn btn-pink" href="#orderForm">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
-          להזמנה בוואטסאפ
+          להצעת מחיר בוואטסאפ
         </a>
 
         <div class="stage" id="stage">
@@ -772,6 +792,15 @@
                   <input type="text" id="ofAllergy" placeholder="למשל: אגוזים, בוטנים, גלוטן..." />
                 </div>
               </div>
+              <div class="of-field" id="ofCakeWrap" style="display:none">
+                <span class="of-label">העוגה שבחרת מהגלריה 🩷</span>
+                <div class="of-cake-pick">
+                  <img id="ofCakeImg" src="" alt="העוגה שנבחרה מהגלריה" />
+                  <span id="ofCakeCap"></span>
+                  <button type="button" id="ofCakeRemove" aria-label="הסרת העוגה שנבחרה">✕</button>
+                </div>
+                <p class="of-hint">התמונה תצורף כקישור להודעת הוואטסאפ, כדי שאראה בדיוק על איזו עוגה מדובר 📷</p>
+              </div>
               <div class="of-field">
                 <label for="ofDesign">עיצוב מסוים / רעיון לעיצוב <span class="opt">(לא חובה)</span></label>
                 <textarea id="ofDesign" rows="3" placeholder="למשל: וינטג׳ ורוד עם סרטים, שם וגיל על העוגה..."></textarea>
@@ -803,6 +832,36 @@
           <a class="btn btn-pink" href="https://wa.me/message/ZXF67Y2R5U3OC1">לפרטים בוואטסאפ</a>
         </div>
       </div>
+
+      <!-- ===== Reviews ===== -->
+      <section id="reviews" style="padding-top:0">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="label">חוות דעת</span>
+            <h2>מה הלקוחות אומרות 🩷</h2>
+            <p id="reviewsEmpty">עדיין אין חוות דעת באתר — הייתן מרוצות מהעוגה? אשמח שתדרגו אותי בכוכבים ותכתבו כמה מילים ⭐</p>
+          </div>
+          <div class="reviews-grid" id="reviewsGrid"></div>
+          <form class="order-form review-form" id="reviewForm" novalidate>
+            <h3>כתבו חוות דעת ⭐</h3>
+            <p class="of-sub">החוות דעת תגיע אליי בוואטסאפ — ומה שתאשרו יעלה כאן לאתר 🩷</p>
+            <div class="of-field">
+              <label for="rvName">שם <span aria-hidden="true">*</span></label>
+              <input type="text" id="rvName" placeholder="איך קוראים לך?" autocomplete="name" />
+            </div>
+            <div class="of-field">
+              <span class="of-label" id="rvStarsLabel">הדירוג שלך <span aria-hidden="true">*</span></span>
+              <div class="rv-stars" id="rvStars" role="radiogroup" aria-labelledby="rvStarsLabel"></div>
+            </div>
+            <div class="of-field">
+              <label for="rvText">חוות הדעת <span aria-hidden="true">*</span></label>
+              <textarea id="rvText" rows="3" placeholder="ספרי על העוגה, הטעם והשירות 🩷"></textarea>
+            </div>
+            <a id="rvSubmit" class="btn btn-wa of-submit" href="#">שליחת חוות הדעת בוואטסאפ</a>
+            <p class="of-error" id="rvError" role="alert">כדי לשלוח, מלאי שם, דירוג בכוכבים וחוות דעת 🩷</p>
+          </form>
+        </div>
+      </section>
 
       <!-- ===== FAQ ===== -->
       <section id="faq" style="padding-top:0">
@@ -878,7 +937,7 @@
         <div class="f-btns">
           <a class="btn btn-wa" href="#orderForm">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
-            הזמנה בוואטסאפ
+            הצעת מחיר בוואטסאפ
           </a>
           <a class="btn btn-ig" href="https://www.instagram.com/ballonahit" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85C2.42 3.92 3.94 2.38 7.15 2.27 8.42 2.21 8.8 2.2 12 2.2zm0 3.7a6.1 6.1 0 1 0 0 12.2 6.1 6.1 0 0 0 0-12.2zm0 10.06a3.96 3.96 0 1 1 0-7.92 3.96 3.96 0 0 1 0 7.92zm6.34-11.85a1.43 1.43 0 1 0 0 2.86 1.43 1.43 0 0 0 0-2.86z"/></svg>
@@ -906,7 +965,7 @@
       <a class="float-btn float-ig" href="https://www.instagram.com/ballonahit" target="_blank" rel="noopener" aria-label="האינסטגרם של נזי">
         <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85C2.42 3.92 3.94 2.38 7.15 2.27 8.42 2.21 8.8 2.2 12 2.2zm0 3.7a6.1 6.1 0 1 0 0 12.2 6.1 6.1 0 0 0 0-12.2zm0 10.06a3.96 3.96 0 1 1 0-7.92 3.96 3.96 0 0 1 0 7.92zm6.34-11.85a1.43 1.43 0 1 0 0 2.86 1.43 1.43 0 0 0 0-2.86z"/></svg>
       </a>
-      <a class="float-btn float-wa" href="#orderForm" aria-label="הזמנה בוואטסאפ">
+      <a class="float-btn float-wa" href="#orderForm" aria-label="הצעת מחיר בוואטסאפ">
       <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
       </a>
     </div>
@@ -1025,7 +1084,7 @@
           var allergyEl = document.getElementById("ofAllergy");
           var allergyVal = allergyEl ? allergyEl.value.trim() : "";
           var lines = [];
-          lines.push("היי נזי 🩷 אני " + nameVal + ", אשמח להזמין עוגה!");
+          lines.push("היי נזי 🩷 אני " + nameVal + ", אשמח להצעת מחיר לעוגה!");
           if (selectedType) lines.push("• סוג אירוע: " + selectedType);
           var d = new Date(dateVal + "T12:00:00");
           var dateStr = isNaN(d.getTime())
@@ -1038,6 +1097,10 @@
           if (selectedDairy) lines.push("• חלבית או פרווה: " + selectedDairy);
           if (selectedAllergy === "כן") lines.push("• אלרגנים: " + (allergyVal || "כן"));
           if (designVal) lines.push("• עיצוב: " + designVal);
+          if (window.__pickedCake) {
+            lines.push("• העוגה שאהבתי בגלריה: " + window.__pickedCake.cap);
+            lines.push("• קישור לתמונה: " + window.__pickedCake.url);
+          }
           return encodeURIComponent(lines.join("\n"));
         }
         function buildWaUrl() {
@@ -1517,10 +1580,39 @@
           var cap = document.createElement("figcaption");
           cap.textContent = c.cap;
           fig.appendChild(btn); fig.appendChild(cap);
+          var qbtn = document.createElement("button");
+          qbtn.type = "button";
+          qbtn.className = "g-quote";
+          qbtn.textContent = "+ להצעת מחיר";
+          qbtn.setAttribute("aria-label", "בקשת הצעת מחיר לעוגה שבתמונה: " + c.cap);
+          qbtn.addEventListener("click", function () { pickCake(c); });
+          fig.appendChild(qbtn);
           btn.addEventListener("click", function () { openLb(pos); });
           grid.appendChild(fig);
         });
       }
+      /* Quote-from-gallery: attach the picked photo to the quote form */
+      function pickCake(c) {
+        window.__pickedCake = { cap: c.cap, url: "https://ballonahit.github.io/" + c.src };
+        var wrap = document.getElementById("ofCakeWrap");
+        if (wrap) {
+          document.getElementById("ofCakeImg").src = c.src;
+          document.getElementById("ofCakeCap").textContent = c.cap;
+          wrap.style.display = "block";
+        }
+        var form = document.getElementById("orderForm");
+        if (form) form.dispatchEvent(new Event("input", { bubbles: true }));
+        document.getElementById("order").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+      }
+      var cakeRemove = document.getElementById("ofCakeRemove");
+      if (cakeRemove) cakeRemove.addEventListener("click", function () {
+        window.__pickedCake = null;
+        var wrap = document.getElementById("ofCakeWrap");
+        if (wrap) wrap.style.display = "none";
+        var form = document.getElementById("orderForm");
+        if (form) form.dispatchEvent(new Event("input", { bubbles: true }));
+      });
+
       /* Gallery starts collapsed: no photos until a category tab is picked. */
       var gtabs = document.querySelectorAll(".gtab");
       function setFilter(filter) {
@@ -2016,6 +2108,73 @@
           ['a11y-contrast', 'a11y-gray', 'a11y-links', 'a11y-motion'].forEach(function (c) { root.classList.remove(c); });
           ['a11yContrast', 'a11yGray', 'a11yLinks', 'a11yMotion'].forEach(function (id) { setPressed(id, false); });
         });
+      })();
+    </script>
+    <script>
+      /* ===== Reviews: display + WhatsApp submission =====
+         Approved reviews are added to the REVIEWS array below (name, stars 1-5, text). */
+      (function () {
+        var REVIEWS = [];
+        var grid = document.getElementById("reviewsGrid");
+        var emptyNote = document.getElementById("reviewsEmpty");
+        if (grid && REVIEWS.length) {
+          if (emptyNote) emptyNote.style.display = "none";
+          REVIEWS.forEach(function (r) {
+            var card = document.createElement("article");
+            card.className = "review-card";
+            var stars = document.createElement("div");
+            stars.className = "rv-stars-show";
+            stars.textContent = "★★★★★".slice(0, r.stars);
+            stars.setAttribute("aria-label", "דירוג " + r.stars + " מתוך 5");
+            var nm = document.createElement("div");
+            nm.className = "rv-name"; nm.textContent = r.name;
+            var tx = document.createElement("p"); tx.textContent = r.text;
+            card.appendChild(stars); card.appendChild(nm); card.appendChild(tx);
+            grid.appendChild(card);
+          });
+        }
+        var form = document.getElementById("reviewForm");
+        if (!form) return;
+        var rating = 0;
+        var starsBox = document.getElementById("rvStars");
+        var starBtns = [];
+        for (var i = 1; i <= 5; i++) {
+          (function (v) {
+            var b = document.createElement("button");
+            b.type = "button"; b.textContent = "★";
+            b.setAttribute("role", "radio"); b.setAttribute("aria-checked", "false");
+            b.setAttribute("aria-label", v + " כוכבים");
+            b.addEventListener("click", function () {
+              rating = v;
+              starBtns.forEach(function (o, idx) {
+                o.classList.toggle("on", idx < v);
+                o.setAttribute("aria-checked", idx === v - 1 ? "true" : "false");
+              });
+              hideRvError(); updateRvHref();
+            });
+            starBtns.push(b); starsBox.appendChild(b);
+          })(i);
+        }
+        var nameEl = document.getElementById("rvName");
+        var textEl = document.getElementById("rvText");
+        var errEl = document.getElementById("rvError");
+        var sendEl = document.getElementById("rvSubmit");
+        function hideRvError() { errEl.classList.remove("show"); }
+        function buildRvUrl() {
+          var n = nameEl.value.trim(), t = textEl.value.trim();
+          if (!n || !rating || !t) return null;
+          var lines = ["חוות דעת חדשה מהאתר ⭐", "• שם: " + n, "• דירוג: " + "★★★★★".slice(0, rating) + " (" + rating + " מתוך 5)", "• חוות דעת: " + t];
+          return "https://wa.me/972509718595?text=" + encodeURIComponent(lines.join("\n"));
+        }
+        function updateRvHref() {
+          var u = buildRvUrl();
+          sendEl.setAttribute("href", u || "#");
+        }
+        form.addEventListener("input", function () { hideRvError(); updateRvHref(); });
+        sendEl.addEventListener("click", function (e) {
+          if (!buildRvUrl()) { e.preventDefault(); errEl.classList.add("show"); }
+        });
+        updateRvHref();
       })();
     </script>
     <script data-goatcounter="https://ballonahit.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
