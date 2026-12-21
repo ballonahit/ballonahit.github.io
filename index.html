@@ -2114,7 +2114,9 @@
       /* ===== Reviews: display + WhatsApp submission =====
          Approved reviews are added to the REVIEWS array below (name, stars 1-5, text). */
       (function () {
-        var REVIEWS = [];
+        var REVIEWS = [
+          { name: "אסתר", stars: 5, text: "נזי הכרתי דרך המלצה ואמרתי שאזמין ביום הולדת של הבת. נתחיל מזה שהשירות היה מעולה — נזי מלאת סבלנות, כל יום אפילו כל כמה שעות הלחטתי לשנות את גודל העוגה ונזי היתה שם להקשיב ולהסביר מה הכי מתאים לפי כמות של מוזמנים. באיסוף בעלי אסף, נזי הגישה לו את העוגה ודאגה לשלוח לי צילום איך העוגה נראה וכמה יפה כל זה — זה רק ההתחלה. העוגה היתה מעולה, הילדים טרפו, הבת שלי היתה מאושרת מהעוגה, האורחים טרפו, אפילו ההורים של הילדים אכלו ולקחו איתם לבית עוד חתיכות. תודה על הכל נזי" }
+        ];
         var grid = document.getElementById("reviewsGrid");
         var emptyNote = document.getElementById("reviewsEmpty");
         if (grid && REVIEWS.length) {
