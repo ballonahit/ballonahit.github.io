@@ -449,7 +449,8 @@
       .float-ig { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
       .float-kosher {
         background: #fffbf2; border: 2px solid #c49e5a; color: #6b4a2f;
-        flex-direction: column; gap: 1px; line-height: 1; cursor: default;
+        flex-direction: column; gap: 1px; line-height: 1; cursor: pointer;
+        appearance: none; font-family: inherit; padding: 0;
       }
       .float-kosher .k1 { font-size: 21px; font-weight: 800; }
       .float-kosher .k2 { font-size: 8.5px; font-weight: 500; color: #a4763a; white-space: nowrap; }
@@ -955,10 +956,10 @@
       <button type="button" class="float-btn to-top" id="toTop" aria-label="חזרה לראש העמוד">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5" /><path d="M5 12l7-7 7 7" /></svg>
       </button>
-      <div class="float-btn float-kosher" role="img" aria-label="כשר, חלבי ופרווה, בהשגחת הרבנות חדרה" title="כשר • חלבי / פרווה • בהשגחת הרבנות חדרה">
+      <button type="button" class="float-btn float-kosher" id="kosherBtn" aria-label="כשר, חלבי ופרווה, בהשגחת הרבנות חדרה — לחיצה להצגת תעודת הכשרות" title="כשר • חלבי / פרווה • בהשגחת הרבנות חדרה — לחצו לתעודה">
         <span class="k1">כשר</span>
         <span class="k2">חלבי / פרווה</span>
-      </div>
+      </button>
       <button type="button" class="float-btn float-a11y" id="a11yBtn" aria-label="נגישות" aria-haspopup="dialog" aria-expanded="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="4" r="1.6" fill="currentColor" stroke="none"/><path d="m18 19 1-7-6-1"/><path d="m5 8 3-3 5.5 3-2.36 3.5"/><path d="M4.24 14.5a5 5 0 0 0 6.88 6"/><path d="M13.76 17.5a5 5 0 0 0-6.88-6"/></svg>
       </button>
@@ -1674,9 +1675,30 @@
         lbVideo.pause();
         lb.classList.remove("open");
         document.body.style.overflow = "";
+        if (lbSingle) {
+          lbSingle = false;
+          document.getElementById("lbPrev").style.display = "";
+          document.getElementById("lbNext").style.display = "";
+        }
         if (lastFocus) lastFocus.focus();
       }
-      function stepLb(d) { cur = (cur + d + visible.length) % visible.length; showLb(); }
+      function stepLb(d) { if (lbSingle) return; cur = (cur + d + visible.length) % visible.length; showLb(); }
+      var lbSingle = false;
+      document.getElementById("kosherBtn").addEventListener("click", function () {
+        lbSingle = true;
+        lbVideo.pause(); lbVideo.style.display = "none";
+        lbImg.style.display = "block";
+        lbImg.src = "assets/kosher-cert.jpg";
+        lbImg.alt = "תעודת כשרות של קונדיטוריית בלונהיט, רבנות חדרה";
+        lbCap.textContent = "תעודת כשרות — רבנות חדרה";
+        lbCount.textContent = "";
+        document.getElementById("lbPrev").style.display = "none";
+        document.getElementById("lbNext").style.display = "none";
+        lastFocus = document.activeElement;
+        lb.classList.add("open");
+        document.body.style.overflow = "hidden";
+        document.getElementById("lbClose").focus();
+      });
       document.getElementById("lbClose").addEventListener("click", closeLb);
       document.getElementById("lbPrev").addEventListener("click", function () { stepLb(-1); });
       document.getElementById("lbNext").addEventListener("click", function () { stepLb(1); });
