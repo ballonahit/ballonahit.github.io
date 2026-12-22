@@ -1597,7 +1597,7 @@
       }
       /* Quote-from-gallery: attach the picked photo to the quote form */
       function pickCake(c) {
-        window.__pickedCake = { cap: c.cap, url: "https://ballonahit.github.io/" + c.src };
+        window.__pickedCake = { cap: c.cap, url: window.location.origin + "/" + c.src };
         var wrap = document.getElementById("ofCakeWrap");
         if (wrap) {
           document.getElementById("ofCakeImg").src = c.src;
