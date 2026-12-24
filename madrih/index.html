@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>המדריך שלי להקמת מרחב הזמנות 🎂 | בלונהיט</title>
+    <meta name="description" content="המדריך של נזי מבלונהיט: איך הקמתי מרחב הזמנות שמסדר לי את כל ההזמנות, היומן ורשימות האפייה." />
+    <meta name="robots" content="noindex" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fbf4ec;
+        --card: #ffffff;
+        --ink: #43303b;
+        --ink-soft: #7a5f6c;
+        --pink: #c9648a;
+        --pink-deep: #a83e6b;
+        --fill: #a83e6b;
+        --fill-hover: #8f3460;
+        --on-fill: #ffffff;
+        --pink-soft: #f9e2ec;
+        --line: #ecd9cf;
+        --shadow: 0 18px 40px rgba(120, 62, 84, 0.14);
+        --stage-glow: radial-gradient(120% 90% at 50% 0%, #ffeef5 0%, #f9d9e6 42%, #f3c3d6 78%, #eeb3cb 100%);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #221218;
+          --card: #301c26;
+          --ink: #f7e9df;
+          --ink-soft: #cdb0bd;
+          --pink: #e08cae;
+          --pink-deep: #eaa6c0;
+          --fill: #eaa6c0;
+          --fill-hover: #f4c3d6;
+          --on-fill: #2a121e;
+          --pink-soft: #3d2230;
+          --line: #462b38;
+          --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+          --stage-glow: radial-gradient(120% 90% at 50% 0%, #4a2438 0%, #3c1d2f 45%, #2e1624 80%, #241019 100%);
+        }
+      }
+      * { box-sizing: border-box; }
+      :focus-visible { outline: 3px solid var(--pink-deep); outline-offset: 3px; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Heebo", system-ui, sans-serif;
+        line-height: 1.6;
+      }
+      .hero {
+        background: var(--stage-glow);
+        padding: 44px 20px 30px;
+        text-align: center;
+      }
+      .brand {
+        font-family: "Fredoka", "Heebo", sans-serif;
+        font-weight: 600;
+        color: var(--pink-deep);
+        letter-spacing: 0.02em;
+        margin: 0 0 6px;
+        font-size: 1.05rem;
+      }
+      h1 {
+        font-family: "Fredoka", "Heebo", sans-serif;
+        font-weight: 600;
+        font-size: clamp(1.7rem, 6vw, 2.6rem);
+        line-height: 1.25;
+        margin: 0 auto 10px;
+        max-width: 640px;
+      }
+      .sub {
+        margin: 0 auto;
+        max-width: 520px;
+        color: var(--ink-soft);
+        font-size: 1.02rem;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 26px 16px 10px;
+      }
+      .page-card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        box-shadow: var(--shadow);
+        padding: 10px;
+        margin: 0 0 22px;
+      }
+      .page-card a { display: block; border-radius: 12px; }
+      .page-card img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+      }
+      .tap-hint {
+        text-align: center;
+        color: var(--ink-soft);
+        font-size: 0.9rem;
+        margin: 8px 0 2px;
+      }
+      .download {
+        text-align: center;
+        padding: 8px 16px 44px;
+      }
+      .download a {
+        display: inline-block;
+        background: var(--fill);
+        color: var(--on-fill);
+        font-family: "Fredoka", "Heebo", sans-serif;
+        font-weight: 600;
+        font-size: 1.2rem;
+        text-decoration: none;
+        padding: 16px 34px;
+        border-radius: 999px;
+        box-shadow: var(--shadow);
+      }
+      .download a:hover, .download a:active { background: var(--fill-hover); }
+      .download p {
+        color: var(--ink-soft);
+        font-size: 0.92rem;
+        margin: 12px 0 0;
+      }
+      footer {
+        text-align: center;
+        color: var(--ink-soft);
+        font-size: 0.88rem;
+        padding: 0 16px 34px;
+      }
+      footer .heart { color: var(--pink); }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <p class="brand">בלונהיט · נזי גואידטי</p>
+      <h1>המדריך שלי להקמת מרחב הזמנות 🎂</h1>
+      <p class="sub">כל ההזמנות, היומן ורשימות האפייה — מסודרים במקום אחד. ככה הקמתי את המרחב שלי, צעד אחרי צעד.</p>
+    </header>
+    <main>
+      <figure class="page-card" style="margin:0 0 22px">
+        <a href="guide-p1.jpg" aria-label="פתיחת עמוד 1 בגודל מלא">
+          <img src="guide-p1.jpg" alt="המדריך להקמת מרחב הזמנות – עמוד 1: איך הקמתי מרחב הזמנות" loading="eager" />
+        </a>
+        <figcaption class="tap-hint">עמוד 1 · לחצו על התמונה לצפייה בגודל מלא</figcaption>
+      </figure>
+      <figure class="page-card" style="margin:0 0 22px">
+        <a href="guide-p2.jpg" aria-label="פתיחת עמוד 2 בגודל מלא">
+          <img src="guide-p2.jpg" alt="המדריך להקמת מרחב הזמנות – עמוד 2: הפורמט היומי שלי" loading="lazy" />
+        </a>
+        <figcaption class="tap-hint">עמוד 2 · לחצו על התמונה לצפייה בגודל מלא</figcaption>
+      </figure>
+    </main>
+    <section class="download">
+      <a href="space-guide-ballonahit.pdf" download>להורדת המדריך (PDF) ⬇️</a>
+      <p>קובץ אחד עם שני העמודים — לשמירה ולהדפסה</p>
+    </section>
+    <footer>
+      <p>נעשה ב<span class="heart">🩷</span> על ידי בלונהיט · עוגות מעוצבות · שכונת הפארק, חדרה</p>
+    </footer>
+  </body>
+</html>
