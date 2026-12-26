@@ -267,6 +267,9 @@
       .gtab:hover { background: var(--pink-soft); }
       .gtab.active { background: var(--fill); color: var(--on-fill); }
       .gtab.active:hover { background: var(--fill-hover); }
+      .gf-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: -14px 0 26px; }
+      .gf-row[hidden] { display: none; }
+      .gtab-sm { font-size: 0.9rem; min-height: 38px; padding: 6px 18px; }
 
       /* ---------- order ---------- */
       .order-card {
@@ -694,6 +697,11 @@
             <button type="button" class="gtab" data-filter="gan" aria-pressed="false">עוגות גן</button>
             <button type="button" class="gtab" data-filter="desserts" aria-pressed="false">קינוחים</button>
             <button type="button" class="gtab" data-filter="workshops" aria-pressed="false">סדנאות</button>
+          </div>
+          <div class="gf-row" id="genderRow" role="group" aria-label="סינון מעוצבות לפי בנים או בנות" hidden>
+            <button type="button" class="gtab gtab-sm gf-btn active" data-gender="all" aria-pressed="true">הכל</button>
+            <button type="button" class="gtab gtab-sm gf-btn" data-gender="boy" aria-pressed="false">בנים</button>
+            <button type="button" class="gtab gtab-sm gf-btn" data-gender="girl" aria-pressed="false">בנות</button>
           </div>
           <div class="grid" id="grid"></div>
         </div>
@@ -1174,6 +1182,8 @@
          To add a photo: drop the file in assets/ and add one line below
          with cat: "birthday", "vintage", "wedding", "mitzvah", "bento", "gan" or "desserts"
          (or cat: "bento" for a photo in two categories).
+         Birthday ("מעוצבות") entries also carry gender: "boy" or "girl",
+         used by the boys/girls filter row shown only in that category.
          Each photo ships as a single web-optimized copy (max 1100px);
          the grid and the lightbox both load that same file. */
       var CAKES = [
@@ -1220,12 +1230,12 @@
     { src: "assets/img-e32d77c451124468.jpg", cat: "vintage", cap: "לב לאמא המלכה שלנו 👑", alt: "עוגת לב לבנה עם ורדונים ורודים והכיתוב מזל טוב לאמא המלכה שלנו" },
     { src: "assets/img-843fc72b28195832.jpg", cat: "vintage", cap: "תמונות פולארויד על לבן 📸", alt: "עוגה לבנה חלקה עם תמונות פולארויד של הזוג וכיתוב Happy Birthday בזהב" },
     { src: "assets/img-187b870eda168756.jpg", cat: "vintage", cap: "Boy or Girl עם טופר 🎈", alt: "עוגה לבנה עם זילוף, סרטי שמנת וטופר Boy or Girl עם בלונים וכוכבים" },
-    { src: "assets/img-858569afc58c5808.jpg", cat: "birthday", cap: "סמאש כחול־לבן לאורי, חוגג שנה 💙", alt: "עוגת סמאש לבנה עם רוזטות תכלת, הכיתוב אורי והמספר 1" },
-    { src: "assets/img-6e5715613a579453.jpg", cat: "birthday", cap: "לב גיוס ליובל — חיל הרפואה 💚", alt: "עוגת לב בצבע מנטה עם זילוף ורוד, דמות חיילת של חיל הרפואה והכיתוב יובל" },
-    { src: "assets/img-0d476030cde962a0.jpg", cat: "birthday", cap: "מיינקראפט לאיתן, חוגג 5 ⛏️", alt: "עוגת ביסקוויטים מיינקראפט עם ביצת ניפוץ שוקולד — איתן חוגג 5" },
-    { src: "assets/img-4b5475f622a95674.jpg", cat: "birthday", cap: "חלאקה לנהוראי ✂️", alt: "עוגת חלאקה לבנה עם כדורים בתכלת וזהב, ספר תורה ומספריים — נהוראי" },
-    { src: "assets/img-5aa9d673cc20227f.jpg", cat: "birthday", cap: "סרט צילום לאורי 🎞️", alt: "עוגה לבנה עם סרט צילום מתמונות אישיות והכיתוב Happy Birthday" },
-        { src: "assets/img-3463546f32136860.jpg", cat: "birthday", cap: "גיבורי־על לאימרי, גיל 4 🦸", alt: "עוגה עם גיבורי־על — באטמן, ספיידרמן, האלק וקפטן אמריקה — והכיתוב אימרי 4" },
+    { src: "assets/img-858569afc58c5808.jpg", cat: "birthday", gender: "boy", cap: "סמאש כחול־לבן לאורי, חוגג שנה 💙", alt: "עוגת סמאש לבנה עם רוזטות תכלת, הכיתוב אורי והמספר 1" },
+    { src: "assets/img-6e5715613a579453.jpg", cat: "birthday", gender: "girl", cap: "לב גיוס ליובל — חיל הרפואה 💚", alt: "עוגת לב בצבע מנטה עם זילוף ורוד, דמות חיילת של חיל הרפואה והכיתוב יובל" },
+    { src: "assets/img-0d476030cde962a0.jpg", cat: "birthday", gender: "boy", cap: "מיינקראפט לאיתן, חוגג 5 ⛏️", alt: "עוגת ביסקוויטים מיינקראפט עם ביצת ניפוץ שוקולד — איתן חוגג 5" },
+    { src: "assets/img-4b5475f622a95674.jpg", cat: "birthday", gender: "boy", cap: "חלאקה לנהוראי ✂️", alt: "עוגת חלאקה לבנה עם כדורים בתכלת וזהב, ספר תורה ומספריים — נהוראי" },
+    { src: "assets/img-5aa9d673cc20227f.jpg", cat: "birthday", gender: "girl", cap: "סרט צילום לאורי 🎞️", alt: "עוגה לבנה עם סרט צילום מתמונות אישיות והכיתוב Happy Birthday" },
+        { src: "assets/img-3463546f32136860.jpg", cat: "birthday", gender: "boy", cap: "גיבורי־על לאימרי, גיל 4 🦸", alt: "עוגה עם גיבורי־על — באטמן, ספיידרמן, האלק וקפטן אמריקה — והכיתוב אימרי 4" },
     { src: "assets/img-7a007f4ff714b648.jpg", cat: "bento", cap: "בנטו וקאפקייקס ורודים 🎀", alt: "מארז בנטו ורוד עם פפיונים ושישה קאפקייקס תואמים" },
     { src: "assets/img-1f2eba248db847a0.jpg", cat: "bento", cap: "בנטו חתול — LVL 34 😹", alt: "עוגת בנטו עם חתול בוכה מודפס והכיתוב LVL 34 MEOW STOP IT" },
         { src: "assets/g-bento-monkey-2.jpg", cat: "bento", cap: "קוף קרקס לאור, גיל 2 🎪", alt: "עוגת בנטו לבנה עם פסי קרקס אדומים, כדורי זהב וקוף עם כובע מסיבה — אור חוגג 2" },
@@ -1259,80 +1269,80 @@
         { src: "assets/img-01c1eac980166848.jpg",   cat: "vintage", cap: "לב ורוד לאופק 🩷", alt: "עוגת לב ורודה עם פרפרים והכיתוב Happy Birthday Ofek" },
         { src: "assets/img-e5d9de38d8263656.jpg", cat: "bento", cap: "סטיץ' פרוותי לגיל 7 💙", alt: "עוגה בצורת פני סטיץ' עם זילוף פרוותי כחול והמספר 7" },
         { src: "assets/img-30fcd6fbab147036.jpg",    cat: "bento", cap: "Boy or Girl? 🩷💙", alt: "עוגה לבנה עם ציור דמות מקל והכיתוב Boy or Girl לחשיפת מין התינוק" },
-        { src: "assets/img-99b536aebf107812.jpg",    cat: "birthday", cap: "עוגה שהיא כולה לבבות 🩷🤍", alt: "עוגה מכוסה לבבות מרשמלו ורודים ולבנים" },
+        { src: "assets/img-99b536aebf107812.jpg",    cat: "birthday", gender: "girl", cap: "עוגה שהיא כולה לבבות 🩷🤍", alt: "עוגה מכוסה לבבות מרשמלו ורודים ולבנים" },
         { src: "assets/img-02666d43ba107960.jpg",   cat: "wedding",  cap: "לבן, נקי, ומושלם ליום הגדול 🤍", alt: "עוגת חתונה לבנה דו־קומתית עם ראשי תיבות בזהב" },
-        { src: "assets/img-1e3bc8549e150768.jpg",    cat: "birthday", cap: "לטייל בעולם — אבל עם עוגה ✈️🩷", alt: "עוגת טיולים עם מטוס, גלובוס ודרכון" },
+        { src: "assets/img-1e3bc8549e150768.jpg",    cat: "birthday", gender: "girl", cap: "לטייל בעולם — אבל עם עוגה ✈️🩷", alt: "עוגת טיולים עם מטוס, גלובוס ודרכון" },
         { src: "assets/img-59e74bd705109292.jpg",  cat: "vintage", cap: "76 שנים של יופי 🌸", alt: "עוגה לבנה עם פרחים לגיל 76" },
-        { src: "assets/img-1540b8bbb7130144.jpg",     cat: "birthday", cap: "Happy Birthday My Love 🖤", alt: "עוגה שחורה עם תמונות אישיות" },
-        { src: "assets/img-6dc87ab442120916.jpg",    cat: "birthday", cap: "ספארי מתוק לגיל שנה 🦁", alt: "עוגת ספארי עם חיות לגיל שנה" },
+        { src: "assets/img-1540b8bbb7130144.jpg",     cat: "birthday", gender: "girl", cap: "Happy Birthday My Love 🖤", alt: "עוגה שחורה עם תמונות אישיות" },
+        { src: "assets/img-6dc87ab442120916.jpg",    cat: "birthday", gender: "girl", cap: "ספארי מתוק לגיל שנה 🦁", alt: "עוגת ספארי עם חיות לגיל שנה" },
         { src: "assets/img-eff9b0d42d100020.jpg",   cat: "vintage", cap: "עוגת תמונה שהיא כולה היא 🩷", alt: "עוגה עם תמונת ילדה ועוגה קטנה מעל" },
         { src: "assets/img-0a26c0f48b82388.jpg",       cat: "vintage", cap: "פרוסה של אהבה לאמא 🩷", alt: "עוגת Mom's Slice עם חתך צבעוני" },
-        { src: "assets/img-3330105862137548.jpg",     cat: "birthday", cap: "חגיגה של ממש 🎉", alt: "עוגה צבעונית עם דמויות" },
+        { src: "assets/img-3330105862137548.jpg",     cat: "birthday", gender: "girl", cap: "חגיגה של ממש 🎉", alt: "עוגה צבעונית עם דמויות" },
         { src: "assets/img-28cbe7d26392416.jpg", cat: "vintage", cap: "לב וינטג' עם פפיונים 🤍", alt: "עוגת לב לבנה בסגנון וינטג' עם סרטים" },
 /* ===== ימי הולדת — חדשות ===== */
-    { src: "assets/img-7488c697c099576.jpg", cat: "birthday", cap: "לגו צבעוני לגיא, גיל 2 🧱", alt: "עוגה דו־קומתית עם קוביות לגו והכיתוב גיא 2" },
-    { src: "assets/img-c8905a5961122948.jpg", cat: "birthday", cap: "ספארי מתוק לאלאן, גיל שנה 🦁", alt: "עוגת ספארי עם פיל, אריה, קוף ודובי והכיתוב אלאן 1" },
-    { src: "assets/img-a0e9b654f2124272.jpg", cat: "birthday", cap: "המבורגר מלכותי עם צ'יפס 🍔", alt: "עוגה בצורת המבורגר עם כתר זהב, צ'יפס ורטבים" },
-    { src: "assets/img-d2f0575657143132.jpg", cat: "birthday", cap: "רובלוקס לגיל 9 🎮", alt: "עוגת רובלוקס תכלת עם דמויות המשחק והמספר 9" },
-    { src: "assets/img-434933d363150220.jpg", cat: "birthday", cap: "ספיידרמן לגיל 3 🕷️", alt: "עוגה עם ספיידרמן והמספר 3" },
-    { src: "assets/img-b57b1f14b0139844.jpg", cat: "birthday", cap: "רובלוקס לתומר, גיל 9 🎮", alt: "עוגת רובלוקס עם דמויות המשחק והכיתוב תומר 9" },
-    { src: "assets/img-30a1258e57103328.jpg", cat: "birthday", cap: "מיני מאוס לגיל 2 🎀", alt: "עוגה לבנה עם מיני מאוס, פפיון ורוד והמספר 2" },
-    { src: "assets/img-e265835bc0135620.jpg", cat: "birthday", cap: "פוקימון לאריאל ומאור ⚡", alt: "עוגת פוקימון צהובה עם פיקאצ'ו והכיתוב אריאל מאור" },
-    { src: "assets/img-1d898fe88d141104.jpg", cat: "birthday", cap: "ספארי ורוד לאלה, גיל 4 🦒", alt: "עוגת ספארי ורודה עם חיות הג'ונגל והכיתוב אלה 4" },
-    { src: "assets/img-7999bfbf5b144856.jpg", cat: "birthday", cap: "מכבי תל אביב לאוהד הצעיר, גיל 5 ⚽", alt: "עוגת כדורגל צהובה של מכבי תל אביב עם תמונת הילד והמספר 5" },
-    { src: "assets/img-09c5f139e7137032.jpg", cat: "birthday", cap: "אוצר של מזל טוב 💰", alt: "עוגה עם מטבעות זהב, שטרות כסף ותיבת אוצר" },
-    { src: "assets/img-e7ed0639d9113484.jpg", cat: "birthday", cap: "סטיץ' ואנג'ל גולשים, גיל 5 🏄‍♀️", alt: "עוגה ורודה עם סטיץ' ואנג'ל וגלשנים" },
-    { src: "assets/img-4b6ba1c329110340.jpg", cat: "birthday", cap: "ספארי מתוק לגיל 2 🦁", alt: "עוגת ספארי עם אריה, ג'ירפה וסוס והמספר 2" },
-    { src: "assets/img-6b34aed1cc147500.jpg", cat: "birthday", cap: "מלך הקזינו 🎰", alt: "עוגה שחורה בעיצוב קזינו עם קלפים, צ'יפים וכסף והכיתוב King of Casino" },
-    { src: "assets/img-988acf1cf5135800.jpg", cat: "birthday", cap: "ספארי לעבד אלרחמן, גיל שנה 🦁", alt: "עוגת ספארי עם אריה ופיל והכיתוב Abd Alrahman 1" },
-    { src: "assets/img-a505a94c4b179220.jpg", cat: "birthday", cap: "גבי ואלזה לאמור, חוגגת 4 🎀", alt: "עוגה ורודה עם גבי מבית הבובות ואלזה והכיתוב אמור חוגגת 4" },
-    { src: "assets/img-83aa65c29e187508.jpg", cat: "birthday", cap: "קשת בענן לנלה וזוהי, גיל שנה 🌈", alt: "עוגה בצבעי קשת עם פרחים ופרפרים והכיתוב Nala Zohi 1" },
-    { src: "assets/img-159f2f67f9177460.jpg", cat: "birthday", cap: "מיני מאוס באפור ואדום 🎀", alt: "עוגה אפורה עם מיני מאוס, פפיון אדום ובלונים" },
-    { src: "assets/img-289a066ed2178624.jpg", cat: "birthday", cap: "רונאלדו לאוהד, גיל 6 ⚽", alt: "עוגת כדורגל עם רונאלדו, גביע והכיתוב Gool 6" },
-    { src: "assets/img-ede51e5639155452.jpg", cat: "birthday", cap: "דובי מתוק לגיל שנה 🧸", alt: "עוגה לבנה־תכלת עם דובי והמספר 1" },
-    { src: "assets/img-22dc22e17d219924.jpg", cat: "birthday", cap: "ציידות השדים לאליאן, גיל 7 🎤", alt: "עוגה סגולה עם ציידות השדים של הקיי־פופ והכיתוב Eliane 7" },
-    { src: "assets/img-c6cd3be278200556.jpg", cat: "birthday", cap: "פאו פטרול לדין, גיל 5 🐾", alt: "עוגה אפורה עם גורי מפרץ ההרפתקאות והכיתוב דין 5" },
-    { src: "assets/img-2692424a3c192172.jpg", cat: "birthday", cap: "צעצוע של סיפור למיטל, גיל 4 🤠", alt: "עוגה ורודה עם וודי, באז וחבריהם והכיתוב מיטל 4" },
-    { src: "assets/img-2352b2f1d5207468.jpg", cat: "birthday", cap: "בראול סטארס לאיתמר, גיל 10 ⭐", alt: "עוגת בראול סטארס עם פסים כחולים והכיתוב איתמר 10" },
-    { src: "assets/img-83f6ac363a161332.jpg", cat: "birthday", cap: "הארי פוטר להודיה 🪄", alt: "עוגת הארי פוטר עם הדוויג, דובי וצעיף גריפינדור והכיתוב Hodaya" },
-    { src: "assets/img-d9c37da479170352.jpg", cat: "birthday", cap: "מסי לאוהד הקטן, גיל 6 ⚽", alt: "עוגת כדורגל תכלת עם מסי, גביע ותמונת הילד והמספר 6" },
-    { src: "assets/img-e50d04c8d9194160.jpg", cat: "birthday", cap: "מיקי מאוס לגיל 4 🐭", alt: "עוגה לבנה עם מיקי מאוס והמספר 4" },
-    { src: "assets/img-2124166200207784.jpg", cat: "birthday", cap: "פאו פטרול דו־קומתי, גיל 4 🐾", alt: "עוגה דו־קומתית עם גורי מפרץ ההרפתקאות והמספר 4" },
-    { src: "assets/img-7dd7f18c78156736.jpg", cat: "birthday", cap: "הלו קיטי מתוקה 🎀", alt: "עוגה ורודה עם הלו קיטי ופפיון אדום" },
-    { src: "assets/img-b88cb35ccf178788.jpg", cat: "birthday", cap: "מיינקראפט למייקל, גיל 5 ⛏️", alt: "עוגת מיינקראפט עם סטיב, קריפר והכיתוב מייקל 5" },
-    { src: "assets/img-e7c7fad332176720.jpg", cat: "birthday", cap: "חלאקה חגיגית, גיל 3 ✂️", alt: "עוגת חלאקה לבנה־כסופה עם מספריים והמספר 3" },
-    { src: "assets/img-654dc1368a200644.jpg", cat: "birthday", cap: "אליס בארץ הפלאות למיאל, גיל שנה 🐰", alt: "עוגת אליס בארץ הפלאות עם שעון, קלפים ואוזני ארנב והכיתוב מיאל 1" },
-    { src: "assets/img-604d1869a4164944.jpg", cat: "birthday", cap: "מלך האריות לניתאי 🦁", alt: "עוגה עם סימבה ממלך האריות והכיתוב ניתאי" },
-    { src: "assets/img-65acc87573151344.jpg", cat: "birthday", cap: "ספורה לעלמה, גיל 8 💄", alt: "עוגה בעיצוב ספורה עם מוצרי איפור והכיתוב עלמה 8" },
-    { src: "assets/img-f44f3fc4b5155840.jpg", cat: "birthday", cap: "המפקד — מזל טוב 🎖️", alt: "עוגה בעיצוב המפקד עם כומתה, דגל ישראל וירקות והכיתוב המפקד מזל טוב" },
-    { src: "assets/img-97f3db5ecd135300.jpg", cat: "birthday", cap: "הביטלס ליוסי, 80 🎸", alt: "עוגה דו־קומתית בעיצוב הביטלס עם אקורדיון והכיתוב Yosi 80" },
-    { src: "assets/img-b987cc20f4164520.jpg", cat: "birthday", cap: "ויסקי ומזל טוב, 40 🥃", alt: "עוגה עם דריפ שוקולד, בקבוקי ויסקי וכסף והמספר 40" },
-    { src: "assets/img-9cd8e3da4a165932.jpg", cat: "birthday", cap: "LOL לליה, גיל 6 🎀", alt: "עוגה דו־קומתית עם בובות LOL והכיתוב ליה 6" },
-    { src: "assets/img-1068358b61147084.jpg", cat: "birthday", cap: "חוף ים מתוק לגיל 9 🏖️", alt: "עוגה בעיצוב חוף ים עם דקל, שמשייה וכוכבי ים והמספר 9" },
-    { src: "assets/img-c059a3a412137056.jpg", cat: "birthday", cap: "סקווידוויד — You Did It! 🎉", alt: "עוגה עם סקווידוויד מבובספוג וכיתוב You Did It" },
-    { src: "assets/img-16877bc584168260.jpg", cat: "birthday", cap: "אריחים כחולים לאלין 💙", alt: "עוגה בעיצוב אריחים פורטוגזיים כחולים עם מסגרת צהובה והכיתוב Alin" },
-    { src: "assets/img-065156ee09181568.jpg", cat: "birthday", cap: "מכוניות לגיל 5 🏎️", alt: "עוגה עם מכוניות — מקווין וחברים — והמספר 5" },
-    { src: "assets/img-aea4abc127154512.jpg", cat: "birthday", cap: "פאו פטרול לגיל 3 🐾", alt: "עוגה עם גורי מפרץ ההרפתקאות והמספר 3" },
-    { src: "assets/img-f7737e767d193932.jpg", cat: "birthday", cap: "ברבי חוגגת 18 🍾", alt: "עוגה ורודה עם ברבי ובקבוקי שמפניה מיניאטוריים לגיל 18" },
-    { src: "assets/img-9b79d9eaf2175248.jpg", cat: "birthday", cap: "המירוץ למיליון לאנה, חוגגת 8 🏁", alt: "עוגה בעיצוב המירוץ למיליון עם מטוס ודגלים והכיתוב אנה חוגגת 8" },
-    { src: "assets/img-b6b0ab7e9e150652.jpg", cat: "birthday", cap: "כדורסל לאורן, גיל 11 🏀", alt: "עוגה כתומה בעיצוב כדורסל והכיתוב Oran 11" },
-    { src: "assets/img-ea5fc81bcb151608.jpg", cat: "birthday", cap: "פול מון לאריאל 🌕", alt: "עוגה שחורה עם סרטי ניאון צבעוניים והכיתוב Ariel Full Moon" },
-    { src: "assets/img-eac7e4ee92176064.jpg", cat: "birthday", cap: "כספת הכסף של משה 💰", alt: "עוגה בצורת כספת שחורה מלאה שטרות כסף" },
-    { src: "assets/img-5aaa1512c5126156.jpg", cat: "birthday", cap: "קרמיט המתוק 🐸", alt: "עוגה ירוקה עם פני קרמיט הצפרדע" },
-    { src: "assets/img-7a7e3ebbf3161424.jpg", cat: "birthday", cap: "חצי נסיכות, חצי פאו פטרול 👸🐾", alt: "עוגה חצויה — צד נסיכות דיסני וצד מפרץ ההרפתקאות" },
-    { src: "assets/img-46fc2fb38f156456.jpg", cat: "birthday", cap: "ספארי לריי, גיל 2 🦁", alt: "עוגת ספארי עם אריה ופיל והכיתוב Ray 2" },
-    { src: "assets/img-3c4b7a1644185756.jpg", cat: "birthday", cap: "חוף ים לגיל 18 🏖️", alt: "עוגה בעיצוב חול ים וצדפות עם המספר 18" },
-    { src: "assets/img-3ef693ef27171352.jpg", cat: "birthday", cap: "קבלן מספר 1 🚜", alt: "עוגה אפורה עם טרקטורים וכתר והכיתוב קבלן מס 1" },
-    { src: "assets/img-d59cc88d57142268.jpg", cat: "birthday", cap: "מטוסים לאיתן, גיל 4 ✈️", alt: "עוגה תכלת עם מטוסים ועננים והכיתוב איתן 4" },
-    { src: "assets/img-87d826a834164696.jpg", cat: "birthday", cap: "סרט של חיים לחנן, 60 🎬", alt: "עוגה לבנה עם סרט צילום של תמונות והכיתוב Hanan 60" },
-    { src: "assets/img-0e3092f74e150668.jpg", cat: "birthday", cap: "בראול סטארס לגיל 7 ⭐", alt: "עוגה צהובה עם דמויות בראול סטארס והמספר 7" },
-    { src: "assets/img-97e6f206db142768.jpg", cat: "birthday", cap: "דובי מתוק ל־Baby Ephraim 🧸", alt: "עוגה בצבעי בז' עם דובי, עננים וכוכבי זהב והכיתוב Baby Ephraim" },
-    { src: "assets/img-498f73ee2c177688.jpg", cat: "birthday", cap: "סוניק וספיידרמן — חגיגה כפולה 💙❤️", alt: "עוגה אפורה עם סוניק וספיידרמן לשני אחים, גיל 4 ו־5" },
-    { src: "assets/img-2179e7426d166860.jpg", cat: "birthday", cap: "מוזיקה לנועה 🎧", alt: "עוגה סגולה עם אוזניות ותווי מוזיקה והכיתוב Noa" },
-    { src: "assets/img-1b8c78dfdb156472.jpg", cat: "birthday", cap: "גלידה לנאיה, גיל 2 🍦", alt: "עוגה לבנה עם גביע גלידה הפוך, ספרינקלס והכיתוב Naya 2" },
-    { src: "assets/img-f313b1dff9145912.jpg", cat: "birthday", cap: "פפיון ענק על אדום 🎀", alt: "עוגה אדומה עם פפיון לבן ענק מבצק סוכר" },
-    { src: "assets/img-8bc8d15954219424.jpg", cat: "birthday", cap: "צדפות וחוף ים 🐚", alt: "עוגה בצבעי טורקיז ולבן עם צדפות וכוכבי ים" },
-    { src: "assets/img-8b47e4aaf1147508.jpg", cat: "birthday", cap: "קשת בענן לאריה, גיל שנה 🌈", alt: "עוגה עם פסי פסטל וקשת בענן והכיתוב Aria 1" },
+    { src: "assets/img-7488c697c099576.jpg", cat: "birthday", gender: "boy", cap: "לגו צבעוני לגיא, גיל 2 🧱", alt: "עוגה דו־קומתית עם קוביות לגו והכיתוב גיא 2" },
+    { src: "assets/img-c8905a5961122948.jpg", cat: "birthday", gender: "boy", cap: "ספארי מתוק לאלאן, גיל שנה 🦁", alt: "עוגת ספארי עם פיל, אריה, קוף ודובי והכיתוב אלאן 1" },
+    { src: "assets/img-a0e9b654f2124272.jpg", cat: "birthday", gender: "girl", cap: "המבורגר מלכותי עם צ'יפס 🍔", alt: "עוגה בצורת המבורגר עם כתר זהב, צ'יפס ורטבים" },
+    { src: "assets/img-d2f0575657143132.jpg", cat: "birthday", gender: "boy", cap: "רובלוקס לגיל 9 🎮", alt: "עוגת רובלוקס תכלת עם דמויות המשחק והמספר 9" },
+    { src: "assets/img-434933d363150220.jpg", cat: "birthday", gender: "boy", cap: "ספיידרמן לגיל 3 🕷️", alt: "עוגה עם ספיידרמן והמספר 3" },
+    { src: "assets/img-b57b1f14b0139844.jpg", cat: "birthday", gender: "boy", cap: "רובלוקס לתומר, גיל 9 🎮", alt: "עוגת רובלוקס עם דמויות המשחק והכיתוב תומר 9" },
+    { src: "assets/img-30a1258e57103328.jpg", cat: "birthday", gender: "girl", cap: "מיני מאוס לגיל 2 🎀", alt: "עוגה לבנה עם מיני מאוס, פפיון ורוד והמספר 2" },
+    { src: "assets/img-e265835bc0135620.jpg", cat: "birthday", gender: "boy", cap: "פוקימון לאריאל ומאור ⚡", alt: "עוגת פוקימון צהובה עם פיקאצ'ו והכיתוב אריאל מאור" },
+    { src: "assets/img-1d898fe88d141104.jpg", cat: "birthday", gender: "girl", cap: "ספארי ורוד לאלה, גיל 4 🦒", alt: "עוגת ספארי ורודה עם חיות הג'ונגל והכיתוב אלה 4" },
+    { src: "assets/img-7999bfbf5b144856.jpg", cat: "birthday", gender: "boy", cap: "מכבי תל אביב לאוהד הצעיר, גיל 5 ⚽", alt: "עוגת כדורגל צהובה של מכבי תל אביב עם תמונת הילד והמספר 5" },
+    { src: "assets/img-09c5f139e7137032.jpg", cat: "birthday", gender: "girl", cap: "אוצר של מזל טוב 💰", alt: "עוגה עם מטבעות זהב, שטרות כסף ותיבת אוצר" },
+    { src: "assets/img-e7ed0639d9113484.jpg", cat: "birthday", gender: "girl", cap: "סטיץ' ואנג'ל גולשים, גיל 5 🏄‍♀️", alt: "עוגה ורודה עם סטיץ' ואנג'ל וגלשנים" },
+    { src: "assets/img-4b6ba1c329110340.jpg", cat: "birthday", gender: "girl", cap: "ספארי מתוק לגיל 2 🦁", alt: "עוגת ספארי עם אריה, ג'ירפה וסוס והמספר 2" },
+    { src: "assets/img-6b34aed1cc147500.jpg", cat: "birthday", gender: "boy", cap: "מלך הקזינו 🎰", alt: "עוגה שחורה בעיצוב קזינו עם קלפים, צ'יפים וכסף והכיתוב King of Casino" },
+    { src: "assets/img-988acf1cf5135800.jpg", cat: "birthday", gender: "boy", cap: "ספארי לעבד אלרחמן, גיל שנה 🦁", alt: "עוגת ספארי עם אריה ופיל והכיתוב Abd Alrahman 1" },
+    { src: "assets/img-a505a94c4b179220.jpg", cat: "birthday", gender: "girl", cap: "גבי ואלזה לאמור, חוגגת 4 🎀", alt: "עוגה ורודה עם גבי מבית הבובות ואלזה והכיתוב אמור חוגגת 4" },
+    { src: "assets/img-83aa65c29e187508.jpg", cat: "birthday", gender: "girl", cap: "קשת בענן לנלה וזוהי, גיל שנה 🌈", alt: "עוגה בצבעי קשת עם פרחים ופרפרים והכיתוב Nala Zohi 1" },
+    { src: "assets/img-159f2f67f9177460.jpg", cat: "birthday", gender: "girl", cap: "מיני מאוס באפור ואדום 🎀", alt: "עוגה אפורה עם מיני מאוס, פפיון אדום ובלונים" },
+    { src: "assets/img-289a066ed2178624.jpg", cat: "birthday", gender: "boy", cap: "רונאלדו לאוהד, גיל 6 ⚽", alt: "עוגת כדורגל עם רונאלדו, גביע והכיתוב Gool 6" },
+    { src: "assets/img-ede51e5639155452.jpg", cat: "birthday", gender: "boy", cap: "דובי מתוק לגיל שנה 🧸", alt: "עוגה לבנה־תכלת עם דובי והמספר 1" },
+    { src: "assets/img-22dc22e17d219924.jpg", cat: "birthday", gender: "girl", cap: "ציידות השדים לאליאן, גיל 7 🎤", alt: "עוגה סגולה עם ציידות השדים של הקיי־פופ והכיתוב Eliane 7" },
+    { src: "assets/img-c6cd3be278200556.jpg", cat: "birthday", gender: "boy", cap: "פאו פטרול לדין, גיל 5 🐾", alt: "עוגה אפורה עם גורי מפרץ ההרפתקאות והכיתוב דין 5" },
+    { src: "assets/img-2692424a3c192172.jpg", cat: "birthday", gender: "girl", cap: "צעצוע של סיפור למיטל, גיל 4 🤠", alt: "עוגה ורודה עם וודי, באז וחבריהם והכיתוב מיטל 4" },
+    { src: "assets/img-2352b2f1d5207468.jpg", cat: "birthday", gender: "boy", cap: "בראול סטארס לאיתמר, גיל 10 ⭐", alt: "עוגת בראול סטארס עם פסים כחולים והכיתוב איתמר 10" },
+    { src: "assets/img-83f6ac363a161332.jpg", cat: "birthday", gender: "girl", cap: "הארי פוטר להודיה 🪄", alt: "עוגת הארי פוטר עם הדוויג, דובי וצעיף גריפינדור והכיתוב Hodaya" },
+    { src: "assets/img-d9c37da479170352.jpg", cat: "birthday", gender: "boy", cap: "מסי לאוהד הקטן, גיל 6 ⚽", alt: "עוגת כדורגל תכלת עם מסי, גביע ותמונת הילד והמספר 6" },
+    { src: "assets/img-e50d04c8d9194160.jpg", cat: "birthday", gender: "boy", cap: "מיקי מאוס לגיל 4 🐭", alt: "עוגה לבנה עם מיקי מאוס והמספר 4" },
+    { src: "assets/img-2124166200207784.jpg", cat: "birthday", gender: "girl", cap: "פאו פטרול דו־קומתי, גיל 4 🐾", alt: "עוגה דו־קומתית עם גורי מפרץ ההרפתקאות והמספר 4" },
+    { src: "assets/img-7dd7f18c78156736.jpg", cat: "birthday", gender: "girl", cap: "הלו קיטי מתוקה 🎀", alt: "עוגה ורודה עם הלו קיטי ופפיון אדום" },
+    { src: "assets/img-b88cb35ccf178788.jpg", cat: "birthday", gender: "boy", cap: "מיינקראפט למייקל, גיל 5 ⛏️", alt: "עוגת מיינקראפט עם סטיב, קריפר והכיתוב מייקל 5" },
+    { src: "assets/img-e7c7fad332176720.jpg", cat: "birthday", gender: "boy", cap: "חלאקה חגיגית, גיל 3 ✂️", alt: "עוגת חלאקה לבנה־כסופה עם מספריים והמספר 3" },
+    { src: "assets/img-654dc1368a200644.jpg", cat: "birthday", gender: "girl", cap: "אליס בארץ הפלאות למיאל, גיל שנה 🐰", alt: "עוגת אליס בארץ הפלאות עם שעון, קלפים ואוזני ארנב והכיתוב מיאל 1" },
+    { src: "assets/img-604d1869a4164944.jpg", cat: "birthday", gender: "boy", cap: "מלך האריות לניתאי 🦁", alt: "עוגה עם סימבה ממלך האריות והכיתוב ניתאי" },
+    { src: "assets/img-65acc87573151344.jpg", cat: "birthday", gender: "girl", cap: "ספורה לעלמה, גיל 8 💄", alt: "עוגה בעיצוב ספורה עם מוצרי איפור והכיתוב עלמה 8" },
+    { src: "assets/img-f44f3fc4b5155840.jpg", cat: "birthday", gender: "boy", cap: "המפקד — מזל טוב 🎖️", alt: "עוגה בעיצוב המפקד עם כומתה, דגל ישראל וירקות והכיתוב המפקד מזל טוב" },
+    { src: "assets/img-97f3db5ecd135300.jpg", cat: "birthday", gender: "boy", cap: "הביטלס ליוסי, 80 🎸", alt: "עוגה דו־קומתית בעיצוב הביטלס עם אקורדיון והכיתוב Yosi 80" },
+    { src: "assets/img-b987cc20f4164520.jpg", cat: "birthday", gender: "boy", cap: "ויסקי ומזל טוב, 40 🥃", alt: "עוגה עם דריפ שוקולד, בקבוקי ויסקי וכסף והמספר 40" },
+    { src: "assets/img-9cd8e3da4a165932.jpg", cat: "birthday", gender: "girl", cap: "LOL לליה, גיל 6 🎀", alt: "עוגה דו־קומתית עם בובות LOL והכיתוב ליה 6" },
+    { src: "assets/img-1068358b61147084.jpg", cat: "birthday", gender: "girl", cap: "חוף ים מתוק לגיל 9 🏖️", alt: "עוגה בעיצוב חוף ים עם דקל, שמשייה וכוכבי ים והמספר 9" },
+    { src: "assets/img-c059a3a412137056.jpg", cat: "birthday", gender: "girl", cap: "סקווידוויד — You Did It! 🎉", alt: "עוגה עם סקווידוויד מבובספוג וכיתוב You Did It" },
+    { src: "assets/img-16877bc584168260.jpg", cat: "birthday", gender: "girl", cap: "אריחים כחולים לאלין 💙", alt: "עוגה בעיצוב אריחים פורטוגזיים כחולים עם מסגרת צהובה והכיתוב Alin" },
+    { src: "assets/img-065156ee09181568.jpg", cat: "birthday", gender: "boy", cap: "מכוניות לגיל 5 🏎️", alt: "עוגה עם מכוניות — מקווין וחברים — והמספר 5" },
+    { src: "assets/img-aea4abc127154512.jpg", cat: "birthday", gender: "girl", cap: "פאו פטרול לגיל 3 🐾", alt: "עוגה עם גורי מפרץ ההרפתקאות והמספר 3" },
+    { src: "assets/img-f7737e767d193932.jpg", cat: "birthday", gender: "girl", cap: "ברבי חוגגת 18 🍾", alt: "עוגה ורודה עם ברבי ובקבוקי שמפניה מיניאטוריים לגיל 18" },
+    { src: "assets/img-9b79d9eaf2175248.jpg", cat: "birthday", gender: "girl", cap: "המירוץ למיליון לאנה, חוגגת 8 🏁", alt: "עוגה בעיצוב המירוץ למיליון עם מטוס ודגלים והכיתוב אנה חוגגת 8" },
+    { src: "assets/img-b6b0ab7e9e150652.jpg", cat: "birthday", gender: "boy", cap: "כדורסל לאורן, גיל 11 🏀", alt: "עוגה כתומה בעיצוב כדורסל והכיתוב Oran 11" },
+    { src: "assets/img-ea5fc81bcb151608.jpg", cat: "birthday", gender: "girl", cap: "פול מון לאריאל 🌕", alt: "עוגה שחורה עם סרטי ניאון צבעוניים והכיתוב Ariel Full Moon" },
+    { src: "assets/img-eac7e4ee92176064.jpg", cat: "birthday", gender: "boy", cap: "כספת הכסף של משה 💰", alt: "עוגה בצורת כספת שחורה מלאה שטרות כסף" },
+    { src: "assets/img-5aaa1512c5126156.jpg", cat: "birthday", gender: "girl", cap: "קרמיט המתוק 🐸", alt: "עוגה ירוקה עם פני קרמיט הצפרדע" },
+    { src: "assets/img-7a7e3ebbf3161424.jpg", cat: "birthday", gender: "girl", cap: "חצי נסיכות, חצי פאו פטרול 👸🐾", alt: "עוגה חצויה — צד נסיכות דיסני וצד מפרץ ההרפתקאות" },
+    { src: "assets/img-46fc2fb38f156456.jpg", cat: "birthday", gender: "boy", cap: "ספארי לריי, גיל 2 🦁", alt: "עוגת ספארי עם אריה ופיל והכיתוב Ray 2" },
+    { src: "assets/img-3c4b7a1644185756.jpg", cat: "birthday", gender: "girl", cap: "חוף ים לגיל 18 🏖️", alt: "עוגה בעיצוב חול ים וצדפות עם המספר 18" },
+    { src: "assets/img-3ef693ef27171352.jpg", cat: "birthday", gender: "boy", cap: "קבלן מספר 1 🚜", alt: "עוגה אפורה עם טרקטורים וכתר והכיתוב קבלן מס 1" },
+    { src: "assets/img-d59cc88d57142268.jpg", cat: "birthday", gender: "boy", cap: "מטוסים לאיתן, גיל 4 ✈️", alt: "עוגה תכלת עם מטוסים ועננים והכיתוב איתן 4" },
+    { src: "assets/img-87d826a834164696.jpg", cat: "birthday", gender: "boy", cap: "סרט של חיים לחנן, 60 🎬", alt: "עוגה לבנה עם סרט צילום של תמונות והכיתוב Hanan 60" },
+    { src: "assets/img-0e3092f74e150668.jpg", cat: "birthday", gender: "boy", cap: "בראול סטארס לגיל 7 ⭐", alt: "עוגה צהובה עם דמויות בראול סטארס והמספר 7" },
+    { src: "assets/img-97e6f206db142768.jpg", cat: "birthday", gender: "boy", cap: "דובי מתוק ל־Baby Ephraim 🧸", alt: "עוגה בצבעי בז' עם דובי, עננים וכוכבי זהב והכיתוב Baby Ephraim" },
+    { src: "assets/img-498f73ee2c177688.jpg", cat: "birthday", gender: "boy", cap: "סוניק וספיידרמן — חגיגה כפולה 💙❤️", alt: "עוגה אפורה עם סוניק וספיידרמן לשני אחים, גיל 4 ו־5" },
+    { src: "assets/img-2179e7426d166860.jpg", cat: "birthday", gender: "girl", cap: "מוזיקה לנועה 🎧", alt: "עוגה סגולה עם אוזניות ותווי מוזיקה והכיתוב Noa" },
+    { src: "assets/img-1b8c78dfdb156472.jpg", cat: "birthday", gender: "girl", cap: "גלידה לנאיה, גיל 2 🍦", alt: "עוגה לבנה עם גביע גלידה הפוך, ספרינקלס והכיתוב Naya 2" },
+    { src: "assets/img-f313b1dff9145912.jpg", cat: "birthday", gender: "girl", cap: "פפיון ענק על אדום 🎀", alt: "עוגה אדומה עם פפיון לבן ענק מבצק סוכר" },
+    { src: "assets/img-8bc8d15954219424.jpg", cat: "birthday", gender: "girl", cap: "צדפות וחוף ים 🐚", alt: "עוגה בצבעי טורקיז ולבן עם צדפות וכוכבי ים" },
+    { src: "assets/img-8b47e4aaf1147508.jpg", cat: "birthday", gender: "girl", cap: "קשת בענן לאריה, גיל שנה 🌈", alt: "עוגה עם פסי פסטל וקשת בענן והכיתוב Aria 1" },
         { src: "assets/img-bc41f27cc1104732.jpg",     cat: "bento", cap: "בנטו טיולים לניקול, 25 ✈️", alt: "עוגת בנטו בעיצוב טיולים עם הכיתוב Nikol 25 ופפיוני זהב" },
         { src: "assets/img-8c64a2813194672.jpg",        cat: "bento", cap: "בנטו 18 עם פפיוני זהב ✨", alt: "עוגת בנטו לבנה עם הכיתוב Happy Birthday 18 ופפיוני זהב" },
         { src: "assets/img-05a81b3dcc102408.jpg",      cat: "bento", cap: "בנטו עם פפיונים כחולים 💙", alt: "עוגת בנטו לבנה עם הכיתוב Happy Birthday ופפיונים כחולים" },
@@ -1570,6 +1580,8 @@
       ];
       var grid = document.getElementById("grid");
       var visible = []; /* indices into CAKES currently shown (after filtering) */
+      var currentFilter = "all"; /* active category */
+      var genderFilter = "all"; /* boys/girls filter — applies to birthday only */
       function renderGallery(filter) {
         grid.innerHTML = "";
         visible = [];
@@ -1578,6 +1590,7 @@
             var cats = c.cats || [c.cat];
             if (cats.indexOf(filter) === -1) return;
           }
+          if (filter === "birthday" && genderFilter !== "all" && c.gender !== genderFilter) return;
           var pos = visible.length;
           visible.push(i);
           var fig = document.createElement("figure");
@@ -1630,17 +1643,38 @@
       });
 
       /* Gallery starts collapsed: no photos until a category tab is picked. */
-      var gtabs = document.querySelectorAll(".gtab");
+      var gtabs = document.querySelectorAll(".gtab[data-filter]");
+      var genderRow = document.getElementById("genderRow");
+      var gfBtns = document.querySelectorAll(".gf-btn");
+      function syncGenderBtns() {
+        gfBtns.forEach(function (b) {
+          var on = b.getAttribute("data-gender") === genderFilter;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+      }
       function setFilter(filter) {
+        currentFilter = filter;
         gtabs.forEach(function (o) {
           var on = o.getAttribute("data-filter") === filter;
           o.classList.toggle("active", on);
           o.setAttribute("aria-pressed", on ? "true" : "false");
         });
+        /* Boys/girls row: only in מעוצבות, reset to "הכל" on every entry */
+        genderFilter = "all";
+        syncGenderBtns();
+        if (genderRow) genderRow.hidden = filter !== "birthday";
         renderGallery(filter);
       }
       gtabs.forEach(function (t) {
         t.addEventListener("click", function () { setFilter(t.getAttribute("data-filter")); });
+      });
+      gfBtns.forEach(function (b) {
+        b.addEventListener("click", function () {
+          genderFilter = b.getAttribute("data-gender");
+          syncGenderBtns();
+          renderGallery(currentFilter);
+        });
       });
 
       /* Product cards: tap → smooth-scroll to the gallery with that category active */
