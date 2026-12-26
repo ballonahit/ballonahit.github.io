@@ -698,7 +698,7 @@
             <button type="button" class="gtab" data-filter="desserts" aria-pressed="false">קינוחים</button>
             <button type="button" class="gtab" data-filter="workshops" aria-pressed="false">סדנאות</button>
           </div>
-          <div class="gf-row" id="genderRow" role="group" aria-label="סינון מעוצבות לפי בנים או בנות" hidden>
+          <div class="gf-row" id="genderRow" role="group" aria-label="סינון לפי בנים או בנות" hidden>
             <button type="button" class="gtab gtab-sm gf-btn active" data-gender="all" aria-pressed="true">הכל</button>
             <button type="button" class="gtab gtab-sm gf-btn" data-gender="boy" aria-pressed="false">בנים</button>
             <button type="button" class="gtab gtab-sm gf-btn" data-gender="girl" aria-pressed="false">בנות</button>
@@ -1182,8 +1182,9 @@
          To add a photo: drop the file in assets/ and add one line below
          with cat: "birthday", "vintage", "wedding", "mitzvah", "bento", "gan" or "desserts"
          (or cat: "bento" for a photo in two categories).
-         Birthday ("מעוצבות") entries also carry gender: "boy" or "girl",
-         used by the boys/girls filter row shown only in that category.
+         Birthday ("מעוצבות") and gan ("עוגות גן") entries also carry
+         gender: "boy" or "girl", used by the boys/girls filter row
+         shown in those two categories.
          Each photo ships as a single web-optimized copy (max 1100px);
          the grid and the lightbox both load that same file. */
       var CAKES = [
@@ -1364,63 +1365,63 @@
         { src: "assets/img-e6b0ede26d158796.jpg", cat: "bento", cap: "בנטו שחור עם כיתוב זהב 🖤", alt: "עוגת בנטו שחורה בקופסה עם כיתוב זהב בעברית" },
         { src: "assets/img-fa3ee77cc4157596.jpg", cat: "bento", cap: "Diva Since 2007 ✨", alt: "עוגה ורודה עם הכיתוב Diva Since 2007" },
         /* ===== עוגות גן ===== */
-        { src: "assets/img-b1596f0948235a3e.jpg", cat: "gan", cap: "רובלוקס בנות לקים, חוגגת 7 🎮", alt: "עוגת גן ורודה עם דמויות רובלוקס בנות והכיתוב קים חוגגת 7" },
-        { src: "assets/img-75327545cbc09bdd.jpg", cat: "gan", cap: "פיראטים להראל, חוגג 8 🏴‍☠️", alt: "עוגת גן פיראטים עם מפת אוצר והכיתוב הראל חוגג 8" },
-        { src: "assets/img-413f5123e0766850.jpg", cat: "gan", cap: "מיני מאוס לאמילי, חוגגת 2 🎀", alt: "עוגת גן ורודה עם מיני מאוס והכיתוב אמילי חוגגת 2" },
-        { src: "assets/g-gan-sonic-2.jpg", cat: "gan", cap: "סוניק וכדורגל לאיתן, גיל 5 ⚽", alt: "עוגת גן עם סוניק, יאמל ורונאלדו וזילוף טורקיז — איתן חוגג 5" },
-        { src: "assets/g-gan-rodeo-2.jpg", cat: "gan", cap: "Our First Rodeo — אלורי ונועם חוגגים שנה 🤠", alt: "עוגת גן רודאו עם סוסי נדנדה, פרסה וקקטוסים — Elori & Noam חוגגים שנה" },
-        { src: "assets/g-gan-pokemon.jpg", cat: "gan", cap: "פוקימון לאריאל, גיל 2 ⚡", alt: "עוגת גן פוקימון עם פיקאצ'ו — אריאל חוגג 2" },
-        { src: "assets/img-201a41b09a346236.jpg", cat: "gan", cap: "מיני מאוס לליאה, גיל 3 🎀", alt: "עוגת גן ורודה של מיני מאוס עם הכיתוב ליאה חוגגת 3" },
-        { src: "assets/img-fa10b2b6a4217984.jpg", cat: "gan", cap: "פוקימון לכל הכיתה ⚡", alt: "עוגת גן עם פוקימון ופיקאצ'ו" },
-        { src: "assets/img-d2f41f94f2209148.jpg", cat: "gan", cap: "עוד פוקימון, כי אי אפשר רק אחד ⚡", alt: "עוגת גן עם דמויות פוקימון וכדורי פוקיבול" },
-        { src: "assets/img-a28ed39f47228084.jpg", cat: "gan", cap: "קיי־פופ ורוד 🎤", alt: "עוגת גן ורודה עם כוכבות קיי־פופ" },
-        { src: "assets/img-172df40f43205056.jpg", cat: "gan", cap: "מכבי חיפה לאוהד הצעיר 💚", alt: "עוגת גן ירוקה בעיצוב מכבי חיפה וכדורגל" },
-        { src: "assets/img-b84712b929238424.jpg", cat: "gan", cap: "ספארי מתוק עם האריה 🦁", alt: "עוגת גן בעיצוב ספארי עם אריה וחיות הג'ונגל" },
-        { src: "assets/img-9981618912229204.jpg", cat: "gan", cap: "חלאקה חגיגית ✂️", alt: "עוגת גן ירוקה לחלאקה עם תמונת הילד" },
-        { src: "assets/img-201ae57532183372.jpg", cat: "gan", cap: "חלאקה לרפאל, גיל 3 ✂️", alt: "עוגת גן תכלת לחלאקה עם הכיתוב רפאל 3, כיפה ומספריים" },
-        { src: "assets/img-ab8b3bb8d4244224.jpg", cat: "gan", cap: "פורטנייט עם קורומי 🎮", alt: "עוגת גן בעיצוב פורטנייט וקורומי" },
-        { src: "assets/img-a4769fe6f4239844.jpg", cat: "gan", cap: "ציידות השדים של הקיי־פופ 🎤", alt: "עוגת גן ורודה עם ציידות השדים מהקיי־פופ" },
-        { src: "assets/img-01f33f0968210988.jpg", cat: "gan", cap: "לגו וגיבורי־על 🧱", alt: "עוגת גן צבעונית עם לגו וגיבורי־על" },
-        { src: "assets/img-b246fd0f1a206508.jpg", cat: "gan", cap: "סטיץ' ורוד לגן 🩷", alt: "עוגת גן ורודה עם סטיץ'" },
-        { src: "assets/img-c5a389ffec241824.jpg", cat: "gan", cap: "רובלוקס ורוד 🩷", alt: "עוגת גן ורודה עם דמויות רובלוקס" },
-        { src: "assets/img-5a04e17fc1198632.jpg", cat: "gan", cap: "פאו פטרול עם סקאי 🐾", alt: "עוגת גן ורודה עם סקאי ממפרץ ההרפתקאות" },
-        { src: "assets/img-dfb110852f245012.jpg", cat: "gan", cap: "קיי־פופ: ציידות השדים 💜", alt: "עוגת גן סגולה־ורודה עם ציידות השדים מהקיי־פופ" },
-        { src: "assets/img-3742c7126f223988.jpg", cat: "gan", cap: "חצי ברבי, חצי פלייסטיישן 🎀🎮", alt: "עוגת גן חצויה — צד ברבי ורוד וצד פלייסטיישן כחול" },
-        { src: "assets/img-70572c8029263420.jpg", cat: "gan", cap: "טוקה לייף צבעוני 🌈", alt: "עוגת גן צבעונית עם דמויות טוקה לייף" },
-        { src: "assets/img-872ffa2ffa247792.jpg", cat: "gan", cap: "ציידות השדים חוזרות 🎤", alt: "עוגת גן ורודה עם בנות ציידות השדים" },
-        { src: "assets/img-91915bfa37250776.jpg", cat: "gan", cap: "פאו פטרול לכל הכיתה 🐾", alt: "עוגת גן עם כל גורי מפרץ ההרפתקאות" },
-        { src: "assets/img-e5fc7c3459211844.jpg", cat: "gan", cap: "תותים לאריה 🍓", alt: "עוגת גן ורודה עם תותים והכיתוב Aria" },
-        { src: "assets/img-e144327e66212880.jpg", cat: "gan", cap: "סטיץ' למיאל, גיל 5 💙", alt: "עוגת גן עם סטיץ' ואנג'ל והכיתוב מיאל חוגגת 5" },
-        { src: "assets/img-538fe4608a235828.jpg", cat: "gan", cap: "ספיידרמן לגן 🕷️", alt: "עוגת גן כחולה עם ספיידרמן" },
-        { src: "assets/img-a32cc9f502195940.jpg", cat: "gan", cap: "פוקימון בגרסת המים 💧", alt: "עוגת גן כחולה עם פוקימונים ופיקאצ'ו" },
-        { src: "assets/img-d220a9b1b9344152.jpg", cat: "gan", cap: "בראול סטארס ⭐", alt: "עוגת גן עם דמויות בראול סטארס" },
-        { src: "assets/img-5d0533ef0c321176.jpg", cat: "gan", cap: "הוט ווילס על המסלול 🏎️", alt: "עוגת גן כהה עם מכוניות הוט ווילס" },
-        { src: "assets/img-c21d211cf1329652.jpg", cat: "gan", cap: "מרוצים בהוט ווילס 🏁", alt: "עוגת גן עם מכוניות מרוץ הוט ווילס ודגלי שחמט" },
-        { src: "assets/img-17a9113aaf332364.jpg", cat: "gan", cap: "טוקה לייף לצורין 🎀", alt: "עוגת גן ורודה עם דמויות טוקה לייף וורלד והכיתוב צורין" },
-        { src: "assets/img-84b64084c3265536.jpg", cat: "gan", cap: "פורטנייט לגיל 10 🎮", alt: "עוגת גן כחולה בעיצוב פורטנייט עם המספר 10" },
-        { src: "assets/img-a3c1279b46311604.jpg", cat: "gan", cap: "כדורגל לאלוף, גיל 8 ⚽", alt: "עוגת גן ירוקה בעיצוב כדורגל עם המספר 8" },
-        { src: "assets/img-604dc771d1289508.jpg", cat: "gan", cap: "סוניק לגיל 5 💙", alt: "עוגת גן כחולה עם סוניק והמספר 5" },
-        { src: "assets/img-bb6b09d283315756.jpg", cat: "gan", cap: "בובספוג וחברים 🧽", alt: "עוגת גן עם בובספוג, פטריק וסקווידוויד" },
-        { src: "assets/img-a7d9f991e8304784.jpg", cat: "gan", cap: "קפיברה מתוקה 🩷", alt: "עוגת גן ורודה עם קפיברה" },
-        { src: "assets/img-4373fb7183331944.jpg", cat: "gan", cap: "ספיידרמן לגיל 4 🕸️", alt: "עוגת גן עם ספיידרמן והמספר 4" },
-        { src: "assets/img-41af193017308264.jpg", cat: "gan", cap: "גיימר אמיתי 🎧", alt: "עוגת גן שחורה־צהובה בעיצוב גיימר עם אוזניות" },
-        { src: "assets/img-3a3f99cbbb336080.jpg", cat: "gan", cap: "רועי חוגג 2 עם הכוכב האהוב ⭐", alt: "עוגת גן צהובה עם כוכב הילדים והכיתוב רועי חוגג 2" },
-        { src: "assets/img-aff83997da269924.jpg", cat: "gan", cap: "עוגה חצויה: צוהר 40 ועלמה 9 🐚", alt: "עוגת גן חצויה — צד שמנת עם פרפר זהב לצוהר 40 וצד צדפות ורוד לעלמה 9" },
-        { src: "assets/img-1501da9d56315744.jpg", cat: "gan", cap: "טיקטוק לגיל 7 🎵", alt: "עוגת גן ורודה בעיצוב טיקטוק עם המספר 7" },
-        { src: "assets/img-80008a458f285564.jpg", cat: "gan", cap: "מיני מאוס לגיל 7 🎀", alt: "עוגת גן ורודה עם מיני מאוס והמספר 7" },
-        { src: "assets/img-13a6e70626298920.jpg", cat: "gan", cap: "ספורה — עוגה למתאפרת 💄", alt: "עוגת גן בעיצוב ספורה עם מוצרי איפור בשחור־לבן־ורוד" },
-        { src: "assets/img-9d33e0508f270404.jpg", cat: "gan", cap: "גם למבוגרים מגיעה עוגת גן מצחיקה 😄", alt: "עוגת גן עם כיתוב הומוריסטי באנגלית על איך יודעים שהזדקנת וטופר Happy Birthday" },
-        { src: "assets/img-fee2f532e2287104.jpg", cat: "gan", cap: "סטיץ' כחול־ורוד 💙", alt: "עוגת גן עם סטיץ' בגווני כחול וורוד" },
-        { src: "assets/img-693cd2ae92313120.jpg", cat: "gan", cap: "חופשה נעימה, גן אשל ☀️", alt: "עוגת גן שוקולד בעיצוב חופשת קיץ עם שמש, אבטיח וגלשנים" },
-        { src: "assets/img-eda3f298cc276244.jpg", cat: "gan", cap: "מיקי מאוס לאביאור, שנה 🩵", alt: "עוגת גן תכלת עם מיקי מאוס תינוק והכיתוב אביאור חוגג שנה" },
-        { src: "assets/img-d5c42ff2d6305308.jpg", cat: "gan", cap: "מסע בחלל עם הגיבורים 🚀", alt: "עוגת גן בעיצוב חלל עם כוכבי לכת, טילים ודמויות הילדים כגיבורים" },
-        { src: "assets/img-612aac9109344892.jpg", cat: "gan", cap: "מלך האריות לרוי, גיל 2 🦁", alt: "עוגת גן בעיצוב מלך האריות עם סימבה והכיתוב רוי חוגג 2" },
-        { src: "assets/img-e52aed2292295856.jpg", cat: "gan", cap: "מריו לתום, גיל 5 🍄", alt: "עוגת גן עם מריו, לואיג'י ויושי והכיתוב תום חוגג 5" },
-        { src: "assets/img-a93fa0b3b3294268.jpg", cat: "gan", cap: "חצי ספיידרמן, חצי כבשה מתוקה 🕷️🐑", alt: "עוגת גן חצויה — ספיידרמן לאביב 4 וכבשים לתכלת 4" },
-        { src: "assets/img-8335703d36336700.jpg", cat: "gan", cap: "חצי סטיץ', חצי בראול סטארס 💙⭐", alt: "עוגת גן חצויה — סטיץ' לגפן 5 ובראול סטארס לאיתי 6" },
-        { src: "assets/img-f67325cea2320956.jpg", cat: "gan", cap: "סוניק לריף, גיל 4 💙", alt: "עוגת גן עם סוניק, נאקלס וטיילס והכיתוב ריף חוגג 4" },
-        { src: "assets/img-23ace4645d326528.jpg", cat: "gan", cap: "מיני מאוס למישל, גיל 2 🎀", alt: "עוגת גן ורודה של מיני מאוס עם הכיתוב מישל חוגגת 2" },
-        { src: "assets/img-e2672eb659102364.jpg", cat: "gan", cap: "עוגת גן כדורגל לכל הכיתה ⚽", alt: "עוגת גן מלבנית בעיצוב כדורגל" },
+        { src: "assets/img-b1596f0948235a3e.jpg", cat: "gan", gender: "girl", cap: "רובלוקס בנות לקים, חוגגת 7 🎮", alt: "עוגת גן ורודה עם דמויות רובלוקס בנות והכיתוב קים חוגגת 7" },
+        { src: "assets/img-75327545cbc09bdd.jpg", cat: "gan", gender: "boy", cap: "פיראטים להראל, חוגג 8 🏴‍☠️", alt: "עוגת גן פיראטים עם מפת אוצר והכיתוב הראל חוגג 8" },
+        { src: "assets/img-413f5123e0766850.jpg", cat: "gan", gender: "girl", cap: "מיני מאוס לאמילי, חוגגת 2 🎀", alt: "עוגת גן ורודה עם מיני מאוס והכיתוב אמילי חוגגת 2" },
+        { src: "assets/g-gan-sonic-2.jpg", cat: "gan", gender: "boy", cap: "סוניק וכדורגל לאיתן, גיל 5 ⚽", alt: "עוגת גן עם סוניק, יאמל ורונאלדו וזילוף טורקיז — איתן חוגג 5" },
+        { src: "assets/g-gan-rodeo-2.jpg", cat: "gan", gender: "girl", cap: "Our First Rodeo — אלורי ונועם חוגגים שנה 🤠", alt: "עוגת גן רודאו עם סוסי נדנדה, פרסה וקקטוסים — Elori & Noam חוגגים שנה" },
+        { src: "assets/g-gan-pokemon.jpg", cat: "gan", gender: "boy", cap: "פוקימון לאריאל, גיל 2 ⚡", alt: "עוגת גן פוקימון עם פיקאצ'ו — אריאל חוגג 2" },
+        { src: "assets/img-201a41b09a346236.jpg", cat: "gan", gender: "girl", cap: "מיני מאוס לליאה, גיל 3 🎀", alt: "עוגת גן ורודה של מיני מאוס עם הכיתוב ליאה חוגגת 3" },
+        { src: "assets/img-fa10b2b6a4217984.jpg", cat: "gan", gender: "girl", cap: "פוקימון לכל הכיתה ⚡", alt: "עוגת גן עם פוקימון ופיקאצ'ו" },
+        { src: "assets/img-d2f41f94f2209148.jpg", cat: "gan", gender: "girl", cap: "עוד פוקימון, כי אי אפשר רק אחד ⚡", alt: "עוגת גן עם דמויות פוקימון וכדורי פוקיבול" },
+        { src: "assets/img-a28ed39f47228084.jpg", cat: "gan", gender: "girl", cap: "קיי־פופ ורוד 🎤", alt: "עוגת גן ורודה עם כוכבות קיי־פופ" },
+        { src: "assets/img-172df40f43205056.jpg", cat: "gan", gender: "boy", cap: "מכבי חיפה לאוהד הצעיר 💚", alt: "עוגת גן ירוקה בעיצוב מכבי חיפה וכדורגל" },
+        { src: "assets/img-b84712b929238424.jpg", cat: "gan", gender: "girl", cap: "ספארי מתוק עם האריה 🦁", alt: "עוגת גן בעיצוב ספארי עם אריה וחיות הג'ונגל" },
+        { src: "assets/img-9981618912229204.jpg", cat: "gan", gender: "boy", cap: "חלאקה חגיגית ✂️", alt: "עוגת גן ירוקה לחלאקה עם תמונת הילד" },
+        { src: "assets/img-201ae57532183372.jpg", cat: "gan", gender: "boy", cap: "חלאקה לרפאל, גיל 3 ✂️", alt: "עוגת גן תכלת לחלאקה עם הכיתוב רפאל 3, כיפה ומספריים" },
+        { src: "assets/img-ab8b3bb8d4244224.jpg", cat: "gan", gender: "girl", cap: "פורטנייט עם קורומי 🎮", alt: "עוגת גן בעיצוב פורטנייט וקורומי" },
+        { src: "assets/img-a4769fe6f4239844.jpg", cat: "gan", gender: "girl", cap: "ציידות השדים של הקיי־פופ 🎤", alt: "עוגת גן ורודה עם ציידות השדים מהקיי־פופ" },
+        { src: "assets/img-01f33f0968210988.jpg", cat: "gan", gender: "boy", cap: "לגו וגיבורי־על 🧱", alt: "עוגת גן צבעונית עם לגו וגיבורי־על" },
+        { src: "assets/img-b246fd0f1a206508.jpg", cat: "gan", gender: "girl", cap: "סטיץ' ורוד לגן 🩷", alt: "עוגת גן ורודה עם סטיץ'" },
+        { src: "assets/img-c5a389ffec241824.jpg", cat: "gan", gender: "girl", cap: "רובלוקס ורוד 🩷", alt: "עוגת גן ורודה עם דמויות רובלוקס" },
+        { src: "assets/img-5a04e17fc1198632.jpg", cat: "gan", gender: "girl", cap: "פאו פטרול עם סקאי 🐾", alt: "עוגת גן ורודה עם סקאי ממפרץ ההרפתקאות" },
+        { src: "assets/img-dfb110852f245012.jpg", cat: "gan", gender: "girl", cap: "קיי־פופ: ציידות השדים 💜", alt: "עוגת גן סגולה־ורודה עם ציידות השדים מהקיי־פופ" },
+        { src: "assets/img-3742c7126f223988.jpg", cat: "gan", gender: "girl", cap: "חצי ברבי, חצי פלייסטיישן 🎀🎮", alt: "עוגת גן חצויה — צד ברבי ורוד וצד פלייסטיישן כחול" },
+        { src: "assets/img-70572c8029263420.jpg", cat: "gan", gender: "girl", cap: "טוקה לייף צבעוני 🌈", alt: "עוגת גן צבעונית עם דמויות טוקה לייף" },
+        { src: "assets/img-872ffa2ffa247792.jpg", cat: "gan", gender: "girl", cap: "ציידות השדים חוזרות 🎤", alt: "עוגת גן ורודה עם בנות ציידות השדים" },
+        { src: "assets/img-91915bfa37250776.jpg", cat: "gan", gender: "boy", cap: "פאו פטרול לכל הכיתה 🐾", alt: "עוגת גן עם כל גורי מפרץ ההרפתקאות" },
+        { src: "assets/img-e5fc7c3459211844.jpg", cat: "gan", gender: "girl", cap: "תותים לאריה 🍓", alt: "עוגת גן ורודה עם תותים והכיתוב Aria" },
+        { src: "assets/img-e144327e66212880.jpg", cat: "gan", gender: "girl", cap: "סטיץ' למיאל, גיל 5 💙", alt: "עוגת גן עם סטיץ' ואנג'ל והכיתוב מיאל חוגגת 5" },
+        { src: "assets/img-538fe4608a235828.jpg", cat: "gan", gender: "boy", cap: "ספיידרמן לגן 🕷️", alt: "עוגת גן כחולה עם ספיידרמן" },
+        { src: "assets/img-a32cc9f502195940.jpg", cat: "gan", gender: "girl", cap: "פוקימון בגרסת המים 💧", alt: "עוגת גן כחולה עם פוקימונים ופיקאצ'ו" },
+        { src: "assets/img-d220a9b1b9344152.jpg", cat: "gan", gender: "boy", cap: "בראול סטארס ⭐", alt: "עוגת גן עם דמויות בראול סטארס" },
+        { src: "assets/img-5d0533ef0c321176.jpg", cat: "gan", gender: "boy", cap: "הוט ווילס על המסלול 🏎️", alt: "עוגת גן כהה עם מכוניות הוט ווילס" },
+        { src: "assets/img-c21d211cf1329652.jpg", cat: "gan", gender: "boy", cap: "מרוצים בהוט ווילס 🏁", alt: "עוגת גן עם מכוניות מרוץ הוט ווילס ודגלי שחמט" },
+        { src: "assets/img-17a9113aaf332364.jpg", cat: "gan", gender: "girl", cap: "טוקה לייף לצורין 🎀", alt: "עוגת גן ורודה עם דמויות טוקה לייף וורלד והכיתוב צורין" },
+        { src: "assets/img-84b64084c3265536.jpg", cat: "gan", gender: "boy", cap: "פורטנייט לגיל 10 🎮", alt: "עוגת גן כחולה בעיצוב פורטנייט עם המספר 10" },
+        { src: "assets/img-a3c1279b46311604.jpg", cat: "gan", gender: "boy", cap: "כדורגל לאלוף, גיל 8 ⚽", alt: "עוגת גן ירוקה בעיצוב כדורגל עם המספר 8" },
+        { src: "assets/img-604dc771d1289508.jpg", cat: "gan", gender: "boy", cap: "סוניק לגיל 5 💙", alt: "עוגת גן כחולה עם סוניק והמספר 5" },
+        { src: "assets/img-bb6b09d283315756.jpg", cat: "gan", gender: "girl", cap: "בובספוג וחברים 🧽", alt: "עוגת גן עם בובספוג, פטריק וסקווידוויד" },
+        { src: "assets/img-a7d9f991e8304784.jpg", cat: "gan", gender: "girl", cap: "קפיברה מתוקה 🩷", alt: "עוגת גן ורודה עם קפיברה" },
+        { src: "assets/img-4373fb7183331944.jpg", cat: "gan", gender: "boy", cap: "ספיידרמן לגיל 4 🕸️", alt: "עוגת גן עם ספיידרמן והמספר 4" },
+        { src: "assets/img-41af193017308264.jpg", cat: "gan", gender: "boy", cap: "גיימר אמיתי 🎧", alt: "עוגת גן שחורה־צהובה בעיצוב גיימר עם אוזניות" },
+        { src: "assets/img-3a3f99cbbb336080.jpg", cat: "gan", gender: "boy", cap: "רועי חוגג 2 עם הכוכב האהוב ⭐", alt: "עוגת גן צהובה עם כוכב הילדים והכיתוב רועי חוגג 2" },
+        { src: "assets/img-aff83997da269924.jpg", cat: "gan", gender: "girl", cap: "עוגה חצויה: צוהר 40 ועלמה 9 🐚", alt: "עוגת גן חצויה — צד שמנת עם פרפר זהב לצוהר 40 וצד צדפות ורוד לעלמה 9" },
+        { src: "assets/img-1501da9d56315744.jpg", cat: "gan", gender: "girl", cap: "טיקטוק לגיל 7 🎵", alt: "עוגת גן ורודה בעיצוב טיקטוק עם המספר 7" },
+        { src: "assets/img-80008a458f285564.jpg", cat: "gan", gender: "girl", cap: "מיני מאוס לגיל 7 🎀", alt: "עוגת גן ורודה עם מיני מאוס והמספר 7" },
+        { src: "assets/img-13a6e70626298920.jpg", cat: "gan", gender: "girl", cap: "ספורה — עוגה למתאפרת 💄", alt: "עוגת גן בעיצוב ספורה עם מוצרי איפור בשחור־לבן־ורוד" },
+        { src: "assets/img-9d33e0508f270404.jpg", cat: "gan", gender: "girl", cap: "גם למבוגרים מגיעה עוגת גן מצחיקה 😄", alt: "עוגת גן עם כיתוב הומוריסטי באנגלית על איך יודעים שהזדקנת וטופר Happy Birthday" },
+        { src: "assets/img-fee2f532e2287104.jpg", cat: "gan", gender: "girl", cap: "סטיץ' כחול־ורוד 💙", alt: "עוגת גן עם סטיץ' בגווני כחול וורוד" },
+        { src: "assets/img-693cd2ae92313120.jpg", cat: "gan", gender: "girl", cap: "חופשה נעימה, גן אשל ☀️", alt: "עוגת גן שוקולד בעיצוב חופשת קיץ עם שמש, אבטיח וגלשנים" },
+        { src: "assets/img-eda3f298cc276244.jpg", cat: "gan", gender: "boy", cap: "מיקי מאוס לאביאור, שנה 🩵", alt: "עוגת גן תכלת עם מיקי מאוס תינוק והכיתוב אביאור חוגג שנה" },
+        { src: "assets/img-d5c42ff2d6305308.jpg", cat: "gan", gender: "boy", cap: "מסע בחלל עם הגיבורים 🚀", alt: "עוגת גן בעיצוב חלל עם כוכבי לכת, טילים ודמויות הילדים כגיבורים" },
+        { src: "assets/img-612aac9109344892.jpg", cat: "gan", gender: "boy", cap: "מלך האריות לרוי, גיל 2 🦁", alt: "עוגת גן בעיצוב מלך האריות עם סימבה והכיתוב רוי חוגג 2" },
+        { src: "assets/img-e52aed2292295856.jpg", cat: "gan", gender: "boy", cap: "מריו לתום, גיל 5 🍄", alt: "עוגת גן עם מריו, לואיג'י ויושי והכיתוב תום חוגג 5" },
+        { src: "assets/img-a93fa0b3b3294268.jpg", cat: "gan", gender: "girl", cap: "חצי ספיידרמן, חצי כבשה מתוקה 🕷️🐑", alt: "עוגת גן חצויה — ספיידרמן לאביב 4 וכבשים לתכלת 4" },
+        { src: "assets/img-8335703d36336700.jpg", cat: "gan", gender: "girl", cap: "חצי סטיץ', חצי בראול סטארס 💙⭐", alt: "עוגת גן חצויה — סטיץ' לגפן 5 ובראול סטארס לאיתי 6" },
+        { src: "assets/img-f67325cea2320956.jpg", cat: "gan", gender: "boy", cap: "סוניק לריף, גיל 4 💙", alt: "עוגת גן עם סוניק, נאקלס וטיילס והכיתוב ריף חוגג 4" },
+        { src: "assets/img-23ace4645d326528.jpg", cat: "gan", gender: "girl", cap: "מיני מאוס למישל, גיל 2 🎀", alt: "עוגת גן ורודה של מיני מאוס עם הכיתוב מישל חוגגת 2" },
+        { src: "assets/img-e2672eb659102364.jpg", cat: "gan", gender: "boy", cap: "עוגת גן כדורגל לכל הכיתה ⚽", alt: "עוגת גן מלבנית בעיצוב כדורגל" },
         /* ===== בר/בת מצווה ===== */
         { src: "assets/img-3fa43b121536b52e.jpg", cat: "mitzvah", cap: "בר מצווה לדניאל, 13 🎉", alt: "עוגת בר מצווה לבנה בעיצוב טלית ותפילין והכיתוב דניאל הגיע למצוות 13" },
         { src: "assets/img-df90b55730144880.jpg", cat: "mitzvah", cap: "שולחן המתוקים של תמר — עוגה, עוגיות וקאפקייקס 🧁", alt: "שולחן מתוקים של בת מצווה עם עוגת תמר, עוגיות מעוצבות וקאפקייקס תואמים" },
@@ -1581,7 +1582,7 @@
       var grid = document.getElementById("grid");
       var visible = []; /* indices into CAKES currently shown (after filtering) */
       var currentFilter = "all"; /* active category */
-      var genderFilter = "all"; /* boys/girls filter — applies to birthday only */
+      var genderFilter = "all"; /* boys/girls filter — applies to birthday + gan */
       function renderGallery(filter) {
         grid.innerHTML = "";
         visible = [];
@@ -1590,7 +1591,7 @@
             var cats = c.cats || [c.cat];
             if (cats.indexOf(filter) === -1) return;
           }
-          if (filter === "birthday" && genderFilter !== "all" && c.gender !== genderFilter) return;
+          if ((filter === "birthday" || filter === "gan") && genderFilter !== "all" && c.gender !== genderFilter) return;
           var pos = visible.length;
           visible.push(i);
           var fig = document.createElement("figure");
@@ -1660,10 +1661,10 @@
           o.classList.toggle("active", on);
           o.setAttribute("aria-pressed", on ? "true" : "false");
         });
-        /* Boys/girls row: only in מעוצבות, reset to "הכל" on every entry */
+        /* Boys/girls row: only in מעוצבות + עוגות גן, reset to "הכל" on every entry */
         genderFilter = "all";
         syncGenderBtns();
-        if (genderRow) genderRow.hidden = filter !== "birthday";
+        if (genderRow) genderRow.hidden = filter !== "birthday" && filter !== "gan";
         renderGallery(filter);
       }
       gtabs.forEach(function (t) {
