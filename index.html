@@ -702,6 +702,7 @@
             <button type="button" class="gtab gtab-sm gf-btn active" data-gender="all" aria-pressed="true">הכל</button>
             <button type="button" class="gtab gtab-sm gf-btn" data-gender="boy" aria-pressed="false">בנים</button>
             <button type="button" class="gtab gtab-sm gf-btn" data-gender="girl" aria-pressed="false">בנות</button>
+            <button type="button" class="gtab gtab-sm gf-btn" id="gfHalf" data-gender="half" aria-pressed="false" hidden>חצי־חצי</button>
           </div>
           <div class="grid" id="grid"></div>
         </div>
@@ -1184,7 +1185,9 @@
          (or cat: "bento" for a photo in two categories).
          Birthday ("מעוצבות") and gan ("עוגות גן") entries also carry
          gender: "boy" or "girl", used by the boys/girls filter row
-         shown in those two categories.
+         shown in those two categories. Gan entries split between two
+         themes/children carry gender: "half" and get an extra "חצי־חצי"
+         filter button, shown only in עוגות גן.
          Each photo ships as a single web-optimized copy (max 1100px);
          the grid and the lightbox both load that same file. */
       var CAKES = [
@@ -1386,7 +1389,7 @@
         { src: "assets/img-c5a389ffec241824.jpg", cat: "gan", gender: "girl", cap: "רובלוקס ורוד 🩷", alt: "עוגת גן ורודה עם דמויות רובלוקס" },
         { src: "assets/img-5a04e17fc1198632.jpg", cat: "gan", gender: "girl", cap: "פאו פטרול עם סקאי 🐾", alt: "עוגת גן ורודה עם סקאי ממפרץ ההרפתקאות" },
         { src: "assets/img-dfb110852f245012.jpg", cat: "gan", gender: "girl", cap: "קיי־פופ: ציידות השדים 💜", alt: "עוגת גן סגולה־ורודה עם ציידות השדים מהקיי־פופ" },
-        { src: "assets/img-3742c7126f223988.jpg", cat: "gan", gender: "girl", cap: "חצי ברבי, חצי פלייסטיישן 🎀🎮", alt: "עוגת גן חצויה — צד ברבי ורוד וצד פלייסטיישן כחול" },
+        { src: "assets/img-3742c7126f223988.jpg", cat: "gan", gender: "half", cap: "חצי ברבי, חצי פלייסטיישן 🎀🎮", alt: "עוגת גן חצויה — צד ברבי ורוד וצד פלייסטיישן כחול" },
         { src: "assets/img-70572c8029263420.jpg", cat: "gan", gender: "girl", cap: "טוקה לייף צבעוני 🌈", alt: "עוגת גן צבעונית עם דמויות טוקה לייף" },
         { src: "assets/img-872ffa2ffa247792.jpg", cat: "gan", gender: "girl", cap: "ציידות השדים חוזרות 🎤", alt: "עוגת גן ורודה עם בנות ציידות השדים" },
         { src: "assets/img-91915bfa37250776.jpg", cat: "gan", gender: "boy", cap: "פאו פטרול לכל הכיתה 🐾", alt: "עוגת גן עם כל גורי מפרץ ההרפתקאות" },
@@ -1406,7 +1409,7 @@
         { src: "assets/img-4373fb7183331944.jpg", cat: "gan", gender: "boy", cap: "ספיידרמן לגיל 4 🕸️", alt: "עוגת גן עם ספיידרמן והמספר 4" },
         { src: "assets/img-41af193017308264.jpg", cat: "gan", gender: "boy", cap: "גיימר אמיתי 🎧", alt: "עוגת גן שחורה־צהובה בעיצוב גיימר עם אוזניות" },
         { src: "assets/img-3a3f99cbbb336080.jpg", cat: "gan", gender: "boy", cap: "רועי חוגג 2 עם הכוכב האהוב ⭐", alt: "עוגת גן צהובה עם כוכב הילדים והכיתוב רועי חוגג 2" },
-        { src: "assets/img-aff83997da269924.jpg", cat: "gan", gender: "girl", cap: "עוגה חצויה: צוהר 40 ועלמה 9 🐚", alt: "עוגת גן חצויה — צד שמנת עם פרפר זהב לצוהר 40 וצד צדפות ורוד לעלמה 9" },
+        { src: "assets/img-aff83997da269924.jpg", cat: "gan", gender: "half", cap: "עוגה חצויה: צוהר 40 ועלמה 9 🐚", alt: "עוגת גן חצויה — צד שמנת עם פרפר זהב לצוהר 40 וצד צדפות ורוד לעלמה 9" },
         { src: "assets/img-1501da9d56315744.jpg", cat: "gan", gender: "girl", cap: "טיקטוק לגיל 7 🎵", alt: "עוגת גן ורודה בעיצוב טיקטוק עם המספר 7" },
         { src: "assets/img-80008a458f285564.jpg", cat: "gan", gender: "girl", cap: "מיני מאוס לגיל 7 🎀", alt: "עוגת גן ורודה עם מיני מאוס והמספר 7" },
         { src: "assets/img-13a6e70626298920.jpg", cat: "gan", gender: "girl", cap: "ספורה — עוגה למתאפרת 💄", alt: "עוגת גן בעיצוב ספורה עם מוצרי איפור בשחור־לבן־ורוד" },
@@ -1417,8 +1420,8 @@
         { src: "assets/img-d5c42ff2d6305308.jpg", cat: "gan", gender: "boy", cap: "מסע בחלל עם הגיבורים 🚀", alt: "עוגת גן בעיצוב חלל עם כוכבי לכת, טילים ודמויות הילדים כגיבורים" },
         { src: "assets/img-612aac9109344892.jpg", cat: "gan", gender: "boy", cap: "מלך האריות לרוי, גיל 2 🦁", alt: "עוגת גן בעיצוב מלך האריות עם סימבה והכיתוב רוי חוגג 2" },
         { src: "assets/img-e52aed2292295856.jpg", cat: "gan", gender: "boy", cap: "מריו לתום, גיל 5 🍄", alt: "עוגת גן עם מריו, לואיג'י ויושי והכיתוב תום חוגג 5" },
-        { src: "assets/img-a93fa0b3b3294268.jpg", cat: "gan", gender: "girl", cap: "חצי ספיידרמן, חצי כבשה מתוקה 🕷️🐑", alt: "עוגת גן חצויה — ספיידרמן לאביב 4 וכבשים לתכלת 4" },
-        { src: "assets/img-8335703d36336700.jpg", cat: "gan", gender: "girl", cap: "חצי סטיץ', חצי בראול סטארס 💙⭐", alt: "עוגת גן חצויה — סטיץ' לגפן 5 ובראול סטארס לאיתי 6" },
+        { src: "assets/img-a93fa0b3b3294268.jpg", cat: "gan", gender: "half", cap: "חצי ספיידרמן, חצי כבשה מתוקה 🕷️🐑", alt: "עוגת גן חצויה — ספיידרמן לאביב 4 וכבשים לתכלת 4" },
+        { src: "assets/img-8335703d36336700.jpg", cat: "gan", gender: "half", cap: "חצי סטיץ', חצי בראול סטארס 💙⭐", alt: "עוגת גן חצויה — סטיץ' לגפן 5 ובראול סטארס לאיתי 6" },
         { src: "assets/img-f67325cea2320956.jpg", cat: "gan", gender: "boy", cap: "סוניק לריף, גיל 4 💙", alt: "עוגת גן עם סוניק, נאקלס וטיילס והכיתוב ריף חוגג 4" },
         { src: "assets/img-23ace4645d326528.jpg", cat: "gan", gender: "girl", cap: "מיני מאוס למישל, גיל 2 🎀", alt: "עוגת גן ורודה של מיני מאוס עם הכיתוב מישל חוגגת 2" },
         { src: "assets/img-e2672eb659102364.jpg", cat: "gan", gender: "boy", cap: "עוגת גן כדורגל לכל הכיתה ⚽", alt: "עוגת גן מלבנית בעיצוב כדורגל" },
@@ -1661,10 +1664,13 @@
           o.classList.toggle("active", on);
           o.setAttribute("aria-pressed", on ? "true" : "false");
         });
-        /* Boys/girls row: only in מעוצבות + עוגות גן, reset to "הכל" on every entry */
+        /* Boys/girls row: only in מעוצבות + עוגות גן, reset to "הכל" on every entry.
+           The "חצי־חצי" button exists only in עוגות גן. */
         genderFilter = "all";
         syncGenderBtns();
         if (genderRow) genderRow.hidden = filter !== "birthday" && filter !== "gan";
+        var gfHalf = document.getElementById("gfHalf");
+        if (gfHalf) gfHalf.hidden = filter !== "gan";
         renderGallery(filter);
       }
       gtabs.forEach(function (t) {
