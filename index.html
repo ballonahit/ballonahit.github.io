@@ -480,6 +480,11 @@
       }
       .float-a11y svg { width: 32px; height: 32px; }
       .a11y-panel {
+        /* Pin the panel to the light palette so its labels stay readable
+           even when the OS is in dark mode (the page variables flip to
+           light text there, which made the white buttons' labels vanish). */
+        --card: #ffffff; --ink: #43303b; --ink-soft: #7a5f6c;
+        --pink: #c9648a; --pink-deep: #a83e6b; --pink-soft: #f9e2ec;
         position: fixed; z-index: 60; inset-inline-start: 16px;
         bottom: calc(max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)) + 348px);
         width: min(320px, calc(100vw - 32px));
